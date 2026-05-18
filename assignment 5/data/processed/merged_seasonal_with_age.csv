@@ -1,0 +1,1373 @@
+Player,season,age_in_season,Squad,Comp,Pos,nationality,overall_rating,value_euro,Min,Gls,Ast,xG,xAG,SCA,Tkl,Int
+Adrián,2019-20,18.0,Betis,es La Liga,GK,Spain,60.0,230000.0,1710,0,0,0.0,0.0,0,0,0
+Adrián,2019-20,26.0,Betis,es La Liga,GK,Spain,76.0,7500000.0,1710,0,0,0.0,0.0,0,0,0
+Raúl Albiol,2019-20,28.0,Villarreal,es La Liga,DF,Spain,84.0,18000000.0,1188,0,0,0.1,0.0,5,10,6
+Alisson,2019-20,21.0,Liverpool,eng Premier League,GK,Brazil,87.0,46000000.0,2508,0,0,0.0,0.6,7,1,0
+Marcos Alonso,2019-20,23.0,Celta Vigo,es La Liga,DF,Spain,83.0,21500000.0,2647,3,0,4.0,1.3,46,35,34
+Angeliño,2019-20,17.0,Roma,it Serie A,DF,Spain,77.0,10500000.0,3177,2,1,1.4,3.7,89,46,28
+Anuar,2019-20,19.0,Valladolid,es La Liga,"MF,FW",Morocco,70.0,2100000.0,1720,2,0,1.7,1.2,25,38,18
+Arthur,2019-20,17.0,Leverkusen,de Bundesliga,DF,Brazil,82.0,32500000.0,752,0,1,0.1,0.4,7,14,9
+Marco Asensio,2019-20,18.0,Aston Villa,eng Premier League,MF,Spain,84.0,41500000.0,743,3,1,4.4,1.0,35,7,2
+Marco Asensio,2019-20,18.0,Paris S-G,fr Ligue 1,"FW,MF",Spain,84.0,41500000.0,618,2,4,5.6,2.7,37,4,0
+Iago Aspas,2019-20,26.0,Celta Vigo,es La Liga,"FW,MF",Spain,84.0,30000000.0,1745,10,5,8.7,4.6,74,13,8
+Kike Barja,2019-20,16.0,Osasuna,es La Liga,"FW,MF",Spain,68.0,1300000.0,315,0,1,0.2,1.2,18,5,3
+Héctor Bellerín,2019-20,18.0,Betis,es La Liga,DF,Spain,80.0,16500000.0,580,0,2,0.2,2.0,12,13,6
+Yuri Berchiche,2019-20,24.0,Athletic Club,es La Liga,DF,Spain,77.0,7000000.0,2044,0,2,0.6,2.2,40,33,27
+Bernardo,2019-20,20.0,Bochum,de Bundesliga,DF,Spain,70.0,2100000.0,1782,0,0,0.7,0.7,22,46,26
+Bernardo,2019-20,18.0,Bochum,de Bundesliga,DF,Brazil,75.0,7500000.0,1782,0,0,0.7,0.7,22,46,26
+Beto,2019-20,31.0,Everton,eng Premier League,FW,Portugal,76.0,1000000.0,1534,8,0,8.2,1.2,26,14,4
+Aurélio Buta,2019-20,17.0,Reims,fr Ligue 1,DF,Portugal,71.0,2800000.0,1970,0,1,0.3,0.8,31,37,22
+Sergi Canós,2019-20,17.0,Valencia,es La Liga,"MF,FW",Spain,68.0,1200000.0,370,0,1,0.5,0.2,19,11,5
+Dani Cárdenas,2019-20,16.0,Rayo Vallecano,es La Liga,GK,Spain,63.0,450000.0,540,0,0,0.0,0.0,1,0,0
+Marc Cardona,2019-20,18.0,Las Palmas,es La Liga,"FW,DF",Spain,70.0,2800000.0,132,0,0,0.4,0.0,4,4,0
+Diego Carlos,2019-20,20.0,Aston Villa,eng Premier League,DF,Brazil,79.0,13000000.0,830,0,0,0.6,0.0,4,8,5
+Carmona,2019-20,26.0,Sevilla,es La Liga,DF,Spain,74.0,5500000.0,2942,0,0,0.5,2.0,54,83,68
+William Carvalho,2019-20,21.0,Betis,es La Liga,MF,Portugal,83.0,27000000.0,484,0,0,0.2,0.2,14,9,3
+Casemiro,2019-20,22.0,Manchester Utd,eng Premier League,MF,Brazil,87.0,50500000.0,1494,1,0,1.9,2.3,53,83,14
+Catena,2019-20,19.0,Osasuna,es La Liga,DF,Spain,68.0,1000000.0,3074,1,3,2.2,2.3,29,46,35
+Dani Ceballos,2019-20,17.0,Real Madrid,es La Liga,MF,Spain,81.0,25000000.0,1215,0,0,0.4,1.6,57,41,14
+Chema,2019-20,16.0,Real Madrid,es La Liga,MF,Spain,63.0,650000.0,12,0,0,0.0,0.0,0,0,0
+Chiquinho,2019-20,18.0,Wolves,eng Premier League,MF,Portugal,73.0,5500000.0,7,0,0,0.0,0.0,2,0,0
+Chiquinho,2019-20,18.0,Mallorca,es La Liga,"MF,FW",Portugal,73.0,5500000.0,146,0,0,0.3,0.0,7,1,2
+Pedro Chirivella,2019-20,16.0,Nantes,fr Ligue 1,MF,Spain,66.0,975000.0,2348,0,2,0.5,1.8,55,44,19
+Santi Comesaña,2019-20,17.0,Villarreal,es La Liga,MF,Spain,72.0,4200000.0,2560,4,2,4.6,2.0,78,85,19
+Juan Cruz,2019-20,21.0,Leganés,es La Liga,"FW,MF",Spain,66.0,625000.0,2257,5,4,2.7,4.1,51,32,13
+Danilo,2019-20,22.0,Nott'ham Forest,eng Premier League,"MF,FW",Brazil,72.0,3000000.0,275,0,0,0.0,0.0,7,8,4
+Danilo,2019-20,18.0,Nott'ham Forest,eng Premier League,"MF,FW",Brazil,75.0,9000000.0,275,0,0,0.0,0.0,7,8,4
+Danilo,2019-20,29.0,Nott'ham Forest,eng Premier League,"MF,FW",Brazil,77.0,2700000.0,275,0,0,0.0,0.0,7,8,4
+Danilo,2019-20,22.0,Nott'ham Forest,eng Premier League,"MF,FW",Brazil,79.0,12000000.0,275,0,0,0.0,0.0,7,8,4
+Danilo,2019-20,22.0,Juventus,it Serie A,DF,Brazil,72.0,3000000.0,581,0,1,0.1,0.4,10,10,9
+Danilo,2019-20,18.0,Juventus,it Serie A,DF,Brazil,75.0,9000000.0,581,0,1,0.1,0.4,10,10,9
+Danilo,2019-20,29.0,Juventus,it Serie A,DF,Brazil,77.0,2700000.0,581,0,1,0.1,0.4,10,10,9
+Danilo,2019-20,22.0,Juventus,it Serie A,DF,Brazil,79.0,12000000.0,581,0,1,0.1,0.4,10,10,9
+Dante,2019-20,30.0,Nice,fr Ligue 1,DF,Brazil,80.0,4500000.0,1964,0,0,0.5,0.2,21,32,34
+Sergi Darder,2019-20,20.0,Mallorca,es La Liga,"MF,FW",Spain,79.0,16500000.0,2744,2,6,2.1,3.7,96,40,16
+Rúben Dias,2019-20,16.0,Manchester City,eng Premier League,DF,Portugal,79.0,15000000.0,2271,0,0,1.5,0.3,26,17,20
+Luis Díaz,2019-20,19.0,Liverpool,eng Premier League,FW,Spain,61.0,350000.0,2399,13,5,12.0,5.0,117,39,7
+Douglas,2019-20,23.0,Nantes,fr Ligue 1,MF,Brazil,72.0,2600000.0,2307,4,2,3.4,1.5,34,69,32
+Douglas,2019-20,26.0,Nantes,fr Ligue 1,MF,Brazil,67.0,725000.0,2307,4,2,3.4,1.5,34,69,32
+Douglas,2019-20,26.0,Nantes,fr Ligue 1,MF,Brazil,73.0,3900000.0,2307,4,2,3.4,1.5,34,69,32
+Douglas,2019-20,31.0,Nantes,fr Ligue 1,MF,Brazil,77.0,2100000.0,2307,4,2,3.4,1.5,34,69,32
+Domingos Duarte,2019-20,19.0,Getafe,es La Liga,DF,Portugal,72.0,3900000.0,1859,1,0,0.2,0.1,9,28,18
+Ederson,2019-20,20.0,Manchester City,eng Premier League,GK,Brazil,86.0,41500000.0,2320,0,4,0.0,1.5,6,0,1
+Aritz Elustondo,2019-20,19.0,Real Sociedad,es La Liga,DF,Spain,76.0,8500000.0,1457,0,0,0.4,0.2,11,20,11
+Emerson,2019-20,19.0,Milan,it Serie A,DF,Italy,76.0,9000000.0,1377,0,0,0.4,0.7,33,45,14
+Edu Expósito,2019-20,17.0,Espanyol,es La Liga,MF,Spain,72.0,5500000.0,1045,0,2,1.0,3.2,44,23,15
+Luiz Felipe,2019-20,16.0,Marseille,fr Ligue 1,DF,Brazil,75.0,9000000.0,122,0,0,0.0,0.0,0,4,3
+Kiko Femenía,2019-20,23.0,Villarreal,es La Liga,DF,Spain,76.0,6500000.0,2227,0,1,0.4,1.3,43,50,40
+Bruno Fernandes,2019-20,19.0,Manchester Utd,eng Premier League,MF,Portugal,84.0,40500000.0,3018,8,10,9.9,8.5,193,84,26
+André Ferreira,2019-20,17.0,Valladolid,es La Liga,GK,Portugal,67.0,850000.0,540,0,0,0.0,0.0,1,0,0
+Pablo Fornals,2019-20,18.0,Betis,es La Liga,"MF,FW",Spain,81.0,24500000.0,1827,2,0,1.8,3.3,88,21,23
+Javi Galán,2019-20,19.0,Atlético Madrid,es La Liga,DF,Spain,70.0,2000000.0,1784,0,3,0.2,3.9,33,51,12
+Aleix García,2019-20,16.0,Leverkusen,de Bundesliga,MF,Spain,73.0,7000000.0,1455,3,4,1.0,4.9,60,13,11
+Álvaro García,2019-20,21.0,Rayo Vallecano,es La Liga,"FW,MF",Spain,74.0,6500000.0,2559,4,5,7.6,5.0,104,33,32
+Rubén García,2019-20,20.0,Osasuna,es La Liga,"FW,MF",Spain,73.0,5500000.0,2413,5,5,3.2,3.6,104,52,15
+Unai García,2019-20,21.0,Osasuna,es La Liga,DF,Spain,69.0,1200000.0,65,0,0,0.0,0.0,0,0,0
+André Gomes,2019-20,20.0,Lille,fr Ligue 1,MF,Portugal,80.0,19000000.0,1276,0,0,0.5,0.7,26,27,6
+Moi Gómez,2019-20,19.0,Osasuna,es La Liga,"MF,FW",Spain,74.0,7500000.0,796,0,0,0.5,0.8,19,13,6
+Sergi Gómez,2019-20,21.0,Espanyol,es La Liga,DF,Spain,78.0,11500000.0,664,0,0,0.3,0.0,4,8,7
+Fabio González,2019-20,17.0,Las Palmas,es La Liga,MF,Spain,65.0,700000.0,53,0,0,0.1,0.0,2,0,0
+Sergi Guardiola,2019-20,22.0,Rayo Vallecano,es La Liga,FW,Spain,75.0,8000000.0,362,0,0,2.4,0.1,9,5,1
+Gonçalo Guedes,2019-20,17.0,Wolves,eng Premier League,"MF,FW",Portugal,82.0,29000000.0,995,2,4,3.2,1.3,30,16,5
+Ander Guevara,2019-20,16.0,Alavés,es La Liga,MF,Spain,66.0,1000000.0,1947,0,1,0.9,0.6,41,49,14
+Henrique,2019-20,28.0,Valladolid,es La Liga,DF,Brazil,65.0,325000.0,352,0,0,0.0,0.0,6,6,3
+Henrique,2019-20,19.0,Valladolid,es La Liga,DF,Brazil,64.0,525000.0,352,0,0,0.0,0.0,6,6,3
+Mario Hermoso,2019-20,18.0,Roma,it Serie A,DF,Spain,77.0,11500000.0,251,0,0,0.1,0.0,4,2,4
+Mario Hermoso,2019-20,18.0,Leverkusen,de Bundesliga,DF,Spain,77.0,11500000.0,293,0,0,0.4,0.2,5,0,9
+Javi Hernández,2019-20,24.0,Leganés,es La Liga,DF,Spain,68.0,875000.0,2389,2,1,0.8,1.5,41,26,23
+Ander Herrera,2019-20,24.0,Athletic Club,es La Liga,MF,Spain,81.0,17500000.0,273,0,0,1.7,0.1,11,8,2
+Sergio Herrera,2019-20,20.0,Osasuna,es La Liga,GK,Spain,71.0,2000000.0,3330,0,0,0.0,0.0,6,2,0
+Borja Iglesias,2019-20,21.0,Celta Vigo,es La Liga,FW,Spain,78.0,13000000.0,1952,11,3,9.3,3.2,36,10,7
+Igor,2019-20,16.0,Brighton,eng Premier League,DF,Brazil,65.0,825000.0,961,0,0,0.0,0.2,14,5,4
+Isco,2019-20,21.0,Betis,es La Liga,MF,Spain,87.0,62500000.0,1547,9,8,8.6,4.4,111,20,11
+Ismaily,2019-20,24.0,Lille,fr Ligue 1,DF,Brazil,80.0,11500000.0,904,0,1,0.7,1.0,24,33,13
+Gabriel Jesus,2019-20,16.0,Arsenal,eng Premier League,FW,Brazil,83.0,41000000.0,608,3,0,3.0,0.7,18,10,4
+Juan Jesus,2019-20,22.0,Napoli,it Serie A,DF,Brazil,77.0,7500000.0,1074,0,1,0.3,0.0,9,25,9
+João Pedro,2019-20,21.0,Brighton,eng Premier League,"FW,MF",Brazil,76.0,9000000.0,1948,10,6,8.9,5.0,72,16,9
+João Pedro,2019-20,17.0,Brighton,eng Premier League,"FW,MF",Brazil,71.0,3000000.0,1948,10,6,8.9,5.0,72,16,9
+João Pedro,2019-20,20.0,Brighton,eng Premier League,"FW,MF",Portugal,66.0,800000.0,1948,10,6,8.9,5.0,72,16,9
+João Pedro,2019-20,20.0,Brighton,eng Premier League,"FW,MF",Brazil,67.0,975000.0,1948,10,6,8.9,5.0,72,16,9
+Joelinton,2019-20,17.0,Newcastle Utd,eng Premier League,"MF,FW",Brazil,76.0,11000000.0,2393,4,3,3.9,2.5,61,57,23
+Joan Jordán,2019-20,19.0,Alavés,es La Liga,MF,Spain,78.0,13500000.0,1414,5,2,4.8,2.3,55,32,9
+Jorginho,2019-20,22.0,Arsenal,eng Premier League,MF,Italy,83.0,30000000.0,704,0,0,0.1,0.4,12,12,7
+Jota,2019-20,22.0,Rennes,fr Ligue 1,"FW,MF",Spain,73.0,4200000.0,334,1,0,1.3,0.3,7,5,3
+Jota,2019-20,21.0,Rennes,fr Ligue 1,"FW,MF",Portugal,71.0,3000000.0,334,1,0,1.3,0.3,7,5,3
+Diogo Jota,2019-20,17.0,Liverpool,eng Premier League,FW,Portugal,78.0,15500000.0,1196,6,3,7.9,1.8,37,14,8
+Juanmi,2019-20,20.0,Getafe,es La Liga,"FW,MF",Spain,76.0,9500000.0,696,0,0,2.9,0.3,9,14,2
+Juanmi,2019-20,20.0,Betis,es La Liga,"FW,MF",Spain,76.0,9500000.0,244,0,0,0.7,0.4,5,7,1
+Juanpe,2019-20,22.0,Girona,es La Liga,DF,Spain,77.0,8500000.0,727,0,0,0.1,0.2,3,8,8
+Jubal,2019-20,20.0,Auxerre,fr Ligue 1,DF,Brazil,72.0,3300000.0,2640,6,0,5.2,0.9,15,60,25
+Kenedy,2019-20,18.0,Valladolid,es La Liga,"MF,FW",Brazil,76.0,11500000.0,9,0,0,0.0,0.0,0,0,0
+Koke,2019-20,22.0,Atlético Madrid,es La Liga,MF,Spain,85.0,41500000.0,1926,1,1,1.1,1.4,51,46,20
+Pol Lirola,2019-20,16.0,Marseille,fr Ligue 1,DF,Spain,74.0,6500000.0,680,1,2,0.6,0.7,16,13,4
+Diego Llorente,2019-20,20.0,Betis,es La Liga,DF,Spain,77.0,10500000.0,2519,2,0,1.5,0.3,15,36,43
+Marcos Llorente,2019-20,19.0,Atlético Madrid,es La Liga,"DF,MF",Spain,79.0,16000000.0,2513,2,4,0.8,4.3,56,69,27
+David López,2019-20,24.0,Mallorca,es La Liga,DF,Spain,79.0,11500000.0,169,0,0,0.0,0.0,0,3,1
+David López,2019-20,24.0,Girona,es La Liga,DF,Spain,79.0,11500000.0,2429,1,1,0.9,0.6,24,32,14
+Diego López,2019-20,32.0,Valencia,es La Liga,"MF,FW",Spain,80.0,2000000.0,2737,8,5,6.6,5.0,69,31,16
+Javi López,2019-20,28.0,Real Sociedad,es La Liga,DF,Spain,75.0,3700000.0,1936,0,0,0.1,0.4,20,40,11
+Pau López,2019-20,19.0,Girona,es La Liga,GK,Spain,82.0,21500000.0,45,0,0,0.0,0.0,1,0,0
+Unai López,2019-20,18.0,Rayo Vallecano,es La Liga,MF,Spain,75.0,9000000.0,1707,3,1,1.6,1.0,53,31,21
+Pablo Maffeo,2019-20,16.0,Mallorca,es La Liga,DF,Spain,77.0,10500000.0,2368,0,2,0.3,4.1,60,60,25
+Marcão,2019-20,18.0,Sevilla,es La Liga,DF,Brazil,65.0,600000.0,552,0,0,0.0,0.0,2,10,7
+Marcão,2019-20,17.0,Sevilla,es La Liga,DF,Brazil,72.0,3600000.0,552,0,0,0.0,0.0,2,10,7
+Pablo Marí,2019-20,20.0,Monza,it Serie A,DF,Spain,72.0,3600000.0,1628,0,0,0.2,0.1,16,26,37
+Pablo Marí,2019-20,20.0,Fiorentina,it Serie A,DF,Spain,72.0,3600000.0,1098,0,0,0.1,0.0,10,14,25
+Marquinhos,2019-20,19.0,Paris S-G,fr Ligue 1,DF,Brazil,85.0,43500000.0,1725,2,0,1.1,0.8,31,30,11
+Aarón Martín,2019-20,16.0,Genoa,it Serie A,DF,Spain,77.0,10500000.0,3085,0,8,0.9,5.5,95,71,19
+Iñigo Martínez,2019-20,22.0,Barcelona,es La Liga,DF,Spain,80.0,14000000.0,2490,0,4,0.5,2.6,45,25,18
+Javi Martínez,2019-20,25.0,Osasuna,es La Liga,MF,Spain,83.0,20000000.0,6,0,0,0.0,0.0,0,0,0
+Toni Martínez,2019-20,16.0,Alavés,es La Liga,FW,Spain,67.0,1700000.0,1012,4,0,3.6,0.6,27,12,1
+Omar Mascarell,2019-20,21.0,Mallorca,es La Liga,MF,Spain,78.0,10500000.0,1992,1,0,0.5,0.2,15,27,49
+Clinton Mata,2019-20,21.0,Lyon,fr Ligue 1,DF,Angola,73.0,4800000.0,2370,0,4,0.2,1.4,25,41,46
+Borja Mayoral,2019-20,16.0,Getafe,es La Liga,FW,Spain,76.0,11500000.0,1114,5,1,3.4,0.9,19,5,2
+Brais Méndez,2019-20,17.0,Real Sociedad,es La Liga,MF,Spain,76.0,12000000.0,1531,3,2,3.5,2.0,43,24,7
+Éder Militão,2019-20,16.0,Real Madrid,es La Liga,DF,Brazil,79.0,16000000.0,938,1,1,0.6,0.5,12,19,12
+Luis Milla,2019-20,19.0,Getafe,es La Liga,MF,Spain,73.0,4800000.0,2875,1,4,1.8,3.9,130,61,24
+Pere Milla,2019-20,21.0,Espanyol,es La Liga,"MF,FW",Spain,73.0,5000000.0,456,3,0,1.5,0.3,13,6,3
+Rafa Mir,2019-20,16.0,Valencia,es La Liga,"FW,MF",Spain,71.0,4100000.0,753,1,2,3.0,0.7,11,12,5
+Alberto Moreno,2019-20,21.0,Como,it Serie A,DF,Spain,76.0,7500000.0,1727,0,0,0.4,1.2,36,25,14
+Álex Moreno,2019-20,20.0,Nott'ham Forest,eng Premier League,"DF,MF",Spain,74.0,6000000.0,955,0,1,0.2,1.3,16,25,15
+Gerard Moreno,2019-20,21.0,Villarreal,es La Liga,FW,Spain,81.0,22000000.0,721,3,2,4.2,3.6,39,7,2
+Tete Morente,2019-20,17.0,Lecce,it Serie A,"FW,MF",Spain,67.0,1200000.0,2021,3,2,2.9,1.6,61,27,14
+Jesús Navas,2019-20,28.0,Sevilla,es La Liga,"FW,MF",Spain,81.0,14000000.0,424,1,0,0.5,0.5,15,5,4
+David Neres,2019-20,17.0,Napoli,it Serie A,FW,Brazil,78.0,14500000.0,1283,2,4,2.7,3.5,59,21,7
+Neto,2019-20,21.0,Bournemouth,eng Premier League,GK,Brazil,63.0,350000.0,180,0,0,0.0,0.0,0,0,0
+Neto,2019-20,24.0,Bournemouth,eng Premier League,GK,Brazil,83.0,21000000.0,180,0,0,0.0,0.0,0,0,0
+Unai Núñez,2019-20,17.0,Athletic Club,es La Liga,DF,Spain,75.0,8500000.0,645,0,0,0.2,0.1,2,10,17
+Brian Oliván,2019-20,19.0,Espanyol,es La Liga,DF,Spain,69.0,1200000.0,1017,0,1,0.4,1.1,24,13,10
+Lucas Paquetá,2019-20,16.0,West Ham,eng Premier League,"MF,FW",Brazil,79.0,20500000.0,2380,4,0,5.3,3.1,82,66,18
+Patric,2019-20,20.0,Lazio,it Serie A,DF,Spain,72.0,3200000.0,607,1,0,1.1,0.0,11,9,3
+Patric,2019-20,26.0,Lazio,it Serie A,DF,Brazil,74.0,5500000.0,607,1,0,1.1,0.0,11,9,3
+Rui Patrício,2019-20,26.0,Atalanta,it Serie A,GK,Portugal,83.0,16500000.0,270,0,0,0.0,0.0,0,0,0
+Pedro,2019-20,26.0,Lazio,it Serie A,"FW,MF",Spain,82.0,21000000.0,1102,10,1,5.3,1.7,50,19,3
+Pejiño,2019-20,17.0,Las Palmas,es La Liga,FW,Spain,68.0,1400000.0,16,0,0,0.0,0.0,1,1,0
+Rubén Peña,2019-20,22.0,Osasuna,es La Liga,"FW,DF",Spain,78.0,10000000.0,775,0,0,0.7,0.6,23,12,6
+Andreas Pereira,2019-20,18.0,Fulham,eng Premier League,MF,Brazil,77.0,11500000.0,2013,2,4,3.8,4.6,104,24,8
+Pedro Pereira,2019-20,16.0,Monza,it Serie A,DF,Portugal,70.0,2800000.0,2665,1,3,1.2,1.6,35,53,21
+Ricardo Pereira,2019-20,20.0,Leicester City,eng Premier League,DF,Portugal,81.0,18500000.0,388,0,0,0.1,0.0,3,13,4
+Ayoze Pérez,2019-20,20.0,Villarreal,es La Liga,FW,Spain,76.0,10500000.0,1970,19,2,12.7,3.0,72,27,8
+Luis Pérez,2019-20,19.0,Valladolid,es La Liga,DF,Spain,68.0,1000000.0,2558,0,0,0.2,2.1,53,41,29
+Lucas Perri,2019-20,16.0,Lyon,fr Ligue 1,GK,Brazil,61.0,450000.0,2970,0,0,0.0,0.0,4,1,0
+Daniel Podence,2019-20,18.0,Wolves,eng Premier League,"MF,FW",Portugal,78.0,14000000.0,48,0,0,0.0,0.0,0,0,0
+Portu,2019-20,21.0,Girona,es La Liga,"FW,MF",Spain,80.0,17500000.0,779,1,2,1.6,1.7,25,13,0
+Dani Raba,2019-20,18.0,Leganés,es La Liga,"FW,MF",Spain,73.0,5500000.0,1879,8,6,7.5,5.3,107,37,14
+Raphinha,2019-20,17.0,Barcelona,es La Liga,"FW,MF",Brazil,79.0,17500000.0,2839,18,9,19.2,12.7,163,36,11
+Raúl,2019-20,24.0,Osasuna,es La Liga,"FW,MF",Brazil,80.0,13500000.0,750,4,0,3.5,0.7,16,13,0
+David Raya,2019-20,18.0,Arsenal,eng Premier League,GK,Spain,71.0,2400000.0,3420,0,0,0.0,0.0,5,0,2
+Pepe Reina,2019-20,31.0,Como,it Serie A,GK,Spain,82.0,5000000.0,1034,0,0,0.0,0.0,1,0,0
+Álex Remiro,2019-20,18.0,Real Sociedad,es La Liga,GK,Spain,77.0,8500000.0,3240,0,0,0.0,0.0,6,1,0
+Richarlison,2019-20,16.0,Tottenham,eng Premier League,FW,Brazil,80.0,21000000.0,504,4,1,3.7,0.9,8,5,0
+Diego Rico,2019-20,21.0,Getafe,es La Liga,DF,Spain,76.0,7500000.0,2819,0,3,0.4,2.7,75,81,34
+Luis Rioja,2019-20,20.0,Alavés,es La Liga,FW,Spain,67.0,975000.0,23,0,0,0.0,0.1,1,2,0
+Luis Rioja,2019-20,20.0,Valencia,es La Liga,"MF,FW",Spain,67.0,975000.0,2831,5,3,3.3,4.5,82,33,22
+Sergi Roberto,2019-20,22.0,Como,it Serie A,MF,Spain,83.0,24500000.0,696,0,1,0.7,0.7,24,14,9
+Marc Roca,2019-20,17.0,Betis,es La Liga,MF,Spain,77.0,12500000.0,906,2,2,1.1,1.0,24,20,14
+Rodri,2019-20,17.0,Manchester City,eng Premier League,MF,Spain,82.0,29000000.0,73,0,0,0.0,0.0,2,2,1
+Rodri,2019-20,23.0,Manchester City,eng Premier League,MF,Spain,70.0,1800000.0,73,0,0,0.0,0.0,2,2,1
+Rodri,2019-20,17.0,Betis,es La Liga,FW,Spain,82.0,29000000.0,118,0,0,0.2,0.1,11,2,1
+Rodri,2019-20,23.0,Betis,es La Liga,FW,Spain,70.0,1800000.0,118,0,0,0.2,0.1,11,2,1
+Dani Rodríguez,2019-20,25.0,Mallorca,es La Liga,"MF,FW",Spain,69.0,975000.0,2162,4,7,2.8,3.1,62,49,12
+Oriol Romeu,2019-20,22.0,Girona,es La Liga,MF,Spain,77.0,9000000.0,1356,0,0,0.1,0.3,20,38,12
+Aitor Ruibal,2019-20,17.0,Betis,es La Liga,"DF,FW",Spain,65.0,850000.0,1313,1,3,0.9,2.4,36,32,14
+José Sá,2019-20,21.0,Wolves,eng Premier League,GK,Portugal,77.0,8500000.0,2609,0,0,0.0,0.2,5,2,0
+Jorge Sáenz,2019-20,17.0,Leganés,es La Liga,DF,Spain,70.0,2500000.0,1690,1,0,1.3,0.1,10,37,25
+Iván Sánchez,2019-20,21.0,Valladolid,es La Liga,"MF,FW",Spain,70.0,2100000.0,1404,2,1,0.7,2.9,64,37,14
+Javi Sánchez,2019-20,16.0,Valladolid,es La Liga,DF,Spain,67.0,1200000.0,2026,2,0,0.5,0.3,14,26,22
+Pablo Sarabia,2019-20,21.0,Wolves,eng Premier League,"MF,FW",Spain,83.0,30500000.0,814,3,2,2.9,1.8,28,16,4
+Nélson Semedo,2019-20,20.0,Wolves,eng Premier League,DF,Portugal,81.0,20000000.0,2886,0,4,0.9,2.8,60,62,23
+André Silva,2019-20,18.0,Werder Bremen,de Bundesliga,FW,Portugal,80.0,21000000.0,375,1,0,2.6,0.4,15,2,0
+André Silva,2019-20,16.0,Werder Bremen,de Bundesliga,FW,Brazil,65.0,850000.0,375,1,0,2.6,0.4,15,2,0
+André Silva,2019-20,18.0,RB Leipzig,de Bundesliga,"FW,MF",Portugal,80.0,21000000.0,132,1,2,1.3,0.6,7,1,1
+André Silva,2019-20,16.0,RB Leipzig,de Bundesliga,"FW,MF",Brazil,65.0,850000.0,132,1,2,1.3,0.6,7,1,1
+Bernardo Silva,2019-20,19.0,Manchester City,eng Premier League,"MF,FW",Portugal,86.0,59500000.0,2670,4,4,3.9,5.1,92,56,23
+Rui Silva,2019-20,17.0,Betis,es La Liga,GK,Portugal,66.0,900000.0,1350,0,0,0.0,0.1,5,0,0
+Rui Silva,2019-20,20.0,Betis,es La Liga,GK,Portugal,71.0,2400000.0,1350,0,0,0.0,0.1,5,0,0
+Unai Simón,2019-20,16.0,Athletic Club,es La Liga,GK,Spain,73.0,5500000.0,1890,0,0,0.0,0.0,6,0,1
+Carlos Soler,2019-20,17.0,West Ham,eng Premier League,"MF,FW",Spain,80.0,21000000.0,1409,1,1,1.8,1.4,51,16,8
+David Soria,2019-20,20.0,Getafe,es La Liga,GK,Spain,79.0,10500000.0,3420,0,0,0.0,0.0,8,4,1
+Stoichkov,2019-20,20.0,Alavés,es La Liga,"MF,FW",Spain,64.0,575000.0,699,0,1,1.1,1.2,28,14,1
+Denis Suárez,2019-20,20.0,Villarreal,es La Liga,MF,Spain,79.0,16000000.0,608,1,1,0.9,1.5,28,12,3
+Suso,2019-20,20.0,Sevilla,es La Liga,"FW,MF",Spain,83.0,32000000.0,606,0,2,0.7,1.6,45,10,4
+Álvaro Tejero,2019-20,17.0,Espanyol,es La Liga,"MF,DF",Spain,70.0,2500000.0,1238,1,4,0.6,2.9,55,14,13
+Thiago,2019-20,22.0,Brentford,eng Premier League,"FW,MF",Spain,87.0,51500000.0,175,0,0,0.1,0.1,3,5,2
+Rafael Tolói,2019-20,23.0,Atalanta,it Serie A,DF,Brazil,78.0,10000000.0,468,0,0,0.1,0.2,7,10,8
+Pau Torres,2019-20,17.0,Aston Villa,eng Premier League,DF,Spain,72.0,4000000.0,2020,0,0,0.5,0.1,14,21,10
+Lucas Torró,2019-20,19.0,Osasuna,es La Liga,MF,Spain,74.0,7000000.0,2957,3,0,2.3,1.2,38,74,45
+Óscar Valentín,2019-20,19.0,Rayo Vallecano,es La Liga,MF,Spain,68.0,1000000.0,1835,0,0,0.4,0.9,44,55,21
+Lucas Vázquez,2019-20,22.0,Real Madrid,es La Liga,DF,Spain,83.0,27000000.0,2189,1,5,1.4,4.7,65,58,17
+Nacho Vidal,2019-20,19.0,Osasuna,es La Liga,DF,Spain,71.0,2800000.0,124,0,0,0.0,0.0,0,2,0
+Iván Villar,2019-20,16.0,Celta Vigo,es La Liga,GK,Spain,68.0,950000.0,360,0,0,0.0,0.0,0,0,0
+Viti,2019-20,16.0,Las Palmas,es La Liga,DF,Spain,65.0,975000.0,1982,0,2,0.1,1.4,29,71,27
+Viti,2019-20,16.0,Las Palmas,es La Liga,DF,Spain,62.0,475000.0,1982,0,2,0.1,1.4,29,71,27
+Willian,2019-20,25.0,Fulham,eng Premier League,"FW,MF",Brazil,84.0,30500000.0,257,0,0,0.3,0.5,17,4,1
+Adrián,2020-21,19.0,Betis,es La Liga,GK,Spain,60.0,230000.0,1710,0,0,0.0,0.0,0,0,0
+Adrián,2020-21,27.0,Betis,es La Liga,GK,Spain,76.0,7500000.0,1710,0,0,0.0,0.0,0,0,0
+Raúl Albiol,2020-21,29.0,Villarreal,es La Liga,DF,Spain,84.0,18000000.0,1188,0,0,0.1,0.0,5,10,6
+Alisson,2020-21,22.0,Liverpool,eng Premier League,GK,Brazil,87.0,46000000.0,2508,0,0,0.0,0.6,7,1,0
+Marcos Alonso,2020-21,24.0,Celta Vigo,es La Liga,DF,Spain,83.0,21500000.0,2647,3,0,4.0,1.3,46,35,34
+Angeliño,2020-21,18.0,Roma,it Serie A,DF,Spain,77.0,10500000.0,3177,2,1,1.4,3.7,89,46,28
+Anuar,2020-21,20.0,Valladolid,es La Liga,"MF,FW",Morocco,70.0,2100000.0,1720,2,0,1.7,1.2,25,38,18
+Arthur,2020-21,18.0,Leverkusen,de Bundesliga,DF,Brazil,82.0,32500000.0,752,0,1,0.1,0.4,7,14,9
+Marco Asensio,2020-21,19.0,Aston Villa,eng Premier League,MF,Spain,84.0,41500000.0,743,3,1,4.4,1.0,35,7,2
+Marco Asensio,2020-21,19.0,Paris S-G,fr Ligue 1,"FW,MF",Spain,84.0,41500000.0,618,2,4,5.6,2.7,37,4,0
+Iago Aspas,2020-21,27.0,Celta Vigo,es La Liga,"FW,MF",Spain,84.0,30000000.0,1745,10,5,8.7,4.6,74,13,8
+Kike Barja,2020-21,17.0,Osasuna,es La Liga,"FW,MF",Spain,68.0,1300000.0,315,0,1,0.2,1.2,18,5,3
+Héctor Bellerín,2020-21,19.0,Betis,es La Liga,DF,Spain,80.0,16500000.0,580,0,2,0.2,2.0,12,13,6
+Fran Beltrán,2020-21,16.0,Celta Vigo,es La Liga,MF,Spain,75.0,8000000.0,2421,2,1,1.0,1.8,43,50,26
+Yuri Berchiche,2020-21,25.0,Athletic Club,es La Liga,DF,Spain,77.0,7000000.0,2044,0,2,0.6,2.2,40,33,27
+Bernardo,2020-21,21.0,Bochum,de Bundesliga,DF,Spain,70.0,2100000.0,1782,0,0,0.7,0.7,22,46,26
+Bernardo,2020-21,19.0,Bochum,de Bundesliga,DF,Brazil,75.0,7500000.0,1782,0,0,0.7,0.7,22,46,26
+Beto,2020-21,32.0,Everton,eng Premier League,FW,Portugal,76.0,1000000.0,1534,8,0,8.2,1.2,26,14,4
+Aurélio Buta,2020-21,18.0,Reims,fr Ligue 1,DF,Portugal,71.0,2800000.0,1970,0,1,0.3,0.8,31,37,22
+Sergi Canós,2020-21,18.0,Valencia,es La Liga,"MF,FW",Spain,68.0,1200000.0,370,0,1,0.5,0.2,19,11,5
+Dani Cárdenas,2020-21,17.0,Rayo Vallecano,es La Liga,GK,Spain,63.0,450000.0,540,0,0,0.0,0.0,1,0,0
+Marc Cardona,2020-21,19.0,Las Palmas,es La Liga,"FW,DF",Spain,70.0,2800000.0,132,0,0,0.4,0.0,4,4,0
+Diego Carlos,2020-21,21.0,Aston Villa,eng Premier League,DF,Brazil,79.0,13000000.0,830,0,0,0.6,0.0,4,8,5
+Carmona,2020-21,27.0,Sevilla,es La Liga,DF,Spain,74.0,5500000.0,2942,0,0,0.5,2.0,54,83,68
+William Carvalho,2020-21,22.0,Betis,es La Liga,MF,Portugal,83.0,27000000.0,484,0,0,0.2,0.2,14,9,3
+Casemiro,2020-21,23.0,Manchester Utd,eng Premier League,MF,Brazil,87.0,50500000.0,1494,1,0,1.9,2.3,53,83,14
+Catena,2020-21,20.0,Osasuna,es La Liga,DF,Spain,68.0,1000000.0,3074,1,3,2.2,2.3,29,46,35
+Dani Ceballos,2020-21,18.0,Real Madrid,es La Liga,MF,Spain,81.0,25000000.0,1215,0,0,0.4,1.6,57,41,14
+Chema,2020-21,17.0,Real Madrid,es La Liga,MF,Spain,63.0,650000.0,12,0,0,0.0,0.0,0,0,0
+Chiquinho,2020-21,19.0,Wolves,eng Premier League,MF,Portugal,73.0,5500000.0,7,0,0,0.0,0.0,2,0,0
+Chiquinho,2020-21,19.0,Mallorca,es La Liga,"MF,FW",Portugal,73.0,5500000.0,146,0,0,0.3,0.0,7,1,2
+Pedro Chirivella,2020-21,17.0,Nantes,fr Ligue 1,MF,Spain,66.0,975000.0,2348,0,2,0.5,1.8,55,44,19
+Santi Comesaña,2020-21,18.0,Villarreal,es La Liga,MF,Spain,72.0,4200000.0,2560,4,2,4.6,2.0,78,85,19
+Juan Cruz,2020-21,22.0,Leganés,es La Liga,"FW,MF",Spain,66.0,625000.0,2257,5,4,2.7,4.1,51,32,13
+Danilo,2020-21,23.0,Nott'ham Forest,eng Premier League,"MF,FW",Brazil,72.0,3000000.0,275,0,0,0.0,0.0,7,8,4
+Danilo,2020-21,19.0,Nott'ham Forest,eng Premier League,"MF,FW",Brazil,75.0,9000000.0,275,0,0,0.0,0.0,7,8,4
+Danilo,2020-21,30.0,Nott'ham Forest,eng Premier League,"MF,FW",Brazil,77.0,2700000.0,275,0,0,0.0,0.0,7,8,4
+Danilo,2020-21,23.0,Nott'ham Forest,eng Premier League,"MF,FW",Brazil,79.0,12000000.0,275,0,0,0.0,0.0,7,8,4
+Danilo,2020-21,23.0,Juventus,it Serie A,DF,Brazil,72.0,3000000.0,581,0,1,0.1,0.4,10,10,9
+Danilo,2020-21,19.0,Juventus,it Serie A,DF,Brazil,75.0,9000000.0,581,0,1,0.1,0.4,10,10,9
+Danilo,2020-21,30.0,Juventus,it Serie A,DF,Brazil,77.0,2700000.0,581,0,1,0.1,0.4,10,10,9
+Danilo,2020-21,23.0,Juventus,it Serie A,DF,Brazil,79.0,12000000.0,581,0,1,0.1,0.4,10,10,9
+Dante,2020-21,31.0,Nice,fr Ligue 1,DF,Brazil,80.0,4500000.0,1964,0,0,0.5,0.2,21,32,34
+Sergi Darder,2020-21,21.0,Mallorca,es La Liga,"MF,FW",Spain,79.0,16500000.0,2744,2,6,2.1,3.7,96,40,16
+Rúben Dias,2020-21,17.0,Manchester City,eng Premier League,DF,Portugal,79.0,15000000.0,2271,0,0,1.5,0.3,26,17,20
+Luis Díaz,2020-21,20.0,Liverpool,eng Premier League,FW,Spain,61.0,350000.0,2399,13,5,12.0,5.0,117,39,7
+Pedro Díaz,2020-21,16.0,Rayo Vallecano,es La Liga,MF,Spain,63.0,625000.0,1211,3,0,2.4,2.1,50,23,7
+Dodô,2020-21,16.0,Fiorentina,it Serie A,DF,Brazil,70.0,2600000.0,3025,0,4,1.4,4.2,75,44,34
+Álex Domínguez,2020-21,16.0,Toulouse,fr Ligue 1,GK,Spain,63.0,650000.0,19,0,0,0.0,0.0,0,0,0
+Douglas,2020-21,24.0,Nantes,fr Ligue 1,MF,Brazil,72.0,2600000.0,2307,4,2,3.4,1.5,34,69,32
+Douglas,2020-21,27.0,Nantes,fr Ligue 1,MF,Brazil,67.0,725000.0,2307,4,2,3.4,1.5,34,69,32
+Douglas,2020-21,27.0,Nantes,fr Ligue 1,MF,Brazil,73.0,3900000.0,2307,4,2,3.4,1.5,34,69,32
+Douglas,2020-21,32.0,Nantes,fr Ligue 1,MF,Brazil,77.0,2100000.0,2307,4,2,3.4,1.5,34,69,32
+Domingos Duarte,2020-21,20.0,Getafe,es La Liga,DF,Portugal,72.0,3900000.0,1859,1,0,0.2,0.1,9,28,18
+Ederson,2020-21,21.0,Manchester City,eng Premier League,GK,Brazil,86.0,41500000.0,2320,0,4,0.0,1.5,6,0,1
+Aritz Elustondo,2020-21,20.0,Real Sociedad,es La Liga,DF,Spain,76.0,8500000.0,1457,0,0,0.4,0.2,11,20,11
+Emerson,2020-21,20.0,Milan,it Serie A,DF,Italy,76.0,9000000.0,1377,0,0,0.4,0.7,33,45,14
+Emerson,2020-21,16.0,Milan,it Serie A,DF,Brazil,69.0,1700000.0,1377,0,0,0.4,0.7,33,45,14
+Edu Expósito,2020-21,18.0,Espanyol,es La Liga,MF,Spain,72.0,5500000.0,1045,0,2,1.0,3.2,44,23,15
+Luiz Felipe,2020-21,17.0,Marseille,fr Ligue 1,DF,Brazil,75.0,9000000.0,122,0,0,0.0,0.0,0,4,3
+Kiko Femenía,2020-21,24.0,Villarreal,es La Liga,DF,Spain,76.0,6500000.0,2227,0,1,0.4,1.3,43,50,40
+Bruno Fernandes,2020-21,20.0,Manchester Utd,eng Premier League,MF,Portugal,84.0,40500000.0,3018,8,10,9.9,8.5,193,84,26
+André Ferreira,2020-21,18.0,Valladolid,es La Liga,GK,Portugal,67.0,850000.0,540,0,0,0.0,0.0,1,0,0
+Pablo Fornals,2020-21,19.0,Betis,es La Liga,"MF,FW",Spain,81.0,24500000.0,1827,2,0,1.8,3.3,88,21,23
+Javi Galán,2020-21,20.0,Atlético Madrid,es La Liga,DF,Spain,70.0,2000000.0,1784,0,3,0.2,3.9,33,51,12
+Aleix García,2020-21,17.0,Leverkusen,de Bundesliga,MF,Spain,73.0,7000000.0,1455,3,4,1.0,4.9,60,13,11
+Álvaro García,2020-21,22.0,Rayo Vallecano,es La Liga,"FW,MF",Spain,74.0,6500000.0,2559,4,5,7.6,5.0,104,33,32
+Rubén García,2020-21,21.0,Osasuna,es La Liga,"FW,MF",Spain,73.0,5500000.0,2413,5,5,3.2,3.6,104,52,15
+Unai García,2020-21,22.0,Osasuna,es La Liga,DF,Spain,69.0,1200000.0,65,0,0,0.0,0.0,0,0,0
+André Gomes,2020-21,21.0,Lille,fr Ligue 1,MF,Portugal,80.0,19000000.0,1276,0,0,0.5,0.7,26,27,6
+Moi Gómez,2020-21,20.0,Osasuna,es La Liga,"MF,FW",Spain,74.0,7500000.0,796,0,0,0.5,0.8,19,13,6
+Sergi Gómez,2020-21,22.0,Espanyol,es La Liga,DF,Spain,78.0,11500000.0,664,0,0,0.3,0.0,4,8,7
+Fabio González,2020-21,18.0,Las Palmas,es La Liga,MF,Spain,65.0,700000.0,53,0,0,0.1,0.0,2,0,0
+Sergi Guardiola,2020-21,23.0,Rayo Vallecano,es La Liga,FW,Spain,75.0,8000000.0,362,0,0,2.4,0.1,9,5,1
+Gonçalo Guedes,2020-21,18.0,Wolves,eng Premier League,"MF,FW",Portugal,82.0,29000000.0,995,2,4,3.2,1.3,30,16,5
+Ander Guevara,2020-21,17.0,Alavés,es La Liga,MF,Spain,66.0,1000000.0,1947,0,1,0.9,0.6,41,49,14
+Henrique,2020-21,29.0,Valladolid,es La Liga,DF,Brazil,65.0,325000.0,352,0,0,0.0,0.0,6,6,3
+Henrique,2020-21,20.0,Valladolid,es La Liga,DF,Brazil,64.0,525000.0,352,0,0,0.0,0.0,6,6,3
+Mario Hermoso,2020-21,19.0,Roma,it Serie A,DF,Spain,77.0,11500000.0,251,0,0,0.1,0.0,4,2,4
+Mario Hermoso,2020-21,19.0,Leverkusen,de Bundesliga,DF,Spain,77.0,11500000.0,293,0,0,0.4,0.2,5,0,9
+Javi Hernández,2020-21,25.0,Leganés,es La Liga,DF,Spain,68.0,875000.0,2389,2,1,0.8,1.5,41,26,23
+Javi Hernández,2020-21,16.0,Leganés,es La Liga,DF,Spain,67.0,1500000.0,2389,2,1,0.8,1.5,41,26,23
+Ander Herrera,2020-21,25.0,Athletic Club,es La Liga,MF,Spain,81.0,17500000.0,273,0,0,1.7,0.1,11,8,2
+Sergio Herrera,2020-21,21.0,Osasuna,es La Liga,GK,Spain,71.0,2000000.0,3330,0,0,0.0,0.0,6,2,0
+Borja Iglesias,2020-21,22.0,Celta Vigo,es La Liga,FW,Spain,78.0,13000000.0,1952,11,3,9.3,3.2,36,10,7
+Igor,2020-21,17.0,Brighton,eng Premier League,DF,Brazil,65.0,825000.0,961,0,0,0.0,0.2,14,5,4
+Isco,2020-21,22.0,Betis,es La Liga,MF,Spain,87.0,62500000.0,1547,9,8,8.6,4.4,111,20,11
+Ismaily,2020-21,25.0,Lille,fr Ligue 1,DF,Brazil,80.0,11500000.0,904,0,1,0.7,1.0,24,33,13
+Gabriel Jesus,2020-21,17.0,Arsenal,eng Premier League,FW,Brazil,83.0,41000000.0,608,3,0,3.0,0.7,18,10,4
+Juan Jesus,2020-21,23.0,Napoli,it Serie A,DF,Brazil,77.0,7500000.0,1074,0,1,0.3,0.0,9,25,9
+João Pedro,2020-21,22.0,Brighton,eng Premier League,"FW,MF",Brazil,76.0,9000000.0,1948,10,6,8.9,5.0,72,16,9
+João Pedro,2020-21,18.0,Brighton,eng Premier League,"FW,MF",Brazil,71.0,3000000.0,1948,10,6,8.9,5.0,72,16,9
+João Pedro,2020-21,21.0,Brighton,eng Premier League,"FW,MF",Portugal,66.0,800000.0,1948,10,6,8.9,5.0,72,16,9
+João Pedro,2020-21,21.0,Brighton,eng Premier League,"FW,MF",Brazil,67.0,975000.0,1948,10,6,8.9,5.0,72,16,9
+Joelinton,2020-21,18.0,Newcastle Utd,eng Premier League,"MF,FW",Brazil,76.0,11000000.0,2393,4,3,3.9,2.5,61,57,23
+Joan Jordán,2020-21,20.0,Alavés,es La Liga,MF,Spain,78.0,13500000.0,1414,5,2,4.8,2.3,55,32,9
+Jorginho,2020-21,23.0,Arsenal,eng Premier League,MF,Italy,83.0,30000000.0,704,0,0,0.1,0.4,12,12,7
+Jota,2020-21,23.0,Rennes,fr Ligue 1,"FW,MF",Spain,73.0,4200000.0,334,1,0,1.3,0.3,7,5,3
+Jota,2020-21,22.0,Rennes,fr Ligue 1,"FW,MF",Portugal,71.0,3000000.0,334,1,0,1.3,0.3,7,5,3
+Diogo Jota,2020-21,18.0,Liverpool,eng Premier League,FW,Portugal,78.0,15500000.0,1196,6,3,7.9,1.8,37,14,8
+Juanmi,2020-21,21.0,Getafe,es La Liga,"FW,MF",Spain,76.0,9500000.0,696,0,0,2.9,0.3,9,14,2
+Juanmi,2020-21,21.0,Betis,es La Liga,"FW,MF",Spain,76.0,9500000.0,244,0,0,0.7,0.4,5,7,1
+Juanpe,2020-21,23.0,Girona,es La Liga,DF,Spain,77.0,8500000.0,727,0,0,0.1,0.2,3,8,8
+Jubal,2020-21,21.0,Auxerre,fr Ligue 1,DF,Brazil,72.0,3300000.0,2640,6,0,5.2,0.9,15,60,25
+Kenedy,2020-21,19.0,Valladolid,es La Liga,"MF,FW",Brazil,76.0,11500000.0,9,0,0,0.0,0.0,0,0,0
+Koke,2020-21,23.0,Atlético Madrid,es La Liga,MF,Spain,85.0,41500000.0,1926,1,1,1.1,1.4,51,46,20
+Diogo Leite,2020-21,16.0,Union Berlin,de Bundesliga,DF,Portugal,74.0,8000000.0,2546,1,2,1.4,1.0,33,64,57
+Pol Lirola,2020-21,17.0,Marseille,fr Ligue 1,DF,Spain,74.0,6500000.0,680,1,2,0.6,0.7,16,13,4
+Diego Llorente,2020-21,21.0,Betis,es La Liga,DF,Spain,77.0,10500000.0,2519,2,0,1.5,0.3,15,36,43
+Marcos Llorente,2020-21,20.0,Atlético Madrid,es La Liga,"DF,MF",Spain,79.0,16000000.0,2513,2,4,0.8,4.3,56,69,27
+David López,2020-21,25.0,Mallorca,es La Liga,DF,Spain,79.0,11500000.0,169,0,0,0.0,0.0,0,3,1
+David López,2020-21,25.0,Girona,es La Liga,DF,Spain,79.0,11500000.0,2429,1,1,0.9,0.6,24,32,14
+Diego López,2020-21,33.0,Valencia,es La Liga,"MF,FW",Spain,80.0,2000000.0,2737,8,5,6.6,5.0,69,31,16
+Javi López,2020-21,29.0,Real Sociedad,es La Liga,DF,Spain,75.0,3700000.0,1936,0,0,0.1,0.4,20,40,11
+Pau López,2020-21,20.0,Girona,es La Liga,GK,Spain,82.0,21500000.0,45,0,0,0.0,0.0,1,0,0
+Unai López,2020-21,19.0,Rayo Vallecano,es La Liga,MF,Spain,75.0,9000000.0,1707,3,1,1.6,1.0,53,31,21
+Douglas Luiz,2020-21,16.0,Juventus,it Serie A,MF,Brazil,73.0,6500000.0,529,0,0,0.6,1.0,28,13,4
+Pablo Maffeo,2020-21,17.0,Mallorca,es La Liga,DF,Spain,77.0,10500000.0,2368,0,2,0.3,4.1,60,60,25
+Marcão,2020-21,19.0,Sevilla,es La Liga,DF,Brazil,65.0,600000.0,552,0,0,0.0,0.0,2,10,7
+Marcão,2020-21,18.0,Sevilla,es La Liga,DF,Brazil,72.0,3600000.0,552,0,0,0.0,0.0,2,10,7
+Pablo Marí,2020-21,21.0,Monza,it Serie A,DF,Spain,72.0,3600000.0,1628,0,0,0.2,0.1,16,26,37
+Pablo Marí,2020-21,21.0,Fiorentina,it Serie A,DF,Spain,72.0,3600000.0,1098,0,0,0.1,0.0,10,14,25
+Marquinhos,2020-21,20.0,Paris S-G,fr Ligue 1,DF,Brazil,85.0,43500000.0,1725,2,0,1.1,0.8,31,30,11
+Aarón Martín,2020-21,17.0,Genoa,it Serie A,DF,Spain,77.0,10500000.0,3085,0,8,0.9,5.5,95,71,19
+Iván Martín,2020-21,16.0,Girona,es La Liga,MF,Spain,61.0,475000.0,2039,1,1,1.8,1.9,56,32,11
+Iñigo Martínez,2020-21,23.0,Barcelona,es La Liga,DF,Spain,80.0,14000000.0,2490,0,4,0.5,2.6,45,25,18
+Javi Martínez,2020-21,26.0,Osasuna,es La Liga,MF,Spain,83.0,20000000.0,6,0,0,0.0,0.0,0,0,0
+Toni Martínez,2020-21,17.0,Alavés,es La Liga,FW,Spain,67.0,1700000.0,1012,4,0,3.6,0.6,27,12,1
+Omar Mascarell,2020-21,22.0,Mallorca,es La Liga,MF,Spain,78.0,10500000.0,1992,1,0,0.5,0.2,15,27,49
+Clinton Mata,2020-21,22.0,Lyon,fr Ligue 1,DF,Angola,73.0,4800000.0,2370,0,4,0.2,1.4,25,41,46
+Borja Mayoral,2020-21,17.0,Getafe,es La Liga,FW,Spain,76.0,11500000.0,1114,5,1,3.4,0.9,19,5,2
+Brais Méndez,2020-21,18.0,Real Sociedad,es La Liga,MF,Spain,76.0,12000000.0,1531,3,2,3.5,2.0,43,24,7
+Éder Militão,2020-21,17.0,Real Madrid,es La Liga,DF,Brazil,79.0,16000000.0,938,1,1,0.6,0.5,12,19,12
+Luis Milla,2020-21,20.0,Getafe,es La Liga,MF,Spain,73.0,4800000.0,2875,1,4,1.8,3.9,130,61,24
+Pere Milla,2020-21,22.0,Espanyol,es La Liga,"MF,FW",Spain,73.0,5000000.0,456,3,0,1.5,0.3,13,6,3
+Rafa Mir,2020-21,17.0,Valencia,es La Liga,"FW,MF",Spain,71.0,4100000.0,753,1,2,3.0,0.7,11,12,5
+Alberto Moreno,2020-21,22.0,Como,it Serie A,DF,Spain,76.0,7500000.0,1727,0,0,0.4,1.2,36,25,14
+Álex Moreno,2020-21,21.0,Nott'ham Forest,eng Premier League,"DF,MF",Spain,74.0,6000000.0,955,0,1,0.2,1.3,16,25,15
+Gerard Moreno,2020-21,22.0,Villarreal,es La Liga,FW,Spain,81.0,22000000.0,721,3,2,4.2,3.6,39,7,2
+Tete Morente,2020-21,18.0,Lecce,it Serie A,"FW,MF",Spain,67.0,1200000.0,2021,3,2,2.9,1.6,61,27,14
+Manu Morlanes,2020-21,16.0,Mallorca,es La Liga,MF,Spain,71.0,3700000.0,1338,0,0,0.6,0.3,35,43,24
+Jesús Navas,2020-21,29.0,Sevilla,es La Liga,"FW,MF",Spain,81.0,14000000.0,424,1,0,0.5,0.5,15,5,4
+David Neres,2020-21,18.0,Napoli,it Serie A,FW,Brazil,78.0,14500000.0,1283,2,4,2.7,3.5,59,21,7
+Neto,2020-21,22.0,Bournemouth,eng Premier League,GK,Brazil,63.0,350000.0,180,0,0,0.0,0.0,0,0,0
+Neto,2020-21,25.0,Bournemouth,eng Premier League,GK,Brazil,83.0,21000000.0,180,0,0,0.0,0.0,0,0,0
+Unai Núñez,2020-21,18.0,Athletic Club,es La Liga,DF,Spain,75.0,8500000.0,645,0,0,0.2,0.1,2,10,17
+Brian Oliván,2020-21,20.0,Espanyol,es La Liga,DF,Spain,69.0,1200000.0,1017,0,1,0.4,1.1,24,13,10
+Dani Olmo,2020-21,16.0,Barcelona,es La Liga,"MF,FW",Spain,76.0,12000000.0,1212,10,3,6.5,3.0,66,16,3
+Lucas Paquetá,2020-21,17.0,West Ham,eng Premier League,"MF,FW",Brazil,79.0,20500000.0,2380,4,0,5.3,3.1,82,66,18
+Patric,2020-21,21.0,Lazio,it Serie A,DF,Spain,72.0,3200000.0,607,1,0,1.1,0.0,11,9,3
+Patric,2020-21,27.0,Lazio,it Serie A,DF,Brazil,74.0,5500000.0,607,1,0,1.1,0.0,11,9,3
+Rui Patrício,2020-21,27.0,Atalanta,it Serie A,GK,Portugal,83.0,16500000.0,270,0,0,0.0,0.0,0,0,0
+Pedro,2020-21,27.0,Lazio,it Serie A,"FW,MF",Spain,82.0,21000000.0,1102,10,1,5.3,1.7,50,19,3
+Adrià Pedrosa,2020-21,16.0,Sevilla,es La Liga,DF,Spain,63.0,525000.0,2298,1,1,0.9,1.6,47,56,24
+Pejiño,2020-21,18.0,Las Palmas,es La Liga,FW,Spain,68.0,1400000.0,16,0,0,0.0,0.0,1,1,0
+Iñaki Peña,2020-21,16.0,Barcelona,es La Liga,GK,Spain,62.0,525000.0,1396,0,0,0.0,0.0,2,0,0
+Rubén Peña,2020-21,23.0,Osasuna,es La Liga,"FW,DF",Spain,78.0,10000000.0,775,0,0,0.7,0.6,23,12,6
+Andreas Pereira,2020-21,19.0,Fulham,eng Premier League,MF,Brazil,77.0,11500000.0,2013,2,4,3.8,4.6,104,24,8
+Pedro Pereira,2020-21,17.0,Monza,it Serie A,DF,Portugal,70.0,2800000.0,2665,1,3,1.2,1.6,35,53,21
+Ricardo Pereira,2020-21,21.0,Leicester City,eng Premier League,DF,Portugal,81.0,18500000.0,388,0,0,0.1,0.0,3,13,4
+Ayoze Pérez,2020-21,21.0,Villarreal,es La Liga,FW,Spain,76.0,10500000.0,1970,19,2,12.7,3.0,72,27,8
+Luis Pérez,2020-21,20.0,Valladolid,es La Liga,DF,Spain,68.0,1000000.0,2558,0,0,0.2,2.1,53,41,29
+Lucas Perri,2020-21,17.0,Lyon,fr Ligue 1,GK,Brazil,61.0,450000.0,2970,0,0,0.0,0.0,4,1,0
+Daniel Podence,2020-21,19.0,Wolves,eng Premier League,"MF,FW",Portugal,78.0,14000000.0,48,0,0,0.0,0.0,0,0,0
+Portu,2020-21,22.0,Girona,es La Liga,"FW,MF",Spain,80.0,17500000.0,779,1,2,1.6,1.7,25,13,0
+Dani Raba,2020-21,19.0,Leganés,es La Liga,"FW,MF",Spain,73.0,5500000.0,1879,8,6,7.5,5.3,107,37,14
+Raphinha,2020-21,18.0,Barcelona,es La Liga,"FW,MF",Brazil,79.0,17500000.0,2839,18,9,19.2,12.7,163,36,11
+Raúl,2020-21,25.0,Osasuna,es La Liga,"FW,MF",Brazil,80.0,13500000.0,750,4,0,3.5,0.7,16,13,0
+David Raya,2020-21,19.0,Arsenal,eng Premier League,GK,Spain,71.0,2400000.0,3420,0,0,0.0,0.0,5,0,2
+Pepe Reina,2020-21,32.0,Como,it Serie A,GK,Spain,82.0,5000000.0,1034,0,0,0.0,0.0,1,0,0
+Álex Remiro,2020-21,19.0,Real Sociedad,es La Liga,GK,Spain,77.0,8500000.0,3240,0,0,0.0,0.0,6,1,0
+Richarlison,2020-21,17.0,Tottenham,eng Premier League,FW,Brazil,80.0,21000000.0,504,4,1,3.7,0.9,8,5,0
+Diego Rico,2020-21,22.0,Getafe,es La Liga,DF,Spain,76.0,7500000.0,2819,0,3,0.4,2.7,75,81,34
+Luis Rioja,2020-21,21.0,Alavés,es La Liga,FW,Spain,67.0,975000.0,23,0,0,0.0,0.1,1,2,0
+Luis Rioja,2020-21,21.0,Valencia,es La Liga,"MF,FW",Spain,67.0,975000.0,2831,5,3,3.3,4.5,82,33,22
+Sergi Roberto,2020-21,23.0,Como,it Serie A,MF,Spain,83.0,24500000.0,696,0,1,0.7,0.7,24,14,9
+Marc Roca,2020-21,18.0,Betis,es La Liga,MF,Spain,77.0,12500000.0,906,2,2,1.1,1.0,24,20,14
+Rodri,2020-21,18.0,Manchester City,eng Premier League,MF,Spain,82.0,29000000.0,73,0,0,0.0,0.0,2,2,1
+Rodri,2020-21,24.0,Manchester City,eng Premier League,MF,Spain,70.0,1800000.0,73,0,0,0.0,0.0,2,2,1
+Rodri,2020-21,18.0,Betis,es La Liga,FW,Spain,82.0,29000000.0,118,0,0,0.2,0.1,11,2,1
+Rodri,2020-21,24.0,Betis,es La Liga,FW,Spain,70.0,1800000.0,118,0,0,0.2,0.1,11,2,1
+Dani Rodríguez,2020-21,26.0,Mallorca,es La Liga,"MF,FW",Spain,69.0,975000.0,2162,4,7,2.8,3.1,62,49,12
+Oriol Romeu,2020-21,23.0,Girona,es La Liga,MF,Spain,77.0,9000000.0,1356,0,0,0.1,0.3,20,38,12
+Aitor Ruibal,2020-21,18.0,Betis,es La Liga,"DF,FW",Spain,65.0,850000.0,1313,1,3,0.9,2.4,36,32,14
+José Sá,2020-21,22.0,Wolves,eng Premier League,GK,Portugal,77.0,8500000.0,2609,0,0,0.0,0.2,5,2,0
+Jorge Sáenz,2020-21,18.0,Leganés,es La Liga,DF,Spain,70.0,2500000.0,1690,1,0,1.3,0.1,10,37,25
+Iván Sánchez,2020-21,22.0,Valladolid,es La Liga,"MF,FW",Spain,70.0,2100000.0,1404,2,1,0.7,2.9,64,37,14
+Javi Sánchez,2020-21,17.0,Valladolid,es La Liga,DF,Spain,67.0,1200000.0,2026,2,0,0.5,0.3,14,26,22
+Pablo Sarabia,2020-21,22.0,Wolves,eng Premier League,"MF,FW",Spain,83.0,30500000.0,814,3,2,2.9,1.8,28,16,4
+Nélson Semedo,2020-21,21.0,Wolves,eng Premier League,DF,Portugal,81.0,20000000.0,2886,0,4,0.9,2.8,60,62,23
+André Silva,2020-21,19.0,Werder Bremen,de Bundesliga,FW,Portugal,80.0,21000000.0,375,1,0,2.6,0.4,15,2,0
+André Silva,2020-21,17.0,Werder Bremen,de Bundesliga,FW,Brazil,65.0,850000.0,375,1,0,2.6,0.4,15,2,0
+André Silva,2020-21,19.0,RB Leipzig,de Bundesliga,"FW,MF",Portugal,80.0,21000000.0,132,1,2,1.3,0.6,7,1,1
+André Silva,2020-21,17.0,RB Leipzig,de Bundesliga,"FW,MF",Brazil,65.0,850000.0,132,1,2,1.3,0.6,7,1,1
+Bernardo Silva,2020-21,20.0,Manchester City,eng Premier League,"MF,FW",Portugal,86.0,59500000.0,2670,4,4,3.9,5.1,92,56,23
+Rui Silva,2020-21,18.0,Betis,es La Liga,GK,Portugal,66.0,900000.0,1350,0,0,0.0,0.1,5,0,0
+Rui Silva,2020-21,21.0,Betis,es La Liga,GK,Portugal,71.0,2400000.0,1350,0,0,0.0,0.1,5,0,0
+Unai Simón,2020-21,17.0,Athletic Club,es La Liga,GK,Spain,73.0,5500000.0,1890,0,0,0.0,0.0,6,0,1
+Carlos Soler,2020-21,18.0,West Ham,eng Premier League,"MF,FW",Spain,80.0,21000000.0,1409,1,1,1.8,1.4,51,16,8
+David Soria,2020-21,21.0,Getafe,es La Liga,GK,Spain,79.0,10500000.0,3420,0,0,0.0,0.0,8,4,1
+Stoichkov,2020-21,21.0,Alavés,es La Liga,"MF,FW",Spain,64.0,575000.0,699,0,1,1.1,1.2,28,14,1
+Denis Suárez,2020-21,21.0,Villarreal,es La Liga,MF,Spain,79.0,16000000.0,608,1,1,0.9,1.5,28,12,3
+Suso,2020-21,21.0,Sevilla,es La Liga,"FW,MF",Spain,83.0,32000000.0,606,0,2,0.7,1.6,45,10,4
+Álvaro Tejero,2020-21,18.0,Espanyol,es La Liga,"MF,DF",Spain,70.0,2500000.0,1238,1,4,0.6,2.9,55,14,13
+Thiago,2020-21,23.0,Brentford,eng Premier League,"FW,MF",Spain,87.0,51500000.0,175,0,0,0.1,0.1,3,5,2
+Rafael Tolói,2020-21,24.0,Atalanta,it Serie A,DF,Brazil,78.0,10000000.0,468,0,0,0.1,0.2,7,10,8
+Pau Torres,2020-21,18.0,Aston Villa,eng Premier League,DF,Spain,72.0,4000000.0,2020,0,0,0.5,0.1,14,21,10
+Lucas Torró,2020-21,20.0,Osasuna,es La Liga,MF,Spain,74.0,7000000.0,2957,3,0,2.3,1.2,38,74,45
+Óscar Valentín,2020-21,20.0,Rayo Vallecano,es La Liga,MF,Spain,68.0,1000000.0,1835,0,0,0.4,0.9,44,55,21
+Lucas Vázquez,2020-21,23.0,Real Madrid,es La Liga,DF,Spain,83.0,27000000.0,2189,1,5,1.4,4.7,65,58,17
+Nacho Vidal,2020-21,20.0,Osasuna,es La Liga,DF,Spain,71.0,2800000.0,124,0,0,0.0,0.0,0,2,0
+Iván Villar,2020-21,17.0,Celta Vigo,es La Liga,GK,Spain,68.0,950000.0,360,0,0,0.0,0.0,0,0,0
+Viti,2020-21,17.0,Las Palmas,es La Liga,DF,Spain,65.0,975000.0,1982,0,2,0.1,1.4,29,71,27
+Viti,2020-21,17.0,Las Palmas,es La Liga,DF,Spain,62.0,475000.0,1982,0,2,0.1,1.4,29,71,27
+Willian,2020-21,26.0,Fulham,eng Premier League,"FW,MF",Brazil,84.0,30500000.0,257,0,0,0.3,0.5,17,4,1
+Adrián,2021-22,20.0,Betis,es La Liga,GK,Spain,60.0,230000.0,1710,0,0,0.0,0.0,0,0,0
+Adrián,2021-22,28.0,Betis,es La Liga,GK,Spain,76.0,7500000.0,1710,0,0,0.0,0.0,0,0,0
+Raúl Albiol,2021-22,30.0,Villarreal,es La Liga,DF,Spain,84.0,18000000.0,1188,0,0,0.1,0.0,5,10,6
+Alisson,2021-22,23.0,Liverpool,eng Premier League,GK,Brazil,87.0,46000000.0,2508,0,0,0.0,0.6,7,1,0
+Marcos Alonso,2021-22,25.0,Celta Vigo,es La Liga,DF,Spain,83.0,21500000.0,2647,3,0,4.0,1.3,46,35,34
+Angeliño,2021-22,19.0,Roma,it Serie A,DF,Spain,77.0,10500000.0,3177,2,1,1.4,3.7,89,46,28
+Anuar,2021-22,21.0,Valladolid,es La Liga,"MF,FW",Morocco,70.0,2100000.0,1720,2,0,1.7,1.2,25,38,18
+Arthur,2021-22,19.0,Leverkusen,de Bundesliga,DF,Brazil,82.0,32500000.0,752,0,1,0.1,0.4,7,14,9
+Marco Asensio,2021-22,20.0,Aston Villa,eng Premier League,MF,Spain,84.0,41500000.0,743,3,1,4.4,1.0,35,7,2
+Marco Asensio,2021-22,20.0,Paris S-G,fr Ligue 1,"FW,MF",Spain,84.0,41500000.0,618,2,4,5.6,2.7,37,4,0
+Iago Aspas,2021-22,28.0,Celta Vigo,es La Liga,"FW,MF",Spain,84.0,30000000.0,1745,10,5,8.7,4.6,74,13,8
+Kike Barja,2021-22,18.0,Osasuna,es La Liga,"FW,MF",Spain,68.0,1300000.0,315,0,1,0.2,1.2,18,5,3
+Héctor Bellerín,2021-22,20.0,Betis,es La Liga,DF,Spain,80.0,16500000.0,580,0,2,0.2,2.0,12,13,6
+Fran Beltrán,2021-22,17.0,Celta Vigo,es La Liga,MF,Spain,75.0,8000000.0,2421,2,1,1.0,1.8,43,50,26
+Yuri Berchiche,2021-22,26.0,Athletic Club,es La Liga,DF,Spain,77.0,7000000.0,2044,0,2,0.6,2.2,40,33,27
+Bernardo,2021-22,22.0,Bochum,de Bundesliga,DF,Spain,70.0,2100000.0,1782,0,0,0.7,0.7,22,46,26
+Bernardo,2021-22,20.0,Bochum,de Bundesliga,DF,Brazil,75.0,7500000.0,1782,0,0,0.7,0.7,22,46,26
+Beto,2021-22,33.0,Everton,eng Premier League,FW,Portugal,76.0,1000000.0,1534,8,0,8.2,1.2,26,14,4
+Aurélio Buta,2021-22,19.0,Reims,fr Ligue 1,DF,Portugal,71.0,2800000.0,1970,0,1,0.3,0.8,31,37,22
+Sergi Canós,2021-22,19.0,Valencia,es La Liga,"MF,FW",Spain,68.0,1200000.0,370,0,1,0.5,0.2,19,11,5
+Dani Cárdenas,2021-22,18.0,Rayo Vallecano,es La Liga,GK,Spain,63.0,450000.0,540,0,0,0.0,0.0,1,0,0
+Marc Cardona,2021-22,20.0,Las Palmas,es La Liga,"FW,DF",Spain,70.0,2800000.0,132,0,0,0.4,0.0,4,4,0
+Diego Carlos,2021-22,22.0,Aston Villa,eng Premier League,DF,Brazil,79.0,13000000.0,830,0,0,0.6,0.0,4,8,5
+Carmona,2021-22,28.0,Sevilla,es La Liga,DF,Spain,74.0,5500000.0,2942,0,0,0.5,2.0,54,83,68
+William Carvalho,2021-22,23.0,Betis,es La Liga,MF,Portugal,83.0,27000000.0,484,0,0,0.2,0.2,14,9,3
+Casemiro,2021-22,24.0,Manchester Utd,eng Premier League,MF,Brazil,87.0,50500000.0,1494,1,0,1.9,2.3,53,83,14
+Catena,2021-22,21.0,Osasuna,es La Liga,DF,Spain,68.0,1000000.0,3074,1,3,2.2,2.3,29,46,35
+Dani Ceballos,2021-22,19.0,Real Madrid,es La Liga,MF,Spain,81.0,25000000.0,1215,0,0,0.4,1.6,57,41,14
+Chema,2021-22,18.0,Real Madrid,es La Liga,MF,Spain,63.0,650000.0,12,0,0,0.0,0.0,0,0,0
+Chiquinho,2021-22,20.0,Wolves,eng Premier League,MF,Portugal,73.0,5500000.0,7,0,0,0.0,0.0,2,0,0
+Chiquinho,2021-22,20.0,Mallorca,es La Liga,"MF,FW",Portugal,73.0,5500000.0,146,0,0,0.3,0.0,7,1,2
+Pedro Chirivella,2021-22,18.0,Nantes,fr Ligue 1,MF,Spain,66.0,975000.0,2348,0,2,0.5,1.8,55,44,19
+Santi Comesaña,2021-22,19.0,Villarreal,es La Liga,MF,Spain,72.0,4200000.0,2560,4,2,4.6,2.0,78,85,19
+Juan Cruz,2021-22,23.0,Leganés,es La Liga,"FW,MF",Spain,66.0,625000.0,2257,5,4,2.7,4.1,51,32,13
+Jorge Cuenca,2021-22,16.0,Fulham,eng Premier League,DF,Spain,65.0,850000.0,351,0,0,0.0,0.0,1,6,2
+Matheus Cunha,2021-22,16.0,Wolves,eng Premier League,"MF,FW",Brazil,72.0,6500000.0,2597,15,6,8.6,7.7,132,38,17
+Diogo Dalot,2021-22,16.0,Manchester Utd,eng Premier League,DF,Portugal,73.0,6000000.0,2814,0,3,2.0,2.0,74,68,37
+Danilo,2021-22,16.0,Nott'ham Forest,eng Premier League,"MF,FW",Brazil,65.0,1200000.0,275,0,0,0.0,0.0,7,8,4
+Danilo,2021-22,24.0,Nott'ham Forest,eng Premier League,"MF,FW",Brazil,72.0,3000000.0,275,0,0,0.0,0.0,7,8,4
+Danilo,2021-22,20.0,Nott'ham Forest,eng Premier League,"MF,FW",Brazil,75.0,9000000.0,275,0,0,0.0,0.0,7,8,4
+Danilo,2021-22,31.0,Nott'ham Forest,eng Premier League,"MF,FW",Brazil,77.0,2700000.0,275,0,0,0.0,0.0,7,8,4
+Danilo,2021-22,24.0,Nott'ham Forest,eng Premier League,"MF,FW",Brazil,79.0,12000000.0,275,0,0,0.0,0.0,7,8,4
+Danilo,2021-22,16.0,Juventus,it Serie A,DF,Brazil,65.0,1200000.0,581,0,1,0.1,0.4,10,10,9
+Danilo,2021-22,24.0,Juventus,it Serie A,DF,Brazil,72.0,3000000.0,581,0,1,0.1,0.4,10,10,9
+Danilo,2021-22,20.0,Juventus,it Serie A,DF,Brazil,75.0,9000000.0,581,0,1,0.1,0.4,10,10,9
+Danilo,2021-22,31.0,Juventus,it Serie A,DF,Brazil,77.0,2700000.0,581,0,1,0.1,0.4,10,10,9
+Danilo,2021-22,24.0,Juventus,it Serie A,DF,Brazil,79.0,12000000.0,581,0,1,0.1,0.4,10,10,9
+Dante,2021-22,32.0,Nice,fr Ligue 1,DF,Brazil,80.0,4500000.0,1964,0,0,0.5,0.2,21,32,34
+Sergi Darder,2021-22,22.0,Mallorca,es La Liga,"MF,FW",Spain,79.0,16500000.0,2744,2,6,2.1,3.7,96,40,16
+Rúben Dias,2021-22,18.0,Manchester City,eng Premier League,DF,Portugal,79.0,15000000.0,2271,0,0,1.5,0.3,26,17,20
+Luis Díaz,2021-22,21.0,Liverpool,eng Premier League,FW,Spain,61.0,350000.0,2399,13,5,12.0,5.0,117,39,7
+Pedro Díaz,2021-22,17.0,Rayo Vallecano,es La Liga,MF,Spain,63.0,625000.0,1211,3,0,2.4,2.1,50,23,7
+Dodô,2021-22,17.0,Fiorentina,it Serie A,DF,Brazil,70.0,2600000.0,3025,0,4,1.4,4.2,75,44,34
+Álex Domínguez,2021-22,17.0,Toulouse,fr Ligue 1,GK,Spain,63.0,650000.0,19,0,0,0.0,0.0,0,0,0
+Douglas,2021-22,25.0,Nantes,fr Ligue 1,MF,Brazil,72.0,2600000.0,2307,4,2,3.4,1.5,34,69,32
+Douglas,2021-22,28.0,Nantes,fr Ligue 1,MF,Brazil,67.0,725000.0,2307,4,2,3.4,1.5,34,69,32
+Douglas,2021-22,28.0,Nantes,fr Ligue 1,MF,Brazil,73.0,3900000.0,2307,4,2,3.4,1.5,34,69,32
+Douglas,2021-22,33.0,Nantes,fr Ligue 1,MF,Brazil,77.0,2100000.0,2307,4,2,3.4,1.5,34,69,32
+Domingos Duarte,2021-22,21.0,Getafe,es La Liga,DF,Portugal,72.0,3900000.0,1859,1,0,0.2,0.1,9,28,18
+Hugo Duro,2021-22,16.0,Valencia,es La Liga,FW,Spain,64.0,950000.0,2166,11,2,9.4,1.3,29,13,10
+Ederson,2021-22,22.0,Manchester City,eng Premier League,GK,Brazil,86.0,41500000.0,2320,0,4,0.0,1.5,6,0,1
+Aritz Elustondo,2021-22,21.0,Real Sociedad,es La Liga,DF,Spain,76.0,8500000.0,1457,0,0,0.4,0.2,11,20,11
+Emerson,2021-22,21.0,Milan,it Serie A,DF,Italy,76.0,9000000.0,1377,0,0,0.4,0.7,33,45,14
+Emerson,2021-22,17.0,Milan,it Serie A,DF,Brazil,69.0,1700000.0,1377,0,0,0.4,0.7,33,45,14
+Edu Expósito,2021-22,19.0,Espanyol,es La Liga,MF,Spain,72.0,5500000.0,1045,0,2,1.0,3.2,44,23,15
+Luiz Felipe,2021-22,18.0,Marseille,fr Ligue 1,DF,Brazil,75.0,9000000.0,122,0,0,0.0,0.0,0,4,3
+João Félix,2021-22,16.0,Chelsea,eng Premier League,"FW,MF",Portugal,76.0,14000000.0,369,1,1,2.2,1.0,18,8,3
+João Félix,2021-22,16.0,Milan,it Serie A,MF,Portugal,76.0,14000000.0,760,2,0,2.7,1.2,35,6,1
+Kiko Femenía,2021-22,25.0,Villarreal,es La Liga,DF,Spain,76.0,6500000.0,2227,0,1,0.4,1.3,43,50,40
+Bruno Fernandes,2021-22,21.0,Manchester Utd,eng Premier League,MF,Portugal,84.0,40500000.0,3018,8,10,9.9,8.5,193,84,26
+André Ferreira,2021-22,19.0,Valladolid,es La Liga,GK,Portugal,67.0,850000.0,540,0,0,0.0,0.0,1,0,0
+Pablo Fornals,2021-22,20.0,Betis,es La Liga,"MF,FW",Spain,81.0,24500000.0,1827,2,0,1.8,3.3,88,21,23
+Javi Galán,2021-22,21.0,Atlético Madrid,es La Liga,DF,Spain,70.0,2000000.0,1784,0,3,0.2,3.9,33,51,12
+Aleix García,2021-22,18.0,Leverkusen,de Bundesliga,MF,Spain,73.0,7000000.0,1455,3,4,1.0,4.9,60,13,11
+Álvaro García,2021-22,23.0,Rayo Vallecano,es La Liga,"FW,MF",Spain,74.0,6500000.0,2559,4,5,7.6,5.0,104,33,32
+Rubén García,2021-22,22.0,Osasuna,es La Liga,"FW,MF",Spain,73.0,5500000.0,2413,5,5,3.2,3.6,104,52,15
+Unai García,2021-22,23.0,Osasuna,es La Liga,DF,Spain,69.0,1200000.0,65,0,0,0.0,0.0,0,0,0
+André Gomes,2021-22,22.0,Lille,fr Ligue 1,MF,Portugal,80.0,19000000.0,1276,0,0,0.5,0.7,26,27,6
+Moi Gómez,2021-22,21.0,Osasuna,es La Liga,"MF,FW",Spain,74.0,7500000.0,796,0,0,0.5,0.8,19,13,6
+Sergi Gómez,2021-22,23.0,Espanyol,es La Liga,DF,Spain,78.0,11500000.0,664,0,0,0.3,0.0,4,8,7
+Fabio González,2021-22,19.0,Las Palmas,es La Liga,MF,Spain,65.0,700000.0,53,0,0,0.1,0.0,2,0,0
+Sergi Guardiola,2021-22,24.0,Rayo Vallecano,es La Liga,FW,Spain,75.0,8000000.0,362,0,0,2.4,0.1,9,5,1
+Gonçalo Guedes,2021-22,19.0,Wolves,eng Premier League,"MF,FW",Portugal,82.0,29000000.0,995,2,4,3.2,1.3,30,16,5
+Ander Guevara,2021-22,18.0,Alavés,es La Liga,MF,Spain,66.0,1000000.0,1947,0,1,0.9,0.6,41,49,14
+Henrique,2021-22,30.0,Valladolid,es La Liga,DF,Brazil,65.0,325000.0,352,0,0,0.0,0.0,6,6,3
+Henrique,2021-22,21.0,Valladolid,es La Liga,DF,Brazil,64.0,525000.0,352,0,0,0.0,0.0,6,6,3
+Mario Hermoso,2021-22,20.0,Roma,it Serie A,DF,Spain,77.0,11500000.0,251,0,0,0.1,0.0,4,2,4
+Mario Hermoso,2021-22,20.0,Leverkusen,de Bundesliga,DF,Spain,77.0,11500000.0,293,0,0,0.4,0.2,5,0,9
+Javi Hernández,2021-22,26.0,Leganés,es La Liga,DF,Spain,68.0,875000.0,2389,2,1,0.8,1.5,41,26,23
+Javi Hernández,2021-22,17.0,Leganés,es La Liga,DF,Spain,67.0,1500000.0,2389,2,1,0.8,1.5,41,26,23
+Ander Herrera,2021-22,26.0,Athletic Club,es La Liga,MF,Spain,81.0,17500000.0,273,0,0,1.7,0.1,11,8,2
+Sergio Herrera,2021-22,22.0,Osasuna,es La Liga,GK,Spain,71.0,2000000.0,3330,0,0,0.0,0.0,6,2,0
+Borja Iglesias,2021-22,23.0,Celta Vigo,es La Liga,FW,Spain,78.0,13000000.0,1952,11,3,9.3,3.2,36,10,7
+Igor,2021-22,18.0,Brighton,eng Premier League,DF,Brazil,65.0,825000.0,961,0,0,0.0,0.2,14,5,4
+Isco,2021-22,23.0,Betis,es La Liga,MF,Spain,87.0,62500000.0,1547,9,8,8.6,4.4,111,20,11
+Ismaily,2021-22,26.0,Lille,fr Ligue 1,DF,Brazil,80.0,11500000.0,904,0,1,0.7,1.0,24,33,13
+Gabriel Jesus,2021-22,18.0,Arsenal,eng Premier League,FW,Brazil,83.0,41000000.0,608,3,0,3.0,0.7,18,10,4
+Juan Jesus,2021-22,24.0,Napoli,it Serie A,DF,Brazil,77.0,7500000.0,1074,0,1,0.3,0.0,9,25,9
+João Pedro,2021-22,23.0,Brighton,eng Premier League,"FW,MF",Brazil,76.0,9000000.0,1948,10,6,8.9,5.0,72,16,9
+João Pedro,2021-22,19.0,Brighton,eng Premier League,"FW,MF",Brazil,71.0,3000000.0,1948,10,6,8.9,5.0,72,16,9
+João Pedro,2021-22,22.0,Brighton,eng Premier League,"FW,MF",Portugal,66.0,800000.0,1948,10,6,8.9,5.0,72,16,9
+João Pedro,2021-22,22.0,Brighton,eng Premier League,"FW,MF",Brazil,67.0,975000.0,1948,10,6,8.9,5.0,72,16,9
+Joelinton,2021-22,19.0,Newcastle Utd,eng Premier League,"MF,FW",Brazil,76.0,11000000.0,2393,4,3,3.9,2.5,61,57,23
+Joan Jordán,2021-22,21.0,Alavés,es La Liga,MF,Spain,78.0,13500000.0,1414,5,2,4.8,2.3,55,32,9
+Jorginho,2021-22,24.0,Arsenal,eng Premier League,MF,Italy,83.0,30000000.0,704,0,0,0.1,0.4,12,12,7
+Jota,2021-22,24.0,Rennes,fr Ligue 1,"FW,MF",Spain,73.0,4200000.0,334,1,0,1.3,0.3,7,5,3
+Jota,2021-22,23.0,Rennes,fr Ligue 1,"FW,MF",Portugal,71.0,3000000.0,334,1,0,1.3,0.3,7,5,3
+Jota,2021-22,16.0,Rennes,fr Ligue 1,"FW,MF",Portugal,71.0,5000000.0,334,1,0,1.3,0.3,7,5,3
+Diogo Jota,2021-22,19.0,Liverpool,eng Premier League,FW,Portugal,78.0,15500000.0,1196,6,3,7.9,1.8,37,14,8
+Juanmi,2021-22,22.0,Getafe,es La Liga,"FW,MF",Spain,76.0,9500000.0,696,0,0,2.9,0.3,9,14,2
+Juanmi,2021-22,22.0,Betis,es La Liga,"FW,MF",Spain,76.0,9500000.0,244,0,0,0.7,0.4,5,7,1
+Juanpe,2021-22,24.0,Girona,es La Liga,DF,Spain,77.0,8500000.0,727,0,0,0.1,0.2,3,8,8
+Jubal,2021-22,22.0,Auxerre,fr Ligue 1,DF,Brazil,72.0,3300000.0,2640,6,0,5.2,0.9,15,60,25
+Kenedy,2021-22,20.0,Valladolid,es La Liga,"MF,FW",Brazil,76.0,11500000.0,9,0,0,0.0,0.0,0,0,0
+Koke,2021-22,24.0,Atlético Madrid,es La Liga,MF,Spain,85.0,41500000.0,1926,1,1,1.1,1.4,51,46,20
+Rafael Leão,2021-22,16.0,Milan,it Serie A,FW,Portugal,74.0,10000000.0,2323,8,8,7.6,8.4,113,16,6
+Diogo Leite,2021-22,17.0,Union Berlin,de Bundesliga,DF,Portugal,74.0,8000000.0,2546,1,2,1.4,1.0,33,64,57
+Pol Lirola,2021-22,18.0,Marseille,fr Ligue 1,DF,Spain,74.0,6500000.0,680,1,2,0.6,0.7,16,13,4
+Diego Llorente,2021-22,22.0,Betis,es La Liga,DF,Spain,77.0,10500000.0,2519,2,0,1.5,0.3,15,36,43
+Marcos Llorente,2021-22,21.0,Atlético Madrid,es La Liga,"DF,MF",Spain,79.0,16000000.0,2513,2,4,0.8,4.3,56,69,27
+David López,2021-22,26.0,Mallorca,es La Liga,DF,Spain,79.0,11500000.0,169,0,0,0.0,0.0,0,3,1
+David López,2021-22,26.0,Girona,es La Liga,DF,Spain,79.0,11500000.0,2429,1,1,0.9,0.6,24,32,14
+Diego López,2021-22,34.0,Valencia,es La Liga,"MF,FW",Spain,80.0,2000000.0,2737,8,5,6.6,5.0,69,31,16
+Javi López,2021-22,30.0,Real Sociedad,es La Liga,DF,Spain,75.0,3700000.0,1936,0,0,0.1,0.4,20,40,11
+Pau López,2021-22,21.0,Girona,es La Liga,GK,Spain,82.0,21500000.0,45,0,0,0.0,0.0,1,0,0
+Unai López,2021-22,20.0,Rayo Vallecano,es La Liga,MF,Spain,75.0,9000000.0,1707,3,1,1.6,1.0,53,31,21
+Pol Lozano,2021-22,16.0,Espanyol,es La Liga,MF,Spain,58.0,260000.0,1943,0,1,0.2,0.8,40,53,22
+Douglas Luiz,2021-22,17.0,Juventus,it Serie A,MF,Brazil,73.0,6500000.0,529,0,0,0.6,1.0,28,13,4
+Pablo Maffeo,2021-22,18.0,Mallorca,es La Liga,DF,Spain,77.0,10500000.0,2368,0,2,0.3,4.1,60,60,25
+Marcão,2021-22,20.0,Sevilla,es La Liga,DF,Brazil,65.0,600000.0,552,0,0,0.0,0.0,2,10,7
+Marcão,2021-22,19.0,Sevilla,es La Liga,DF,Brazil,72.0,3600000.0,552,0,0,0.0,0.0,2,10,7
+Pablo Marí,2021-22,22.0,Monza,it Serie A,DF,Spain,72.0,3600000.0,1628,0,0,0.2,0.1,16,26,37
+Pablo Marí,2021-22,22.0,Fiorentina,it Serie A,DF,Spain,72.0,3600000.0,1098,0,0,0.1,0.0,10,14,25
+Marquinhos,2021-22,21.0,Paris S-G,fr Ligue 1,DF,Brazil,85.0,43500000.0,1725,2,0,1.1,0.8,31,30,11
+Aarón Martín,2021-22,18.0,Genoa,it Serie A,DF,Spain,77.0,10500000.0,3085,0,8,0.9,5.5,95,71,19
+Iván Martín,2021-22,17.0,Girona,es La Liga,MF,Spain,61.0,475000.0,2039,1,1,1.8,1.9,56,32,11
+Iñigo Martínez,2021-22,24.0,Barcelona,es La Liga,DF,Spain,80.0,14000000.0,2490,0,4,0.5,2.6,45,25,18
+Javi Martínez,2021-22,27.0,Osasuna,es La Liga,MF,Spain,83.0,20000000.0,6,0,0,0.0,0.0,0,0,0
+Toni Martínez,2021-22,18.0,Alavés,es La Liga,FW,Spain,67.0,1700000.0,1012,4,0,3.6,0.6,27,12,1
+Omar Mascarell,2021-22,23.0,Mallorca,es La Liga,MF,Spain,78.0,10500000.0,1992,1,0,0.5,0.2,15,27,49
+Clinton Mata,2021-22,23.0,Lyon,fr Ligue 1,DF,Angola,73.0,4800000.0,2370,0,4,0.2,1.4,25,41,46
+Borja Mayoral,2021-22,18.0,Getafe,es La Liga,FW,Spain,76.0,11500000.0,1114,5,1,3.4,0.9,19,5,2
+Brais Méndez,2021-22,19.0,Real Sociedad,es La Liga,MF,Spain,76.0,12000000.0,1531,3,2,3.5,2.0,43,24,7
+Miguel,2021-22,16.0,Leganés,es La Liga,FW,Spain,64.0,950000.0,1724,1,3,4.9,1.4,28,16,4
+Éder Militão,2021-22,18.0,Real Madrid,es La Liga,DF,Brazil,79.0,16000000.0,938,1,1,0.6,0.5,12,19,12
+Luis Milla,2021-22,21.0,Getafe,es La Liga,MF,Spain,73.0,4800000.0,2875,1,4,1.8,3.9,130,61,24
+Pere Milla,2021-22,23.0,Espanyol,es La Liga,"MF,FW",Spain,73.0,5000000.0,456,3,0,1.5,0.3,13,6,3
+Rafa Mir,2021-22,18.0,Valencia,es La Liga,"FW,MF",Spain,71.0,4100000.0,753,1,2,3.0,0.7,11,12,5
+Alberto Moreno,2021-22,23.0,Como,it Serie A,DF,Spain,76.0,7500000.0,1727,0,0,0.4,1.2,36,25,14
+Álex Moreno,2021-22,22.0,Nott'ham Forest,eng Premier League,"DF,MF",Spain,74.0,6000000.0,955,0,1,0.2,1.3,16,25,15
+Gerard Moreno,2021-22,23.0,Villarreal,es La Liga,FW,Spain,81.0,22000000.0,721,3,2,4.2,3.6,39,7,2
+Tete Morente,2021-22,19.0,Lecce,it Serie A,"FW,MF",Spain,67.0,1200000.0,2021,3,2,2.9,1.6,61,27,14
+Manu Morlanes,2021-22,17.0,Mallorca,es La Liga,MF,Spain,71.0,3700000.0,1338,0,0,0.6,0.3,35,43,24
+Jesús Navas,2021-22,30.0,Sevilla,es La Liga,"FW,MF",Spain,81.0,14000000.0,424,1,0,0.5,0.5,15,5,4
+David Neres,2021-22,19.0,Napoli,it Serie A,FW,Brazil,78.0,14500000.0,1283,2,4,2.7,3.5,59,21,7
+Neto,2021-22,23.0,Bournemouth,eng Premier League,GK,Brazil,63.0,350000.0,180,0,0,0.0,0.0,0,0,0
+Neto,2021-22,26.0,Bournemouth,eng Premier League,GK,Brazil,83.0,21000000.0,180,0,0,0.0,0.0,0,0,0
+Unai Núñez,2021-22,19.0,Athletic Club,es La Liga,DF,Spain,75.0,8500000.0,645,0,0,0.2,0.1,2,10,17
+Brian Oliván,2021-22,21.0,Espanyol,es La Liga,DF,Spain,69.0,1200000.0,1017,0,1,0.4,1.1,24,13,10
+Dani Olmo,2021-22,17.0,Barcelona,es La Liga,"MF,FW",Spain,76.0,12000000.0,1212,10,3,6.5,3.0,66,16,3
+Lucas Paquetá,2021-22,18.0,West Ham,eng Premier League,"MF,FW",Brazil,79.0,20500000.0,2380,4,0,5.3,3.1,82,66,18
+Patric,2021-22,22.0,Lazio,it Serie A,DF,Spain,72.0,3200000.0,607,1,0,1.1,0.0,11,9,3
+Patric,2021-22,28.0,Lazio,it Serie A,DF,Brazil,74.0,5500000.0,607,1,0,1.1,0.0,11,9,3
+Rui Patrício,2021-22,28.0,Atalanta,it Serie A,GK,Portugal,83.0,16500000.0,270,0,0,0.0,0.0,0,0,0
+Pedro,2021-22,28.0,Lazio,it Serie A,"FW,MF",Spain,82.0,21000000.0,1102,10,1,5.3,1.7,50,19,3
+Adrià Pedrosa,2021-22,17.0,Sevilla,es La Liga,DF,Spain,63.0,525000.0,2298,1,1,0.9,1.6,47,56,24
+Pejiño,2021-22,19.0,Las Palmas,es La Liga,FW,Spain,68.0,1400000.0,16,0,0,0.0,0.0,1,1,0
+Iñaki Peña,2021-22,17.0,Barcelona,es La Liga,GK,Spain,62.0,525000.0,1396,0,0,0.0,0.0,2,0,0
+Rubén Peña,2021-22,24.0,Osasuna,es La Liga,"FW,DF",Spain,78.0,10000000.0,775,0,0,0.7,0.6,23,12,6
+Andreas Pereira,2021-22,20.0,Fulham,eng Premier League,MF,Brazil,77.0,11500000.0,2013,2,4,3.8,4.6,104,24,8
+Pedro Pereira,2021-22,18.0,Monza,it Serie A,DF,Portugal,70.0,2800000.0,2665,1,3,1.2,1.6,35,53,21
+Ricardo Pereira,2021-22,22.0,Leicester City,eng Premier League,DF,Portugal,81.0,18500000.0,388,0,0,0.1,0.0,3,13,4
+Ayoze Pérez,2021-22,22.0,Villarreal,es La Liga,FW,Spain,76.0,10500000.0,1970,19,2,12.7,3.0,72,27,8
+Luis Pérez,2021-22,21.0,Valladolid,es La Liga,DF,Spain,68.0,1000000.0,2558,0,0,0.2,2.1,53,41,29
+Lucas Perri,2021-22,18.0,Lyon,fr Ligue 1,GK,Brazil,61.0,450000.0,2970,0,0,0.0,0.0,4,1,0
+Daniel Podence,2021-22,20.0,Wolves,eng Premier League,"MF,FW",Portugal,78.0,14000000.0,48,0,0,0.0,0.0,0,0,0
+Pedro Porro,2021-22,16.0,Tottenham,eng Premier League,DF,Spain,72.0,4900000.0,2610,2,6,1.6,5.0,108,66,36
+Portu,2021-22,23.0,Girona,es La Liga,"FW,MF",Spain,80.0,17500000.0,779,1,2,1.6,1.7,25,13,0
+Dani Raba,2021-22,20.0,Leganés,es La Liga,"FW,MF",Spain,73.0,5500000.0,1879,8,6,7.5,5.3,107,37,14
+Raphinha,2021-22,19.0,Barcelona,es La Liga,"FW,MF",Brazil,79.0,17500000.0,2839,18,9,19.2,12.7,163,36,11
+Raúl,2021-22,26.0,Osasuna,es La Liga,"FW,MF",Brazil,80.0,13500000.0,750,4,0,3.5,0.7,16,13,0
+David Raya,2021-22,20.0,Arsenal,eng Premier League,GK,Spain,71.0,2400000.0,3420,0,0,0.0,0.0,5,0,2
+Pepe Reina,2021-22,33.0,Como,it Serie A,GK,Spain,82.0,5000000.0,1034,0,0,0.0,0.0,1,0,0
+Álex Remiro,2021-22,20.0,Real Sociedad,es La Liga,GK,Spain,77.0,8500000.0,3240,0,0,0.0,0.0,6,1,0
+Richarlison,2021-22,18.0,Tottenham,eng Premier League,FW,Brazil,80.0,21000000.0,504,4,1,3.7,0.9,8,5,0
+Diego Rico,2021-22,23.0,Getafe,es La Liga,DF,Spain,76.0,7500000.0,2819,0,3,0.4,2.7,75,81,34
+Luis Rioja,2021-22,22.0,Alavés,es La Liga,FW,Spain,67.0,975000.0,23,0,0,0.0,0.1,1,2,0
+Luis Rioja,2021-22,22.0,Valencia,es La Liga,"MF,FW",Spain,67.0,975000.0,2831,5,3,3.3,4.5,82,33,22
+Sergi Roberto,2021-22,24.0,Como,it Serie A,MF,Spain,83.0,24500000.0,696,0,1,0.7,0.7,24,14,9
+Marc Roca,2021-22,19.0,Betis,es La Liga,MF,Spain,77.0,12500000.0,906,2,2,1.1,1.0,24,20,14
+Rodri,2021-22,19.0,Manchester City,eng Premier League,MF,Spain,82.0,29000000.0,73,0,0,0.0,0.0,2,2,1
+Rodri,2021-22,25.0,Manchester City,eng Premier League,MF,Spain,70.0,1800000.0,73,0,0,0.0,0.0,2,2,1
+Rodri,2021-22,19.0,Betis,es La Liga,FW,Spain,82.0,29000000.0,118,0,0,0.2,0.1,11,2,1
+Rodri,2021-22,25.0,Betis,es La Liga,FW,Spain,70.0,1800000.0,118,0,0,0.2,0.1,11,2,1
+Dani Rodríguez,2021-22,27.0,Mallorca,es La Liga,"MF,FW",Spain,69.0,975000.0,2162,4,7,2.8,3.1,62,49,12
+Oriol Romeu,2021-22,24.0,Girona,es La Liga,MF,Spain,77.0,9000000.0,1356,0,0,0.1,0.3,20,38,12
+Aitor Ruibal,2021-22,19.0,Betis,es La Liga,"DF,FW",Spain,65.0,850000.0,1313,1,3,0.9,2.4,36,32,14
+Abel Ruiz,2021-22,16.0,Girona,es La Liga,FW,Spain,67.0,1600000.0,1346,4,0,4.6,0.5,17,6,5
+José Sá,2021-22,23.0,Wolves,eng Premier League,GK,Portugal,77.0,8500000.0,2609,0,0,0.0,0.2,5,2,0
+Jorge Sáenz,2021-22,19.0,Leganés,es La Liga,DF,Spain,70.0,2500000.0,1690,1,0,1.3,0.1,10,37,25
+Iván Sánchez,2021-22,23.0,Valladolid,es La Liga,"MF,FW",Spain,70.0,2100000.0,1404,2,1,0.7,2.9,64,37,14
+Javi Sánchez,2021-22,18.0,Valladolid,es La Liga,DF,Spain,67.0,1200000.0,2026,2,0,0.5,0.3,14,26,22
+Pablo Sarabia,2021-22,23.0,Wolves,eng Premier League,"MF,FW",Spain,83.0,30500000.0,814,3,2,2.9,1.8,28,16,4
+Nélson Semedo,2021-22,22.0,Wolves,eng Premier League,DF,Portugal,81.0,20000000.0,2886,0,4,0.9,2.8,60,62,23
+André Silva,2021-22,20.0,Werder Bremen,de Bundesliga,FW,Portugal,80.0,21000000.0,375,1,0,2.6,0.4,15,2,0
+André Silva,2021-22,18.0,Werder Bremen,de Bundesliga,FW,Brazil,65.0,850000.0,375,1,0,2.6,0.4,15,2,0
+André Silva,2021-22,20.0,RB Leipzig,de Bundesliga,"FW,MF",Portugal,80.0,21000000.0,132,1,2,1.3,0.6,7,1,1
+André Silva,2021-22,18.0,RB Leipzig,de Bundesliga,"FW,MF",Brazil,65.0,850000.0,132,1,2,1.3,0.6,7,1,1
+Bernardo Silva,2021-22,21.0,Manchester City,eng Premier League,"MF,FW",Portugal,86.0,59500000.0,2670,4,4,3.9,5.1,92,56,23
+Rui Silva,2021-22,19.0,Betis,es La Liga,GK,Portugal,66.0,900000.0,1350,0,0,0.0,0.1,5,0,0
+Rui Silva,2021-22,22.0,Betis,es La Liga,GK,Portugal,71.0,2400000.0,1350,0,0,0.0,0.1,5,0,0
+Unai Simón,2021-22,18.0,Athletic Club,es La Liga,GK,Spain,73.0,5500000.0,1890,0,0,0.0,0.0,6,0,1
+Alex Sola,2021-22,16.0,Getafe,es La Liga,"MF,FW",Spain,66.0,1200000.0,1029,0,1,1.0,0.7,26,21,7
+Carlos Soler,2021-22,19.0,West Ham,eng Premier League,"MF,FW",Spain,80.0,21000000.0,1409,1,1,1.8,1.4,51,16,8
+David Soria,2021-22,22.0,Getafe,es La Liga,GK,Spain,79.0,10500000.0,3420,0,0,0.0,0.0,8,4,1
+Stoichkov,2021-22,22.0,Alavés,es La Liga,"MF,FW",Spain,64.0,575000.0,699,0,1,1.1,1.2,28,14,1
+Denis Suárez,2021-22,22.0,Villarreal,es La Liga,MF,Spain,79.0,16000000.0,608,1,1,0.9,1.5,28,12,3
+Suso,2021-22,22.0,Sevilla,es La Liga,"FW,MF",Spain,83.0,32000000.0,606,0,2,0.7,1.6,45,10,4
+Álvaro Tejero,2021-22,19.0,Espanyol,es La Liga,"MF,DF",Spain,70.0,2500000.0,1238,1,4,0.6,2.9,55,14,13
+Thiago,2021-22,24.0,Brentford,eng Premier League,"FW,MF",Spain,87.0,51500000.0,175,0,0,0.1,0.1,3,5,2
+Rafael Tolói,2021-22,25.0,Atalanta,it Serie A,DF,Brazil,78.0,10000000.0,468,0,0,0.1,0.2,7,10,8
+Ferrán Torres,2021-22,16.0,Barcelona,es La Liga,"FW,MF",Spain,73.0,7000000.0,1106,10,6,8.0,3.1,38,8,4
+Pau Torres,2021-22,19.0,Aston Villa,eng Premier League,DF,Spain,72.0,4000000.0,2020,0,0,0.5,0.1,14,21,10
+Lucas Torró,2021-22,21.0,Osasuna,es La Liga,MF,Spain,74.0,7000000.0,2957,3,0,2.3,1.2,38,74,45
+Tuta,2021-22,16.0,Eint Frankfurt,de Bundesliga,"DF,MF",Brazil,63.0,675000.0,2274,2,1,1.1,0.3,26,44,40
+Óscar Valentín,2021-22,21.0,Rayo Vallecano,es La Liga,MF,Spain,68.0,1000000.0,1835,0,0,0.4,0.9,44,55,21
+Lucas Vázquez,2021-22,24.0,Real Madrid,es La Liga,DF,Spain,83.0,27000000.0,2189,1,5,1.4,4.7,65,58,17
+Nacho Vidal,2021-22,21.0,Osasuna,es La Liga,DF,Spain,71.0,2800000.0,124,0,0,0.0,0.0,0,2,0
+Fran Vieites,2021-22,16.0,Betis,es La Liga,GK,Spain,62.0,375000.0,360,0,0,0.0,0.0,0,0,0
+Iván Villar,2021-22,18.0,Celta Vigo,es La Liga,GK,Spain,68.0,950000.0,360,0,0,0.0,0.0,0,0,0
+Viti,2021-22,18.0,Las Palmas,es La Liga,DF,Spain,65.0,975000.0,1982,0,2,0.1,1.4,29,71,27
+Viti,2021-22,18.0,Las Palmas,es La Liga,DF,Spain,62.0,475000.0,1982,0,2,0.1,1.4,29,71,27
+Willian,2021-22,27.0,Fulham,eng Premier League,"FW,MF",Brazil,84.0,30500000.0,257,0,0,0.3,0.5,17,4,1
+Adrián,2022-23,21.0,Betis,es La Liga,GK,Spain,60.0,230000.0,1710,0,0,0.0,0.0,0,0,0
+Adrián,2022-23,29.0,Betis,es La Liga,GK,Spain,76.0,7500000.0,1710,0,0,0.0,0.0,0,0,0
+Raúl Albiol,2022-23,31.0,Villarreal,es La Liga,DF,Spain,84.0,18000000.0,1188,0,0,0.1,0.0,5,10,6
+Alisson,2022-23,24.0,Liverpool,eng Premier League,GK,Brazil,87.0,46000000.0,2508,0,0,0.0,0.6,7,1,0
+Marcos Alonso,2022-23,26.0,Celta Vigo,es La Liga,DF,Spain,83.0,21500000.0,2647,3,0,4.0,1.3,46,35,34
+Angeliño,2022-23,20.0,Roma,it Serie A,DF,Spain,77.0,10500000.0,3177,2,1,1.4,3.7,89,46,28
+Anuar,2022-23,22.0,Valladolid,es La Liga,"MF,FW",Morocco,70.0,2100000.0,1720,2,0,1.7,1.2,25,38,18
+Arthur,2022-23,20.0,Leverkusen,de Bundesliga,DF,Brazil,82.0,32500000.0,752,0,1,0.1,0.4,7,14,9
+Marco Asensio,2022-23,21.0,Aston Villa,eng Premier League,MF,Spain,84.0,41500000.0,743,3,1,4.4,1.0,35,7,2
+Marco Asensio,2022-23,21.0,Paris S-G,fr Ligue 1,"FW,MF",Spain,84.0,41500000.0,618,2,4,5.6,2.7,37,4,0
+Iago Aspas,2022-23,29.0,Celta Vigo,es La Liga,"FW,MF",Spain,84.0,30000000.0,1745,10,5,8.7,4.6,74,13,8
+Kike Barja,2022-23,19.0,Osasuna,es La Liga,"FW,MF",Spain,68.0,1300000.0,315,0,1,0.2,1.2,18,5,3
+Héctor Bellerín,2022-23,21.0,Betis,es La Liga,DF,Spain,80.0,16500000.0,580,0,2,0.2,2.0,12,13,6
+Fran Beltrán,2022-23,18.0,Celta Vigo,es La Liga,MF,Spain,75.0,8000000.0,2421,2,1,1.0,1.8,43,50,26
+Yuri Berchiche,2022-23,27.0,Athletic Club,es La Liga,DF,Spain,77.0,7000000.0,2044,0,2,0.6,2.2,40,33,27
+Bernardo,2022-23,23.0,Bochum,de Bundesliga,DF,Spain,70.0,2100000.0,1782,0,0,0.7,0.7,22,46,26
+Bernardo,2022-23,21.0,Bochum,de Bundesliga,DF,Brazil,75.0,7500000.0,1782,0,0,0.7,0.7,22,46,26
+Beto,2022-23,34.0,Everton,eng Premier League,FW,Portugal,76.0,1000000.0,1534,8,0,8.2,1.2,26,14,4
+Aurélio Buta,2022-23,20.0,Reims,fr Ligue 1,DF,Portugal,71.0,2800000.0,1970,0,1,0.3,0.8,31,37,22
+Sergi Canós,2022-23,20.0,Valencia,es La Liga,"MF,FW",Spain,68.0,1200000.0,370,0,1,0.5,0.2,19,11,5
+Dani Cárdenas,2022-23,19.0,Rayo Vallecano,es La Liga,GK,Spain,63.0,450000.0,540,0,0,0.0,0.0,1,0,0
+Marc Cardona,2022-23,21.0,Las Palmas,es La Liga,"FW,DF",Spain,70.0,2800000.0,132,0,0,0.4,0.0,4,4,0
+Diego Carlos,2022-23,23.0,Aston Villa,eng Premier League,DF,Brazil,79.0,13000000.0,830,0,0,0.6,0.0,4,8,5
+Carmona,2022-23,29.0,Sevilla,es La Liga,DF,Spain,74.0,5500000.0,2942,0,0,0.5,2.0,54,83,68
+William Carvalho,2022-23,24.0,Betis,es La Liga,MF,Portugal,83.0,27000000.0,484,0,0,0.2,0.2,14,9,3
+Casemiro,2022-23,25.0,Manchester Utd,eng Premier League,MF,Brazil,87.0,50500000.0,1494,1,0,1.9,2.3,53,83,14
+Catena,2022-23,22.0,Osasuna,es La Liga,DF,Spain,68.0,1000000.0,3074,1,3,2.2,2.3,29,46,35
+Dani Ceballos,2022-23,20.0,Real Madrid,es La Liga,MF,Spain,81.0,25000000.0,1215,0,0,0.4,1.6,57,41,14
+Chema,2022-23,19.0,Real Madrid,es La Liga,MF,Spain,63.0,650000.0,12,0,0,0.0,0.0,0,0,0
+Chiquinho,2022-23,21.0,Wolves,eng Premier League,MF,Portugal,73.0,5500000.0,7,0,0,0.0,0.0,2,0,0
+Chiquinho,2022-23,21.0,Mallorca,es La Liga,"MF,FW",Portugal,73.0,5500000.0,146,0,0,0.3,0.0,7,1,2
+Pedro Chirivella,2022-23,19.0,Nantes,fr Ligue 1,MF,Spain,66.0,975000.0,2348,0,2,0.5,1.8,55,44,19
+Santi Comesaña,2022-23,20.0,Villarreal,es La Liga,MF,Spain,72.0,4200000.0,2560,4,2,4.6,2.0,78,85,19
+Juan Cruz,2022-23,24.0,Leganés,es La Liga,"FW,MF",Spain,66.0,625000.0,2257,5,4,2.7,4.1,51,32,13
+Jorge Cuenca,2022-23,17.0,Fulham,eng Premier League,DF,Spain,65.0,850000.0,351,0,0,0.0,0.0,1,6,2
+Matheus Cunha,2022-23,17.0,Wolves,eng Premier League,"MF,FW",Brazil,72.0,6500000.0,2597,15,6,8.6,7.7,132,38,17
+Diogo Dalot,2022-23,17.0,Manchester Utd,eng Premier League,DF,Portugal,73.0,6000000.0,2814,0,3,2.0,2.0,74,68,37
+Danilo,2022-23,17.0,Nott'ham Forest,eng Premier League,"MF,FW",Brazil,65.0,1200000.0,275,0,0,0.0,0.0,7,8,4
+Danilo,2022-23,25.0,Nott'ham Forest,eng Premier League,"MF,FW",Brazil,72.0,3000000.0,275,0,0,0.0,0.0,7,8,4
+Danilo,2022-23,21.0,Nott'ham Forest,eng Premier League,"MF,FW",Brazil,75.0,9000000.0,275,0,0,0.0,0.0,7,8,4
+Danilo,2022-23,32.0,Nott'ham Forest,eng Premier League,"MF,FW",Brazil,77.0,2700000.0,275,0,0,0.0,0.0,7,8,4
+Danilo,2022-23,25.0,Nott'ham Forest,eng Premier League,"MF,FW",Brazil,79.0,12000000.0,275,0,0,0.0,0.0,7,8,4
+Danilo,2022-23,17.0,Juventus,it Serie A,DF,Brazil,65.0,1200000.0,581,0,1,0.1,0.4,10,10,9
+Danilo,2022-23,25.0,Juventus,it Serie A,DF,Brazil,72.0,3000000.0,581,0,1,0.1,0.4,10,10,9
+Danilo,2022-23,21.0,Juventus,it Serie A,DF,Brazil,75.0,9000000.0,581,0,1,0.1,0.4,10,10,9
+Danilo,2022-23,32.0,Juventus,it Serie A,DF,Brazil,77.0,2700000.0,581,0,1,0.1,0.4,10,10,9
+Danilo,2022-23,25.0,Juventus,it Serie A,DF,Brazil,79.0,12000000.0,581,0,1,0.1,0.4,10,10,9
+Dante,2022-23,33.0,Nice,fr Ligue 1,DF,Brazil,80.0,4500000.0,1964,0,0,0.5,0.2,21,32,34
+Sergi Darder,2022-23,23.0,Mallorca,es La Liga,"MF,FW",Spain,79.0,16500000.0,2744,2,6,2.1,3.7,96,40,16
+Rúben Dias,2022-23,19.0,Manchester City,eng Premier League,DF,Portugal,79.0,15000000.0,2271,0,0,1.5,0.3,26,17,20
+Luis Díaz,2022-23,22.0,Liverpool,eng Premier League,FW,Spain,61.0,350000.0,2399,13,5,12.0,5.0,117,39,7
+Pedro Díaz,2022-23,18.0,Rayo Vallecano,es La Liga,MF,Spain,63.0,625000.0,1211,3,0,2.4,2.1,50,23,7
+Dodô,2022-23,18.0,Fiorentina,it Serie A,DF,Brazil,70.0,2600000.0,3025,0,4,1.4,4.2,75,44,34
+Álex Domínguez,2022-23,18.0,Toulouse,fr Ligue 1,GK,Spain,63.0,650000.0,19,0,0,0.0,0.0,0,0,0
+Douglas,2022-23,26.0,Nantes,fr Ligue 1,MF,Brazil,72.0,2600000.0,2307,4,2,3.4,1.5,34,69,32
+Douglas,2022-23,29.0,Nantes,fr Ligue 1,MF,Brazil,67.0,725000.0,2307,4,2,3.4,1.5,34,69,32
+Douglas,2022-23,29.0,Nantes,fr Ligue 1,MF,Brazil,73.0,3900000.0,2307,4,2,3.4,1.5,34,69,32
+Douglas,2022-23,34.0,Nantes,fr Ligue 1,MF,Brazil,77.0,2100000.0,2307,4,2,3.4,1.5,34,69,32
+Domingos Duarte,2022-23,22.0,Getafe,es La Liga,DF,Portugal,72.0,3900000.0,1859,1,0,0.2,0.1,9,28,18
+Hugo Duro,2022-23,17.0,Valencia,es La Liga,FW,Spain,64.0,950000.0,2166,11,2,9.4,1.3,29,13,10
+Ederson,2022-23,23.0,Manchester City,eng Premier League,GK,Brazil,86.0,41500000.0,2320,0,4,0.0,1.5,6,0,1
+Aritz Elustondo,2022-23,22.0,Real Sociedad,es La Liga,DF,Spain,76.0,8500000.0,1457,0,0,0.4,0.2,11,20,11
+Emerson,2022-23,22.0,Milan,it Serie A,DF,Italy,76.0,9000000.0,1377,0,0,0.4,0.7,33,45,14
+Emerson,2022-23,18.0,Milan,it Serie A,DF,Brazil,69.0,1700000.0,1377,0,0,0.4,0.7,33,45,14
+Edu Expósito,2022-23,20.0,Espanyol,es La Liga,MF,Spain,72.0,5500000.0,1045,0,2,1.0,3.2,44,23,15
+Luiz Felipe,2022-23,19.0,Marseille,fr Ligue 1,DF,Brazil,75.0,9000000.0,122,0,0,0.0,0.0,0,4,3
+João Félix,2022-23,17.0,Chelsea,eng Premier League,"FW,MF",Portugal,76.0,14000000.0,369,1,1,2.2,1.0,18,8,3
+João Félix,2022-23,17.0,Milan,it Serie A,MF,Portugal,76.0,14000000.0,760,2,0,2.7,1.2,35,6,1
+Kiko Femenía,2022-23,26.0,Villarreal,es La Liga,DF,Spain,76.0,6500000.0,2227,0,1,0.4,1.3,43,50,40
+Bruno Fernandes,2022-23,22.0,Manchester Utd,eng Premier League,MF,Portugal,84.0,40500000.0,3018,8,10,9.9,8.5,193,84,26
+André Ferreira,2022-23,20.0,Valladolid,es La Liga,GK,Portugal,67.0,850000.0,540,0,0,0.0,0.0,1,0,0
+Pablo Fornals,2022-23,21.0,Betis,es La Liga,"MF,FW",Spain,81.0,24500000.0,1827,2,0,1.8,3.3,88,21,23
+Javi Galán,2022-23,22.0,Atlético Madrid,es La Liga,DF,Spain,70.0,2000000.0,1784,0,3,0.2,3.9,33,51,12
+Aleix García,2022-23,19.0,Leverkusen,de Bundesliga,MF,Spain,73.0,7000000.0,1455,3,4,1.0,4.9,60,13,11
+Álvaro García,2022-23,16.0,Rayo Vallecano,es La Liga,"FW,MF",Spain,60.0,425000.0,2559,4,5,7.6,5.0,104,33,32
+Álvaro García,2022-23,24.0,Rayo Vallecano,es La Liga,"FW,MF",Spain,74.0,6500000.0,2559,4,5,7.6,5.0,104,33,32
+Eric García,2022-23,16.0,Barcelona,es La Liga,"DF,MF",Spain,64.0,800000.0,1566,2,3,2.3,0.8,32,38,14
+Rubén García,2022-23,23.0,Osasuna,es La Liga,"FW,MF",Spain,73.0,5500000.0,2413,5,5,3.2,3.6,104,52,15
+Unai García,2022-23,24.0,Osasuna,es La Liga,DF,Spain,69.0,1200000.0,65,0,0,0.0,0.0,0,0,0
+Bryan Gil,2022-23,16.0,Girona,es La Liga,"FW,MF",Spain,62.0,600000.0,1721,3,3,2.3,2.9,56,34,10
+André Gomes,2022-23,23.0,Lille,fr Ligue 1,MF,Portugal,80.0,19000000.0,1276,0,0,0.5,0.7,26,27,6
+Moi Gómez,2022-23,22.0,Osasuna,es La Liga,"MF,FW",Spain,74.0,7500000.0,796,0,0,0.5,0.8,19,13,6
+Sergi Gómez,2022-23,24.0,Espanyol,es La Liga,DF,Spain,78.0,11500000.0,664,0,0,0.3,0.0,4,8,7
+Sergio Gómez,2022-23,16.0,Real Sociedad,es La Liga,"MF,DF",Spain,68.0,1800000.0,2738,2,5,1.9,8.9,102,71,19
+Fabio González,2022-23,20.0,Las Palmas,es La Liga,MF,Spain,65.0,700000.0,53,0,0,0.1,0.0,2,0,0
+Sergi Guardiola,2022-23,25.0,Rayo Vallecano,es La Liga,FW,Spain,75.0,8000000.0,362,0,0,2.4,0.1,9,5,1
+Gonçalo Guedes,2022-23,20.0,Wolves,eng Premier League,"MF,FW",Portugal,82.0,29000000.0,995,2,4,3.2,1.3,30,16,5
+Ander Guevara,2022-23,19.0,Alavés,es La Liga,MF,Spain,66.0,1000000.0,1947,0,1,0.9,0.6,41,49,14
+Henrique,2022-23,31.0,Valladolid,es La Liga,DF,Brazil,65.0,325000.0,352,0,0,0.0,0.0,6,6,3
+Henrique,2022-23,22.0,Valladolid,es La Liga,DF,Brazil,64.0,525000.0,352,0,0,0.0,0.0,6,6,3
+Mario Hermoso,2022-23,21.0,Roma,it Serie A,DF,Spain,77.0,11500000.0,251,0,0,0.1,0.0,4,2,4
+Mario Hermoso,2022-23,21.0,Leverkusen,de Bundesliga,DF,Spain,77.0,11500000.0,293,0,0,0.4,0.2,5,0,9
+Javi Hernández,2022-23,27.0,Leganés,es La Liga,DF,Spain,68.0,875000.0,2389,2,1,0.8,1.5,41,26,23
+Javi Hernández,2022-23,18.0,Leganés,es La Liga,DF,Spain,67.0,1500000.0,2389,2,1,0.8,1.5,41,26,23
+Ander Herrera,2022-23,27.0,Athletic Club,es La Liga,MF,Spain,81.0,17500000.0,273,0,0,1.7,0.1,11,8,2
+Sergio Herrera,2022-23,23.0,Osasuna,es La Liga,GK,Spain,71.0,2000000.0,3330,0,0,0.0,0.0,6,2,0
+Borja Iglesias,2022-23,24.0,Celta Vigo,es La Liga,FW,Spain,78.0,13000000.0,1952,11,3,9.3,3.2,36,10,7
+Igor,2022-23,19.0,Brighton,eng Premier League,DF,Brazil,65.0,825000.0,961,0,0,0.0,0.2,14,5,4
+Isco,2022-23,24.0,Betis,es La Liga,MF,Spain,87.0,62500000.0,1547,9,8,8.6,4.4,111,20,11
+Ismaily,2022-23,27.0,Lille,fr Ligue 1,DF,Brazil,80.0,11500000.0,904,0,1,0.7,1.0,24,33,13
+Gabriel Jesus,2022-23,19.0,Arsenal,eng Premier League,FW,Brazil,83.0,41000000.0,608,3,0,3.0,0.7,18,10,4
+Juan Jesus,2022-23,25.0,Napoli,it Serie A,DF,Brazil,77.0,7500000.0,1074,0,1,0.3,0.0,9,25,9
+João Pedro,2022-23,24.0,Brighton,eng Premier League,"FW,MF",Brazil,76.0,9000000.0,1948,10,6,8.9,5.0,72,16,9
+João Pedro,2022-23,20.0,Brighton,eng Premier League,"FW,MF",Brazil,71.0,3000000.0,1948,10,6,8.9,5.0,72,16,9
+João Pedro,2022-23,23.0,Brighton,eng Premier League,"FW,MF",Portugal,66.0,800000.0,1948,10,6,8.9,5.0,72,16,9
+João Pedro,2022-23,23.0,Brighton,eng Premier League,"FW,MF",Brazil,67.0,975000.0,1948,10,6,8.9,5.0,72,16,9
+Joelinton,2022-23,20.0,Newcastle Utd,eng Premier League,"MF,FW",Brazil,76.0,11000000.0,2393,4,3,3.9,2.5,61,57,23
+Joan Jordán,2022-23,22.0,Alavés,es La Liga,MF,Spain,78.0,13500000.0,1414,5,2,4.8,2.3,55,32,9
+Jorginho,2022-23,25.0,Arsenal,eng Premier League,MF,Italy,83.0,30000000.0,704,0,0,0.1,0.4,12,12,7
+Jota,2022-23,25.0,Rennes,fr Ligue 1,"FW,MF",Spain,73.0,4200000.0,334,1,0,1.3,0.3,7,5,3
+Jota,2022-23,24.0,Rennes,fr Ligue 1,"FW,MF",Portugal,71.0,3000000.0,334,1,0,1.3,0.3,7,5,3
+Jota,2022-23,17.0,Rennes,fr Ligue 1,"FW,MF",Portugal,71.0,5000000.0,334,1,0,1.3,0.3,7,5,3
+Diogo Jota,2022-23,20.0,Liverpool,eng Premier League,FW,Portugal,78.0,15500000.0,1196,6,3,7.9,1.8,37,14,8
+Juanmi,2022-23,23.0,Getafe,es La Liga,"FW,MF",Spain,76.0,9500000.0,696,0,0,2.9,0.3,9,14,2
+Juanmi,2022-23,23.0,Betis,es La Liga,"FW,MF",Spain,76.0,9500000.0,244,0,0,0.7,0.4,5,7,1
+Juanpe,2022-23,25.0,Girona,es La Liga,DF,Spain,77.0,8500000.0,727,0,0,0.1,0.2,3,8,8
+Jubal,2022-23,23.0,Auxerre,fr Ligue 1,DF,Brazil,72.0,3300000.0,2640,6,0,5.2,0.9,15,60,25
+Kenedy,2022-23,21.0,Valladolid,es La Liga,"MF,FW",Brazil,76.0,11500000.0,9,0,0,0.0,0.0,0,0,0
+Koke,2022-23,25.0,Atlético Madrid,es La Liga,MF,Spain,85.0,41500000.0,1926,1,1,1.1,1.4,51,46,20
+Rafael Leão,2022-23,17.0,Milan,it Serie A,FW,Portugal,74.0,10000000.0,2323,8,8,7.6,8.4,113,16,6
+Diogo Leite,2022-23,18.0,Union Berlin,de Bundesliga,DF,Portugal,74.0,8000000.0,2546,1,2,1.4,1.0,33,64,57
+Pol Lirola,2022-23,19.0,Marseille,fr Ligue 1,DF,Spain,74.0,6500000.0,680,1,2,0.6,0.7,16,13,4
+Diego Llorente,2022-23,23.0,Betis,es La Liga,DF,Spain,77.0,10500000.0,2519,2,0,1.5,0.3,15,36,43
+Marcos Llorente,2022-23,22.0,Atlético Madrid,es La Liga,"DF,MF",Spain,79.0,16000000.0,2513,2,4,0.8,4.3,56,69,27
+David López,2022-23,27.0,Mallorca,es La Liga,DF,Spain,79.0,11500000.0,169,0,0,0.0,0.0,0,3,1
+David López,2022-23,27.0,Girona,es La Liga,DF,Spain,79.0,11500000.0,2429,1,1,0.9,0.6,24,32,14
+Diego López,2022-23,35.0,Valencia,es La Liga,"MF,FW",Spain,80.0,2000000.0,2737,8,5,6.6,5.0,69,31,16
+Javi López,2022-23,31.0,Real Sociedad,es La Liga,DF,Spain,75.0,3700000.0,1936,0,0,0.1,0.4,20,40,11
+Javi López,2022-23,16.0,Real Sociedad,es La Liga,DF,Spain,58.0,210000.0,1936,0,0,0.1,0.4,20,40,11
+Pau López,2022-23,22.0,Girona,es La Liga,GK,Spain,82.0,21500000.0,45,0,0,0.0,0.0,1,0,0
+Roberto López,2022-23,16.0,Leganés,es La Liga,MF,Spain,64.0,925000.0,396,0,1,0.5,0.9,15,8,1
+Unai López,2022-23,21.0,Rayo Vallecano,es La Liga,MF,Spain,75.0,9000000.0,1707,3,1,1.6,1.0,53,31,21
+Pol Lozano,2022-23,17.0,Espanyol,es La Liga,MF,Spain,58.0,260000.0,1943,0,1,0.2,0.8,40,53,22
+Douglas Luiz,2022-23,18.0,Juventus,it Serie A,MF,Brazil,73.0,6500000.0,529,0,0,0.6,1.0,28,13,4
+Pablo Maffeo,2022-23,19.0,Mallorca,es La Liga,DF,Spain,77.0,10500000.0,2368,0,2,0.3,4.1,60,60,25
+Marcão,2022-23,21.0,Sevilla,es La Liga,DF,Brazil,65.0,600000.0,552,0,0,0.0,0.0,2,10,7
+Marcão,2022-23,20.0,Sevilla,es La Liga,DF,Brazil,72.0,3600000.0,552,0,0,0.0,0.0,2,10,7
+Pablo Marí,2022-23,23.0,Monza,it Serie A,DF,Spain,72.0,3600000.0,1628,0,0,0.2,0.1,16,26,37
+Pablo Marí,2022-23,23.0,Fiorentina,it Serie A,DF,Spain,72.0,3600000.0,1098,0,0,0.1,0.0,10,14,25
+Marquinhos,2022-23,22.0,Paris S-G,fr Ligue 1,DF,Brazil,85.0,43500000.0,1725,2,0,1.1,0.8,31,30,11
+Aarón Martín,2022-23,19.0,Genoa,it Serie A,DF,Spain,77.0,10500000.0,3085,0,8,0.9,5.5,95,71,19
+Iván Martín,2022-23,18.0,Girona,es La Liga,MF,Spain,61.0,475000.0,2039,1,1,1.8,1.9,56,32,11
+Iñigo Martínez,2022-23,25.0,Barcelona,es La Liga,DF,Spain,80.0,14000000.0,2490,0,4,0.5,2.6,45,25,18
+Javi Martínez,2022-23,28.0,Osasuna,es La Liga,MF,Spain,83.0,20000000.0,6,0,0,0.0,0.0,0,0,0
+Toni Martínez,2022-23,19.0,Alavés,es La Liga,FW,Spain,67.0,1700000.0,1012,4,0,3.6,0.6,27,12,1
+Omar Mascarell,2022-23,24.0,Mallorca,es La Liga,MF,Spain,78.0,10500000.0,1992,1,0,0.5,0.2,15,27,49
+Clinton Mata,2022-23,24.0,Lyon,fr Ligue 1,DF,Angola,73.0,4800000.0,2370,0,4,0.2,1.4,25,41,46
+Borja Mayoral,2022-23,19.0,Getafe,es La Liga,FW,Spain,76.0,11500000.0,1114,5,1,3.4,0.9,19,5,2
+Brais Méndez,2022-23,20.0,Real Sociedad,es La Liga,MF,Spain,76.0,12000000.0,1531,3,2,3.5,2.0,43,24,7
+Miguel,2022-23,17.0,Leganés,es La Liga,FW,Spain,64.0,950000.0,1724,1,3,4.9,1.4,28,16,4
+Éder Militão,2022-23,19.0,Real Madrid,es La Liga,DF,Brazil,79.0,16000000.0,938,1,1,0.6,0.5,12,19,12
+Luis Milla,2022-23,22.0,Getafe,es La Liga,MF,Spain,73.0,4800000.0,2875,1,4,1.8,3.9,130,61,24
+Pere Milla,2022-23,24.0,Espanyol,es La Liga,"MF,FW",Spain,73.0,5000000.0,456,3,0,1.5,0.3,13,6,3
+Rafa Mir,2022-23,19.0,Valencia,es La Liga,"FW,MF",Spain,71.0,4100000.0,753,1,2,3.0,0.7,11,12,5
+Alberto Moreno,2022-23,24.0,Como,it Serie A,DF,Spain,76.0,7500000.0,1727,0,0,0.4,1.2,36,25,14
+Álex Moreno,2022-23,23.0,Nott'ham Forest,eng Premier League,"DF,MF",Spain,74.0,6000000.0,955,0,1,0.2,1.3,16,25,15
+Gerard Moreno,2022-23,24.0,Villarreal,es La Liga,FW,Spain,81.0,22000000.0,721,3,2,4.2,3.6,39,7,2
+Tete Morente,2022-23,20.0,Lecce,it Serie A,"FW,MF",Spain,67.0,1200000.0,2021,3,2,2.9,1.6,61,27,14
+Manu Morlanes,2022-23,18.0,Mallorca,es La Liga,MF,Spain,71.0,3700000.0,1338,0,0,0.6,0.3,35,43,24
+Jesús Navas,2022-23,31.0,Sevilla,es La Liga,"FW,MF",Spain,81.0,14000000.0,424,1,0,0.5,0.5,15,5,4
+David Neres,2022-23,20.0,Napoli,it Serie A,FW,Brazil,78.0,14500000.0,1283,2,4,2.7,3.5,59,21,7
+Neto,2022-23,24.0,Bournemouth,eng Premier League,GK,Brazil,63.0,350000.0,180,0,0,0.0,0.0,0,0,0
+Neto,2022-23,27.0,Bournemouth,eng Premier League,GK,Brazil,83.0,21000000.0,180,0,0,0.0,0.0,0,0,0
+Pedro Neto,2022-23,16.0,Chelsea,eng Premier League,FW,Portugal,62.0,625000.0,2269,4,6,3.5,6.7,90,23,9
+Unai Núñez,2022-23,20.0,Athletic Club,es La Liga,DF,Spain,75.0,8500000.0,645,0,0,0.2,0.1,2,10,17
+Brian Oliván,2022-23,22.0,Espanyol,es La Liga,DF,Spain,69.0,1200000.0,1017,0,1,0.4,1.1,24,13,10
+Dani Olmo,2022-23,18.0,Barcelona,es La Liga,"MF,FW",Spain,76.0,12000000.0,1212,10,3,6.5,3.0,66,16,3
+Lucas Paquetá,2022-23,19.0,West Ham,eng Premier League,"MF,FW",Brazil,79.0,20500000.0,2380,4,0,5.3,3.1,82,66,18
+Patric,2022-23,23.0,Lazio,it Serie A,DF,Spain,72.0,3200000.0,607,1,0,1.1,0.0,11,9,3
+Patric,2022-23,29.0,Lazio,it Serie A,DF,Brazil,74.0,5500000.0,607,1,0,1.1,0.0,11,9,3
+Rui Patrício,2022-23,29.0,Atalanta,it Serie A,GK,Portugal,83.0,16500000.0,270,0,0,0.0,0.0,0,0,0
+Pedro,2022-23,29.0,Lazio,it Serie A,"FW,MF",Spain,82.0,21000000.0,1102,10,1,5.3,1.7,50,19,3
+Adrià Pedrosa,2022-23,18.0,Sevilla,es La Liga,DF,Spain,63.0,525000.0,2298,1,1,0.9,1.6,47,56,24
+Pejiño,2022-23,20.0,Las Palmas,es La Liga,FW,Spain,68.0,1400000.0,16,0,0,0.0,0.0,1,1,0
+Iñaki Peña,2022-23,18.0,Barcelona,es La Liga,GK,Spain,62.0,525000.0,1396,0,0,0.0,0.0,2,0,0
+Rubén Peña,2022-23,25.0,Osasuna,es La Liga,"FW,DF",Spain,78.0,10000000.0,775,0,0,0.7,0.6,23,12,6
+Andreas Pereira,2022-23,21.0,Fulham,eng Premier League,MF,Brazil,77.0,11500000.0,2013,2,4,3.8,4.6,104,24,8
+Pedro Pereira,2022-23,19.0,Monza,it Serie A,DF,Portugal,70.0,2800000.0,2665,1,3,1.2,1.6,35,53,21
+Ricardo Pereira,2022-23,23.0,Leicester City,eng Premier League,DF,Portugal,81.0,18500000.0,388,0,0,0.1,0.0,3,13,4
+Ayoze Pérez,2022-23,23.0,Villarreal,es La Liga,FW,Spain,76.0,10500000.0,1970,19,2,12.7,3.0,72,27,8
+Luis Pérez,2022-23,22.0,Valladolid,es La Liga,DF,Spain,68.0,1000000.0,2558,0,0,0.2,2.1,53,41,29
+Lucas Perri,2022-23,19.0,Lyon,fr Ligue 1,GK,Brazil,61.0,450000.0,2970,0,0,0.0,0.0,4,1,0
+Daniel Podence,2022-23,21.0,Wolves,eng Premier League,"MF,FW",Portugal,78.0,14000000.0,48,0,0,0.0,0.0,0,0,0
+Pedro Porro,2022-23,17.0,Tottenham,eng Premier League,DF,Spain,72.0,4900000.0,2610,2,6,1.6,5.0,108,66,36
+Portu,2022-23,24.0,Girona,es La Liga,"FW,MF",Spain,80.0,17500000.0,779,1,2,1.6,1.7,25,13,0
+Dani Raba,2022-23,21.0,Leganés,es La Liga,"FW,MF",Spain,73.0,5500000.0,1879,8,6,7.5,5.3,107,37,14
+Raphinha,2022-23,20.0,Barcelona,es La Liga,"FW,MF",Brazil,79.0,17500000.0,2839,18,9,19.2,12.7,163,36,11
+Raúl,2022-23,27.0,Osasuna,es La Liga,"FW,MF",Brazil,80.0,13500000.0,750,4,0,3.5,0.7,16,13,0
+David Raya,2022-23,21.0,Arsenal,eng Premier League,GK,Spain,71.0,2400000.0,3420,0,0,0.0,0.0,5,0,2
+Pepe Reina,2022-23,34.0,Como,it Serie A,GK,Spain,82.0,5000000.0,1034,0,0,0.0,0.0,1,0,0
+Álex Remiro,2022-23,21.0,Real Sociedad,es La Liga,GK,Spain,77.0,8500000.0,3240,0,0,0.0,0.0,6,1,0
+Richarlison,2022-23,19.0,Tottenham,eng Premier League,FW,Brazil,80.0,21000000.0,504,4,1,3.7,0.9,8,5,0
+Diego Rico,2022-23,24.0,Getafe,es La Liga,DF,Spain,76.0,7500000.0,2819,0,3,0.4,2.7,75,81,34
+Luis Rioja,2022-23,23.0,Alavés,es La Liga,FW,Spain,67.0,975000.0,23,0,0,0.0,0.1,1,2,0
+Luis Rioja,2022-23,23.0,Valencia,es La Liga,"MF,FW",Spain,67.0,975000.0,2831,5,3,3.3,4.5,82,33,22
+Sergi Roberto,2022-23,25.0,Como,it Serie A,MF,Spain,83.0,24500000.0,696,0,1,0.7,0.7,24,14,9
+Marc Roca,2022-23,20.0,Betis,es La Liga,MF,Spain,77.0,12500000.0,906,2,2,1.1,1.0,24,20,14
+Rodri,2022-23,20.0,Manchester City,eng Premier League,MF,Spain,82.0,29000000.0,73,0,0,0.0,0.0,2,2,1
+Rodri,2022-23,26.0,Manchester City,eng Premier League,MF,Spain,70.0,1800000.0,73,0,0,0.0,0.0,2,2,1
+Rodri,2022-23,20.0,Betis,es La Liga,FW,Spain,82.0,29000000.0,118,0,0,0.2,0.1,11,2,1
+Rodri,2022-23,26.0,Betis,es La Liga,FW,Spain,70.0,1800000.0,118,0,0,0.2,0.1,11,2,1
+Dani Rodríguez,2022-23,28.0,Mallorca,es La Liga,"MF,FW",Spain,69.0,975000.0,2162,4,7,2.8,3.1,62,49,12
+Oriol Romeu,2022-23,25.0,Girona,es La Liga,MF,Spain,77.0,9000000.0,1356,0,0,0.1,0.3,20,38,12
+Aitor Ruibal,2022-23,20.0,Betis,es La Liga,"DF,FW",Spain,65.0,850000.0,1313,1,3,0.9,2.4,36,32,14
+Abel Ruiz,2022-23,17.0,Girona,es La Liga,FW,Spain,67.0,1600000.0,1346,4,0,4.6,0.5,17,6,5
+José Sá,2022-23,24.0,Wolves,eng Premier League,GK,Portugal,77.0,8500000.0,2609,0,0,0.0,0.2,5,2,0
+Jorge Sáenz,2022-23,20.0,Leganés,es La Liga,DF,Spain,70.0,2500000.0,1690,1,0,1.3,0.1,10,37,25
+Iván Sánchez,2022-23,24.0,Valladolid,es La Liga,"MF,FW",Spain,70.0,2100000.0,1404,2,1,0.7,2.9,64,37,14
+Javi Sánchez,2022-23,19.0,Valladolid,es La Liga,DF,Spain,67.0,1200000.0,2026,2,0,0.5,0.3,14,26,22
+Pablo Sarabia,2022-23,24.0,Wolves,eng Premier League,"MF,FW",Spain,83.0,30500000.0,814,3,2,2.9,1.8,28,16,4
+Nélson Semedo,2022-23,23.0,Wolves,eng Premier League,DF,Portugal,81.0,20000000.0,2886,0,4,0.9,2.8,60,62,23
+André Silva,2022-23,21.0,Werder Bremen,de Bundesliga,FW,Portugal,80.0,21000000.0,375,1,0,2.6,0.4,15,2,0
+André Silva,2022-23,19.0,Werder Bremen,de Bundesliga,FW,Brazil,65.0,850000.0,375,1,0,2.6,0.4,15,2,0
+André Silva,2022-23,21.0,RB Leipzig,de Bundesliga,"FW,MF",Portugal,80.0,21000000.0,132,1,2,1.3,0.6,7,1,1
+André Silva,2022-23,19.0,RB Leipzig,de Bundesliga,"FW,MF",Brazil,65.0,850000.0,132,1,2,1.3,0.6,7,1,1
+Bernardo Silva,2022-23,22.0,Manchester City,eng Premier League,"MF,FW",Portugal,86.0,59500000.0,2670,4,4,3.9,5.1,92,56,23
+Rui Silva,2022-23,20.0,Betis,es La Liga,GK,Portugal,66.0,900000.0,1350,0,0,0.0,0.1,5,0,0
+Rui Silva,2022-23,23.0,Betis,es La Liga,GK,Portugal,71.0,2400000.0,1350,0,0,0.0,0.1,5,0,0
+Unai Simón,2022-23,19.0,Athletic Club,es La Liga,GK,Spain,73.0,5500000.0,1890,0,0,0.0,0.0,6,0,1
+Alex Sola,2022-23,17.0,Getafe,es La Liga,"MF,FW",Spain,66.0,1200000.0,1029,0,1,1.0,0.7,26,21,7
+Carlos Soler,2022-23,20.0,West Ham,eng Premier League,"MF,FW",Spain,80.0,21000000.0,1409,1,1,1.8,1.4,51,16,8
+David Soria,2022-23,23.0,Getafe,es La Liga,GK,Spain,79.0,10500000.0,3420,0,0,0.0,0.0,8,4,1
+Stoichkov,2022-23,23.0,Alavés,es La Liga,"MF,FW",Spain,64.0,575000.0,699,0,1,1.1,1.2,28,14,1
+Denis Suárez,2022-23,23.0,Villarreal,es La Liga,MF,Spain,79.0,16000000.0,608,1,1,0.9,1.5,28,12,3
+Suso,2022-23,23.0,Sevilla,es La Liga,"FW,MF",Spain,83.0,32000000.0,606,0,2,0.7,1.6,45,10,4
+Álvaro Tejero,2022-23,20.0,Espanyol,es La Liga,"MF,DF",Spain,70.0,2500000.0,1238,1,4,0.6,2.9,55,14,13
+Thiago,2022-23,25.0,Brentford,eng Premier League,"FW,MF",Spain,87.0,51500000.0,175,0,0,0.1,0.1,3,5,2
+Rafael Tolói,2022-23,26.0,Atalanta,it Serie A,DF,Brazil,78.0,10000000.0,468,0,0,0.1,0.2,7,10,8
+Ferrán Torres,2022-23,17.0,Barcelona,es La Liga,"FW,MF",Spain,73.0,7000000.0,1106,10,6,8.0,3.1,38,8,4
+Pau Torres,2022-23,20.0,Aston Villa,eng Premier League,DF,Spain,72.0,4000000.0,2020,0,0,0.5,0.1,14,21,10
+Lucas Torró,2022-23,22.0,Osasuna,es La Liga,MF,Spain,74.0,7000000.0,2957,3,0,2.3,1.2,38,74,45
+Tuta,2022-23,17.0,Eint Frankfurt,de Bundesliga,"DF,MF",Brazil,63.0,675000.0,2274,2,1,1.1,0.3,26,44,40
+Óscar Valentín,2022-23,22.0,Rayo Vallecano,es La Liga,MF,Spain,68.0,1000000.0,1835,0,0,0.4,0.9,44,55,21
+Lucas Vázquez,2022-23,25.0,Real Madrid,es La Liga,DF,Spain,83.0,27000000.0,2189,1,5,1.4,4.7,65,58,17
+Nacho Vidal,2022-23,22.0,Osasuna,es La Liga,DF,Spain,71.0,2800000.0,124,0,0,0.0,0.0,0,2,0
+Fran Vieites,2022-23,17.0,Betis,es La Liga,GK,Spain,62.0,375000.0,360,0,0,0.0,0.0,0,0,0
+Iván Villar,2022-23,19.0,Celta Vigo,es La Liga,GK,Spain,68.0,950000.0,360,0,0,0.0,0.0,0,0,0
+Viti,2022-23,19.0,Las Palmas,es La Liga,DF,Spain,65.0,975000.0,1982,0,2,0.1,1.4,29,71,27
+Viti,2022-23,19.0,Las Palmas,es La Liga,DF,Spain,62.0,475000.0,1982,0,2,0.1,1.4,29,71,27
+Willian,2022-23,28.0,Fulham,eng Premier League,"FW,MF",Brazil,84.0,30500000.0,257,0,0,0.3,0.5,17,4,1
+Adrián,2023-24,22.0,Betis,es La Liga,GK,Spain,60.0,230000.0,1710,0,0,0.0,0.0,0,0,0
+Adrián,2023-24,30.0,Betis,es La Liga,GK,Spain,76.0,7500000.0,1710,0,0,0.0,0.0,0,0,0
+Raúl Albiol,2023-24,32.0,Villarreal,es La Liga,DF,Spain,84.0,18000000.0,1188,0,0,0.1,0.0,5,10,6
+Alisson,2023-24,25.0,Liverpool,eng Premier League,GK,Brazil,87.0,46000000.0,2508,0,0,0.0,0.6,7,1,0
+Marcos Alonso,2023-24,27.0,Celta Vigo,es La Liga,DF,Spain,83.0,21500000.0,2647,3,0,4.0,1.3,46,35,34
+Angeliño,2023-24,21.0,Roma,it Serie A,DF,Spain,77.0,10500000.0,3177,2,1,1.4,3.7,89,46,28
+Anuar,2023-24,23.0,Valladolid,es La Liga,"MF,FW",Morocco,70.0,2100000.0,1720,2,0,1.7,1.2,25,38,18
+Arthur,2023-24,21.0,Leverkusen,de Bundesliga,DF,Brazil,82.0,32500000.0,752,0,1,0.1,0.4,7,14,9
+Marco Asensio,2023-24,22.0,Aston Villa,eng Premier League,MF,Spain,84.0,41500000.0,743,3,1,4.4,1.0,35,7,2
+Marco Asensio,2023-24,22.0,Paris S-G,fr Ligue 1,"FW,MF",Spain,84.0,41500000.0,618,2,4,5.6,2.7,37,4,0
+Iago Aspas,2023-24,30.0,Celta Vigo,es La Liga,"FW,MF",Spain,84.0,30000000.0,1745,10,5,8.7,4.6,74,13,8
+Kike Barja,2023-24,20.0,Osasuna,es La Liga,"FW,MF",Spain,68.0,1300000.0,315,0,1,0.2,1.2,18,5,3
+Ander Barrenetxea,2023-24,16.0,Real Sociedad,es La Liga,"MF,FW",Spain,62.0,600000.0,1263,1,3,1.6,1.9,42,26,11
+Héctor Bellerín,2023-24,22.0,Betis,es La Liga,DF,Spain,80.0,16500000.0,580,0,2,0.2,2.0,12,13,6
+Fran Beltrán,2023-24,19.0,Celta Vigo,es La Liga,MF,Spain,75.0,8000000.0,2421,2,1,1.0,1.8,43,50,26
+Yuri Berchiche,2023-24,28.0,Athletic Club,es La Liga,DF,Spain,77.0,7000000.0,2044,0,2,0.6,2.2,40,33,27
+Bernardo,2023-24,24.0,Bochum,de Bundesliga,DF,Spain,70.0,2100000.0,1782,0,0,0.7,0.7,22,46,26
+Bernardo,2023-24,22.0,Bochum,de Bundesliga,DF,Brazil,75.0,7500000.0,1782,0,0,0.7,0.7,22,46,26
+Beto,2023-24,35.0,Everton,eng Premier League,FW,Portugal,76.0,1000000.0,1534,8,0,8.2,1.2,26,14,4
+Aurélio Buta,2023-24,21.0,Reims,fr Ligue 1,DF,Portugal,71.0,2800000.0,1970,0,1,0.3,0.8,31,37,22
+Sergi Canós,2023-24,21.0,Valencia,es La Liga,"MF,FW",Spain,68.0,1200000.0,370,0,1,0.5,0.2,19,11,5
+Dani Cárdenas,2023-24,20.0,Rayo Vallecano,es La Liga,GK,Spain,63.0,450000.0,540,0,0,0.0,0.0,1,0,0
+Marc Cardona,2023-24,22.0,Las Palmas,es La Liga,"FW,DF",Spain,70.0,2800000.0,132,0,0,0.4,0.0,4,4,0
+Diego Carlos,2023-24,24.0,Aston Villa,eng Premier League,DF,Brazil,79.0,13000000.0,830,0,0,0.6,0.0,4,8,5
+Carmona,2023-24,30.0,Sevilla,es La Liga,DF,Spain,74.0,5500000.0,2942,0,0,0.5,2.0,54,83,68
+William Carvalho,2023-24,25.0,Betis,es La Liga,MF,Portugal,83.0,27000000.0,484,0,0,0.2,0.2,14,9,3
+Casemiro,2023-24,26.0,Manchester Utd,eng Premier League,MF,Brazil,87.0,50500000.0,1494,1,0,1.9,2.3,53,83,14
+Catena,2023-24,23.0,Osasuna,es La Liga,DF,Spain,68.0,1000000.0,3074,1,3,2.2,2.3,29,46,35
+Dani Ceballos,2023-24,21.0,Real Madrid,es La Liga,MF,Spain,81.0,25000000.0,1215,0,0,0.4,1.6,57,41,14
+Chema,2023-24,20.0,Real Madrid,es La Liga,MF,Spain,63.0,650000.0,12,0,0,0.0,0.0,0,0,0
+Chiquinho,2023-24,22.0,Wolves,eng Premier League,MF,Portugal,73.0,5500000.0,7,0,0,0.0,0.0,2,0,0
+Chiquinho,2023-24,22.0,Mallorca,es La Liga,"MF,FW",Portugal,73.0,5500000.0,146,0,0,0.3,0.0,7,1,2
+Pedro Chirivella,2023-24,20.0,Nantes,fr Ligue 1,MF,Spain,66.0,975000.0,2348,0,2,0.5,1.8,55,44,19
+Santi Comesaña,2023-24,21.0,Villarreal,es La Liga,MF,Spain,72.0,4200000.0,2560,4,2,4.6,2.0,78,85,19
+Juan Cruz,2023-24,25.0,Leganés,es La Liga,"FW,MF",Spain,66.0,625000.0,2257,5,4,2.7,4.1,51,32,13
+Jorge Cuenca,2023-24,18.0,Fulham,eng Premier League,DF,Spain,65.0,850000.0,351,0,0,0.0,0.0,1,6,2
+Matheus Cunha,2023-24,18.0,Wolves,eng Premier League,"MF,FW",Brazil,72.0,6500000.0,2597,15,6,8.6,7.7,132,38,17
+Diogo Dalot,2023-24,18.0,Manchester Utd,eng Premier League,DF,Portugal,73.0,6000000.0,2814,0,3,2.0,2.0,74,68,37
+Danilo,2023-24,18.0,Nott'ham Forest,eng Premier League,"MF,FW",Brazil,65.0,1200000.0,275,0,0,0.0,0.0,7,8,4
+Danilo,2023-24,26.0,Nott'ham Forest,eng Premier League,"MF,FW",Brazil,72.0,3000000.0,275,0,0,0.0,0.0,7,8,4
+Danilo,2023-24,22.0,Nott'ham Forest,eng Premier League,"MF,FW",Brazil,75.0,9000000.0,275,0,0,0.0,0.0,7,8,4
+Danilo,2023-24,33.0,Nott'ham Forest,eng Premier League,"MF,FW",Brazil,77.0,2700000.0,275,0,0,0.0,0.0,7,8,4
+Danilo,2023-24,26.0,Nott'ham Forest,eng Premier League,"MF,FW",Brazil,79.0,12000000.0,275,0,0,0.0,0.0,7,8,4
+Danilo,2023-24,18.0,Juventus,it Serie A,DF,Brazil,65.0,1200000.0,581,0,1,0.1,0.4,10,10,9
+Danilo,2023-24,26.0,Juventus,it Serie A,DF,Brazil,72.0,3000000.0,581,0,1,0.1,0.4,10,10,9
+Danilo,2023-24,22.0,Juventus,it Serie A,DF,Brazil,75.0,9000000.0,581,0,1,0.1,0.4,10,10,9
+Danilo,2023-24,33.0,Juventus,it Serie A,DF,Brazil,77.0,2700000.0,581,0,1,0.1,0.4,10,10,9
+Danilo,2023-24,26.0,Juventus,it Serie A,DF,Brazil,79.0,12000000.0,581,0,1,0.1,0.4,10,10,9
+Dante,2023-24,34.0,Nice,fr Ligue 1,DF,Brazil,80.0,4500000.0,1964,0,0,0.5,0.2,21,32,34
+Sergi Darder,2023-24,24.0,Mallorca,es La Liga,"MF,FW",Spain,79.0,16500000.0,2744,2,6,2.1,3.7,96,40,16
+Rúben Dias,2023-24,20.0,Manchester City,eng Premier League,DF,Portugal,79.0,15000000.0,2271,0,0,1.5,0.3,26,17,20
+Luis Díaz,2023-24,23.0,Liverpool,eng Premier League,FW,Spain,61.0,350000.0,2399,13,5,12.0,5.0,117,39,7
+Pedro Díaz,2023-24,19.0,Rayo Vallecano,es La Liga,MF,Spain,63.0,625000.0,1211,3,0,2.4,2.1,50,23,7
+Dodô,2023-24,19.0,Fiorentina,it Serie A,DF,Brazil,70.0,2600000.0,3025,0,4,1.4,4.2,75,44,34
+Álex Domínguez,2023-24,19.0,Toulouse,fr Ligue 1,GK,Spain,63.0,650000.0,19,0,0,0.0,0.0,0,0,0
+Douglas,2023-24,27.0,Nantes,fr Ligue 1,MF,Brazil,72.0,2600000.0,2307,4,2,3.4,1.5,34,69,32
+Douglas,2023-24,30.0,Nantes,fr Ligue 1,MF,Brazil,67.0,725000.0,2307,4,2,3.4,1.5,34,69,32
+Douglas,2023-24,30.0,Nantes,fr Ligue 1,MF,Brazil,73.0,3900000.0,2307,4,2,3.4,1.5,34,69,32
+Douglas,2023-24,35.0,Nantes,fr Ligue 1,MF,Brazil,77.0,2100000.0,2307,4,2,3.4,1.5,34,69,32
+Domingos Duarte,2023-24,23.0,Getafe,es La Liga,DF,Portugal,72.0,3900000.0,1859,1,0,0.2,0.1,9,28,18
+Hugo Duro,2023-24,18.0,Valencia,es La Liga,FW,Spain,64.0,950000.0,2166,11,2,9.4,1.3,29,13,10
+Ederson,2023-24,24.0,Manchester City,eng Premier League,GK,Brazil,86.0,41500000.0,2320,0,4,0.0,1.5,6,0,1
+Aritz Elustondo,2023-24,23.0,Real Sociedad,es La Liga,DF,Spain,76.0,8500000.0,1457,0,0,0.4,0.2,11,20,11
+Emerson,2023-24,23.0,Milan,it Serie A,DF,Italy,76.0,9000000.0,1377,0,0,0.4,0.7,33,45,14
+Emerson,2023-24,19.0,Milan,it Serie A,DF,Brazil,69.0,1700000.0,1377,0,0,0.4,0.7,33,45,14
+Edu Expósito,2023-24,21.0,Espanyol,es La Liga,MF,Spain,72.0,5500000.0,1045,0,2,1.0,3.2,44,23,15
+Luiz Felipe,2023-24,20.0,Marseille,fr Ligue 1,DF,Brazil,75.0,9000000.0,122,0,0,0.0,0.0,0,4,3
+João Félix,2023-24,18.0,Chelsea,eng Premier League,"FW,MF",Portugal,76.0,14000000.0,369,1,1,2.2,1.0,18,8,3
+João Félix,2023-24,18.0,Milan,it Serie A,MF,Portugal,76.0,14000000.0,760,2,0,2.7,1.2,35,6,1
+Kiko Femenía,2023-24,27.0,Villarreal,es La Liga,DF,Spain,76.0,6500000.0,2227,0,1,0.4,1.3,43,50,40
+Bruno Fernandes,2023-24,23.0,Manchester Utd,eng Premier League,MF,Portugal,84.0,40500000.0,3018,8,10,9.9,8.5,193,84,26
+André Ferreira,2023-24,21.0,Valladolid,es La Liga,GK,Portugal,67.0,850000.0,540,0,0,0.0,0.0,1,0,0
+Pablo Fornals,2023-24,22.0,Betis,es La Liga,"MF,FW",Spain,81.0,24500000.0,1827,2,0,1.8,3.3,88,21,23
+Javi Galán,2023-24,23.0,Atlético Madrid,es La Liga,DF,Spain,70.0,2000000.0,1784,0,3,0.2,3.9,33,51,12
+Aleix García,2023-24,20.0,Leverkusen,de Bundesliga,MF,Spain,73.0,7000000.0,1455,3,4,1.0,4.9,60,13,11
+Álvaro García,2023-24,17.0,Rayo Vallecano,es La Liga,"FW,MF",Spain,60.0,425000.0,2559,4,5,7.6,5.0,104,33,32
+Álvaro García,2023-24,25.0,Rayo Vallecano,es La Liga,"FW,MF",Spain,74.0,6500000.0,2559,4,5,7.6,5.0,104,33,32
+Eric García,2023-24,17.0,Barcelona,es La Liga,"DF,MF",Spain,64.0,800000.0,1566,2,3,2.3,0.8,32,38,14
+Rubén García,2023-24,24.0,Osasuna,es La Liga,"FW,MF",Spain,73.0,5500000.0,2413,5,5,3.2,3.6,104,52,15
+Unai García,2023-24,25.0,Osasuna,es La Liga,DF,Spain,69.0,1200000.0,65,0,0,0.0,0.0,0,0,0
+Bryan Gil,2023-24,17.0,Girona,es La Liga,"FW,MF",Spain,62.0,600000.0,1721,3,3,2.3,2.9,56,34,10
+André Gomes,2023-24,24.0,Lille,fr Ligue 1,MF,Portugal,80.0,19000000.0,1276,0,0,0.5,0.7,26,27,6
+Moi Gómez,2023-24,23.0,Osasuna,es La Liga,"MF,FW",Spain,74.0,7500000.0,796,0,0,0.5,0.8,19,13,6
+Sergi Gómez,2023-24,25.0,Espanyol,es La Liga,DF,Spain,78.0,11500000.0,664,0,0,0.3,0.0,4,8,7
+Sergio Gómez,2023-24,17.0,Real Sociedad,es La Liga,"MF,DF",Spain,68.0,1800000.0,2738,2,5,1.9,8.9,102,71,19
+Fabio González,2023-24,21.0,Las Palmas,es La Liga,MF,Spain,65.0,700000.0,53,0,0,0.1,0.0,2,0,0
+Sergi Guardiola,2023-24,26.0,Rayo Vallecano,es La Liga,FW,Spain,75.0,8000000.0,362,0,0,2.4,0.1,9,5,1
+Gonçalo Guedes,2023-24,21.0,Wolves,eng Premier League,"MF,FW",Portugal,82.0,29000000.0,995,2,4,3.2,1.3,30,16,5
+Ander Guevara,2023-24,20.0,Alavés,es La Liga,MF,Spain,66.0,1000000.0,1947,0,1,0.9,0.6,41,49,14
+Henrique,2023-24,32.0,Valladolid,es La Liga,DF,Brazil,65.0,325000.0,352,0,0,0.0,0.0,6,6,3
+Henrique,2023-24,23.0,Valladolid,es La Liga,DF,Brazil,64.0,525000.0,352,0,0,0.0,0.0,6,6,3
+Mario Hermoso,2023-24,22.0,Roma,it Serie A,DF,Spain,77.0,11500000.0,251,0,0,0.1,0.0,4,2,4
+Mario Hermoso,2023-24,22.0,Leverkusen,de Bundesliga,DF,Spain,77.0,11500000.0,293,0,0,0.4,0.2,5,0,9
+Javi Hernández,2023-24,28.0,Leganés,es La Liga,DF,Spain,68.0,875000.0,2389,2,1,0.8,1.5,41,26,23
+Javi Hernández,2023-24,19.0,Leganés,es La Liga,DF,Spain,67.0,1500000.0,2389,2,1,0.8,1.5,41,26,23
+Ander Herrera,2023-24,28.0,Athletic Club,es La Liga,MF,Spain,81.0,17500000.0,273,0,0,1.7,0.1,11,8,2
+Sergio Herrera,2023-24,24.0,Osasuna,es La Liga,GK,Spain,71.0,2000000.0,3330,0,0,0.0,0.0,6,2,0
+Borja Iglesias,2023-24,25.0,Celta Vigo,es La Liga,FW,Spain,78.0,13000000.0,1952,11,3,9.3,3.2,36,10,7
+Igor,2023-24,20.0,Brighton,eng Premier League,DF,Brazil,65.0,825000.0,961,0,0,0.0,0.2,14,5,4
+Isco,2023-24,25.0,Betis,es La Liga,MF,Spain,87.0,62500000.0,1547,9,8,8.6,4.4,111,20,11
+Ismaily,2023-24,28.0,Lille,fr Ligue 1,DF,Brazil,80.0,11500000.0,904,0,1,0.7,1.0,24,33,13
+Gabriel Jesus,2023-24,20.0,Arsenal,eng Premier League,FW,Brazil,83.0,41000000.0,608,3,0,3.0,0.7,18,10,4
+Juan Jesus,2023-24,26.0,Napoli,it Serie A,DF,Brazil,77.0,7500000.0,1074,0,1,0.3,0.0,9,25,9
+João Pedro,2023-24,25.0,Brighton,eng Premier League,"FW,MF",Brazil,76.0,9000000.0,1948,10,6,8.9,5.0,72,16,9
+João Pedro,2023-24,21.0,Brighton,eng Premier League,"FW,MF",Brazil,71.0,3000000.0,1948,10,6,8.9,5.0,72,16,9
+João Pedro,2023-24,24.0,Brighton,eng Premier League,"FW,MF",Portugal,66.0,800000.0,1948,10,6,8.9,5.0,72,16,9
+João Pedro,2023-24,24.0,Brighton,eng Premier League,"FW,MF",Brazil,67.0,975000.0,1948,10,6,8.9,5.0,72,16,9
+Joelinton,2023-24,21.0,Newcastle Utd,eng Premier League,"MF,FW",Brazil,76.0,11000000.0,2393,4,3,3.9,2.5,61,57,23
+Joan Jordán,2023-24,23.0,Alavés,es La Liga,MF,Spain,78.0,13500000.0,1414,5,2,4.8,2.3,55,32,9
+Jorginho,2023-24,26.0,Arsenal,eng Premier League,MF,Italy,83.0,30000000.0,704,0,0,0.1,0.4,12,12,7
+Jota,2023-24,26.0,Rennes,fr Ligue 1,"FW,MF",Spain,73.0,4200000.0,334,1,0,1.3,0.3,7,5,3
+Jota,2023-24,25.0,Rennes,fr Ligue 1,"FW,MF",Portugal,71.0,3000000.0,334,1,0,1.3,0.3,7,5,3
+Jota,2023-24,18.0,Rennes,fr Ligue 1,"FW,MF",Portugal,71.0,5000000.0,334,1,0,1.3,0.3,7,5,3
+Diogo Jota,2023-24,21.0,Liverpool,eng Premier League,FW,Portugal,78.0,15500000.0,1196,6,3,7.9,1.8,37,14,8
+Juanmi,2023-24,24.0,Getafe,es La Liga,"FW,MF",Spain,76.0,9500000.0,696,0,0,2.9,0.3,9,14,2
+Juanmi,2023-24,24.0,Betis,es La Liga,"FW,MF",Spain,76.0,9500000.0,244,0,0,0.7,0.4,5,7,1
+Juanpe,2023-24,26.0,Girona,es La Liga,DF,Spain,77.0,8500000.0,727,0,0,0.1,0.2,3,8,8
+Jubal,2023-24,24.0,Auxerre,fr Ligue 1,DF,Brazil,72.0,3300000.0,2640,6,0,5.2,0.9,15,60,25
+Kenedy,2023-24,22.0,Valladolid,es La Liga,"MF,FW",Brazil,76.0,11500000.0,9,0,0,0.0,0.0,0,0,0
+Koke,2023-24,26.0,Atlético Madrid,es La Liga,MF,Spain,85.0,41500000.0,1926,1,1,1.1,1.4,51,46,20
+Rafael Leão,2023-24,18.0,Milan,it Serie A,FW,Portugal,74.0,10000000.0,2323,8,8,7.6,8.4,113,16,6
+Diogo Leite,2023-24,19.0,Union Berlin,de Bundesliga,DF,Portugal,74.0,8000000.0,2546,1,2,1.4,1.0,33,64,57
+Pol Lirola,2023-24,20.0,Marseille,fr Ligue 1,DF,Spain,74.0,6500000.0,680,1,2,0.6,0.7,16,13,4
+Diego Llorente,2023-24,24.0,Betis,es La Liga,DF,Spain,77.0,10500000.0,2519,2,0,1.5,0.3,15,36,43
+Marcos Llorente,2023-24,23.0,Atlético Madrid,es La Liga,"DF,MF",Spain,79.0,16000000.0,2513,2,4,0.8,4.3,56,69,27
+David López,2023-24,28.0,Mallorca,es La Liga,DF,Spain,79.0,11500000.0,169,0,0,0.0,0.0,0,3,1
+David López,2023-24,28.0,Girona,es La Liga,DF,Spain,79.0,11500000.0,2429,1,1,0.9,0.6,24,32,14
+Diego López,2023-24,36.0,Valencia,es La Liga,"MF,FW",Spain,80.0,2000000.0,2737,8,5,6.6,5.0,69,31,16
+Javi López,2023-24,32.0,Real Sociedad,es La Liga,DF,Spain,75.0,3700000.0,1936,0,0,0.1,0.4,20,40,11
+Javi López,2023-24,17.0,Real Sociedad,es La Liga,DF,Spain,58.0,210000.0,1936,0,0,0.1,0.4,20,40,11
+Pau López,2023-24,23.0,Girona,es La Liga,GK,Spain,82.0,21500000.0,45,0,0,0.0,0.0,1,0,0
+Roberto López,2023-24,17.0,Leganés,es La Liga,MF,Spain,64.0,925000.0,396,0,1,0.5,0.9,15,8,1
+Unai López,2023-24,22.0,Rayo Vallecano,es La Liga,MF,Spain,75.0,9000000.0,1707,3,1,1.6,1.0,53,31,21
+Pol Lozano,2023-24,18.0,Espanyol,es La Liga,MF,Spain,58.0,260000.0,1943,0,1,0.2,0.8,40,53,22
+Douglas Luiz,2023-24,19.0,Juventus,it Serie A,MF,Brazil,73.0,6500000.0,529,0,0,0.6,1.0,28,13,4
+Pablo Maffeo,2023-24,20.0,Mallorca,es La Liga,DF,Spain,77.0,10500000.0,2368,0,2,0.3,4.1,60,60,25
+Marcão,2023-24,22.0,Sevilla,es La Liga,DF,Brazil,65.0,600000.0,552,0,0,0.0,0.0,2,10,7
+Marcão,2023-24,21.0,Sevilla,es La Liga,DF,Brazil,72.0,3600000.0,552,0,0,0.0,0.0,2,10,7
+Pablo Marí,2023-24,24.0,Monza,it Serie A,DF,Spain,72.0,3600000.0,1628,0,0,0.2,0.1,16,26,37
+Pablo Marí,2023-24,24.0,Fiorentina,it Serie A,DF,Spain,72.0,3600000.0,1098,0,0,0.1,0.0,10,14,25
+Marquinhos,2023-24,23.0,Paris S-G,fr Ligue 1,DF,Brazil,85.0,43500000.0,1725,2,0,1.1,0.8,31,30,11
+Aarón Martín,2023-24,20.0,Genoa,it Serie A,DF,Spain,77.0,10500000.0,3085,0,8,0.9,5.5,95,71,19
+Iván Martín,2023-24,19.0,Girona,es La Liga,MF,Spain,61.0,475000.0,2039,1,1,1.8,1.9,56,32,11
+Iñigo Martínez,2023-24,26.0,Barcelona,es La Liga,DF,Spain,80.0,14000000.0,2490,0,4,0.5,2.6,45,25,18
+Javi Martínez,2023-24,29.0,Osasuna,es La Liga,MF,Spain,83.0,20000000.0,6,0,0,0.0,0.0,0,0,0
+Toni Martínez,2023-24,20.0,Alavés,es La Liga,FW,Spain,67.0,1700000.0,1012,4,0,3.6,0.6,27,12,1
+Omar Mascarell,2023-24,25.0,Mallorca,es La Liga,MF,Spain,78.0,10500000.0,1992,1,0,0.5,0.2,15,27,49
+Clinton Mata,2023-24,25.0,Lyon,fr Ligue 1,DF,Angola,73.0,4800000.0,2370,0,4,0.2,1.4,25,41,46
+Borja Mayoral,2023-24,20.0,Getafe,es La Liga,FW,Spain,76.0,11500000.0,1114,5,1,3.4,0.9,19,5,2
+Brais Méndez,2023-24,21.0,Real Sociedad,es La Liga,MF,Spain,76.0,12000000.0,1531,3,2,3.5,2.0,43,24,7
+Miguel,2023-24,18.0,Leganés,es La Liga,FW,Spain,64.0,950000.0,1724,1,3,4.9,1.4,28,16,4
+Éder Militão,2023-24,20.0,Real Madrid,es La Liga,DF,Brazil,79.0,16000000.0,938,1,1,0.6,0.5,12,19,12
+Luis Milla,2023-24,23.0,Getafe,es La Liga,MF,Spain,73.0,4800000.0,2875,1,4,1.8,3.9,130,61,24
+Pere Milla,2023-24,25.0,Espanyol,es La Liga,"MF,FW",Spain,73.0,5000000.0,456,3,0,1.5,0.3,13,6,3
+Rafa Mir,2023-24,20.0,Valencia,es La Liga,"FW,MF",Spain,71.0,4100000.0,753,1,2,3.0,0.7,11,12,5
+Alberto Moreno,2023-24,25.0,Como,it Serie A,DF,Spain,76.0,7500000.0,1727,0,0,0.4,1.2,36,25,14
+Álex Moreno,2023-24,24.0,Nott'ham Forest,eng Premier League,"DF,MF",Spain,74.0,6000000.0,955,0,1,0.2,1.3,16,25,15
+Gerard Moreno,2023-24,25.0,Villarreal,es La Liga,FW,Spain,81.0,22000000.0,721,3,2,4.2,3.6,39,7,2
+Tete Morente,2023-24,21.0,Lecce,it Serie A,"FW,MF",Spain,67.0,1200000.0,2021,3,2,2.9,1.6,61,27,14
+Manu Morlanes,2023-24,19.0,Mallorca,es La Liga,MF,Spain,71.0,3700000.0,1338,0,0,0.6,0.3,35,43,24
+Jesús Navas,2023-24,32.0,Sevilla,es La Liga,"FW,MF",Spain,81.0,14000000.0,424,1,0,0.5,0.5,15,5,4
+David Neres,2023-24,21.0,Napoli,it Serie A,FW,Brazil,78.0,14500000.0,1283,2,4,2.7,3.5,59,21,7
+Neto,2023-24,25.0,Bournemouth,eng Premier League,GK,Brazil,63.0,350000.0,180,0,0,0.0,0.0,0,0,0
+Neto,2023-24,28.0,Bournemouth,eng Premier League,GK,Brazil,83.0,21000000.0,180,0,0,0.0,0.0,0,0,0
+Pedro Neto,2023-24,17.0,Chelsea,eng Premier League,FW,Portugal,62.0,625000.0,2269,4,6,3.5,6.7,90,23,9
+Unai Núñez,2023-24,21.0,Athletic Club,es La Liga,DF,Spain,75.0,8500000.0,645,0,0,0.2,0.1,2,10,17
+Brian Oliván,2023-24,23.0,Espanyol,es La Liga,DF,Spain,69.0,1200000.0,1017,0,1,0.4,1.1,24,13,10
+Dani Olmo,2023-24,19.0,Barcelona,es La Liga,"MF,FW",Spain,76.0,12000000.0,1212,10,3,6.5,3.0,66,16,3
+Lucas Paquetá,2023-24,20.0,West Ham,eng Premier League,"MF,FW",Brazil,79.0,20500000.0,2380,4,0,5.3,3.1,82,66,18
+Patric,2023-24,24.0,Lazio,it Serie A,DF,Spain,72.0,3200000.0,607,1,0,1.1,0.0,11,9,3
+Patric,2023-24,30.0,Lazio,it Serie A,DF,Brazil,74.0,5500000.0,607,1,0,1.1,0.0,11,9,3
+Rui Patrício,2023-24,30.0,Atalanta,it Serie A,GK,Portugal,83.0,16500000.0,270,0,0,0.0,0.0,0,0,0
+Pedro,2023-24,30.0,Lazio,it Serie A,"FW,MF",Spain,82.0,21000000.0,1102,10,1,5.3,1.7,50,19,3
+Adrià Pedrosa,2023-24,19.0,Sevilla,es La Liga,DF,Spain,63.0,525000.0,2298,1,1,0.9,1.6,47,56,24
+Pejiño,2023-24,21.0,Las Palmas,es La Liga,FW,Spain,68.0,1400000.0,16,0,0,0.0,0.0,1,1,0
+Iñaki Peña,2023-24,19.0,Barcelona,es La Liga,GK,Spain,62.0,525000.0,1396,0,0,0.0,0.0,2,0,0
+Rubén Peña,2023-24,26.0,Osasuna,es La Liga,"FW,DF",Spain,78.0,10000000.0,775,0,0,0.7,0.6,23,12,6
+Andreas Pereira,2023-24,22.0,Fulham,eng Premier League,MF,Brazil,77.0,11500000.0,2013,2,4,3.8,4.6,104,24,8
+Pedro Pereira,2023-24,20.0,Monza,it Serie A,DF,Portugal,70.0,2800000.0,2665,1,3,1.2,1.6,35,53,21
+Ricardo Pereira,2023-24,24.0,Leicester City,eng Premier League,DF,Portugal,81.0,18500000.0,388,0,0,0.1,0.0,3,13,4
+Ayoze Pérez,2023-24,24.0,Villarreal,es La Liga,FW,Spain,76.0,10500000.0,1970,19,2,12.7,3.0,72,27,8
+Luis Pérez,2023-24,23.0,Valladolid,es La Liga,DF,Spain,68.0,1000000.0,2558,0,0,0.2,2.1,53,41,29
+Lucas Perri,2023-24,20.0,Lyon,fr Ligue 1,GK,Brazil,61.0,450000.0,2970,0,0,0.0,0.0,4,1,0
+Daniel Podence,2023-24,22.0,Wolves,eng Premier League,"MF,FW",Portugal,78.0,14000000.0,48,0,0,0.0,0.0,0,0,0
+Pedro Porro,2023-24,18.0,Tottenham,eng Premier League,DF,Spain,72.0,4900000.0,2610,2,6,1.6,5.0,108,66,36
+Portu,2023-24,25.0,Girona,es La Liga,"FW,MF",Spain,80.0,17500000.0,779,1,2,1.6,1.7,25,13,0
+Dani Raba,2023-24,22.0,Leganés,es La Liga,"FW,MF",Spain,73.0,5500000.0,1879,8,6,7.5,5.3,107,37,14
+Raphinha,2023-24,21.0,Barcelona,es La Liga,"FW,MF",Brazil,79.0,17500000.0,2839,18,9,19.2,12.7,163,36,11
+Raúl,2023-24,28.0,Osasuna,es La Liga,"FW,MF",Brazil,80.0,13500000.0,750,4,0,3.5,0.7,16,13,0
+David Raya,2023-24,22.0,Arsenal,eng Premier League,GK,Spain,71.0,2400000.0,3420,0,0,0.0,0.0,5,0,2
+Pepe Reina,2023-24,35.0,Como,it Serie A,GK,Spain,82.0,5000000.0,1034,0,0,0.0,0.0,1,0,0
+Álex Remiro,2023-24,22.0,Real Sociedad,es La Liga,GK,Spain,77.0,8500000.0,3240,0,0,0.0,0.0,6,1,0
+Richarlison,2023-24,20.0,Tottenham,eng Premier League,FW,Brazil,80.0,21000000.0,504,4,1,3.7,0.9,8,5,0
+Diego Rico,2023-24,25.0,Getafe,es La Liga,DF,Spain,76.0,7500000.0,2819,0,3,0.4,2.7,75,81,34
+Luis Rioja,2023-24,24.0,Alavés,es La Liga,FW,Spain,67.0,975000.0,23,0,0,0.0,0.1,1,2,0
+Luis Rioja,2023-24,24.0,Valencia,es La Liga,"MF,FW",Spain,67.0,975000.0,2831,5,3,3.3,4.5,82,33,22
+Sergi Roberto,2023-24,26.0,Como,it Serie A,MF,Spain,83.0,24500000.0,696,0,1,0.7,0.7,24,14,9
+Marc Roca,2023-24,21.0,Betis,es La Liga,MF,Spain,77.0,12500000.0,906,2,2,1.1,1.0,24,20,14
+Rodri,2023-24,21.0,Manchester City,eng Premier League,MF,Spain,82.0,29000000.0,73,0,0,0.0,0.0,2,2,1
+Rodri,2023-24,27.0,Manchester City,eng Premier League,MF,Spain,70.0,1800000.0,73,0,0,0.0,0.0,2,2,1
+Rodri,2023-24,21.0,Betis,es La Liga,FW,Spain,82.0,29000000.0,118,0,0,0.2,0.1,11,2,1
+Rodri,2023-24,27.0,Betis,es La Liga,FW,Spain,70.0,1800000.0,118,0,0,0.2,0.1,11,2,1
+Dani Rodríguez,2023-24,29.0,Mallorca,es La Liga,"MF,FW",Spain,69.0,975000.0,2162,4,7,2.8,3.1,62,49,12
+Oriol Romeu,2023-24,26.0,Girona,es La Liga,MF,Spain,77.0,9000000.0,1356,0,0,0.1,0.3,20,38,12
+Aitor Ruibal,2023-24,21.0,Betis,es La Liga,"DF,FW",Spain,65.0,850000.0,1313,1,3,0.9,2.4,36,32,14
+Abel Ruiz,2023-24,18.0,Girona,es La Liga,FW,Spain,67.0,1600000.0,1346,4,0,4.6,0.5,17,6,5
+José Sá,2023-24,25.0,Wolves,eng Premier League,GK,Portugal,77.0,8500000.0,2609,0,0,0.0,0.2,5,2,0
+Jorge Sáenz,2023-24,21.0,Leganés,es La Liga,DF,Spain,70.0,2500000.0,1690,1,0,1.3,0.1,10,37,25
+Iván Sánchez,2023-24,25.0,Valladolid,es La Liga,"MF,FW",Spain,70.0,2100000.0,1404,2,1,0.7,2.9,64,37,14
+Javi Sánchez,2023-24,20.0,Valladolid,es La Liga,DF,Spain,67.0,1200000.0,2026,2,0,0.5,0.3,14,26,22
+Pablo Sarabia,2023-24,25.0,Wolves,eng Premier League,"MF,FW",Spain,83.0,30500000.0,814,3,2,2.9,1.8,28,16,4
+Nélson Semedo,2023-24,24.0,Wolves,eng Premier League,DF,Portugal,81.0,20000000.0,2886,0,4,0.9,2.8,60,62,23
+André Silva,2023-24,22.0,Werder Bremen,de Bundesliga,FW,Portugal,80.0,21000000.0,375,1,0,2.6,0.4,15,2,0
+André Silva,2023-24,20.0,Werder Bremen,de Bundesliga,FW,Brazil,65.0,850000.0,375,1,0,2.6,0.4,15,2,0
+André Silva,2023-24,22.0,RB Leipzig,de Bundesliga,"FW,MF",Portugal,80.0,21000000.0,132,1,2,1.3,0.6,7,1,1
+André Silva,2023-24,20.0,RB Leipzig,de Bundesliga,"FW,MF",Brazil,65.0,850000.0,132,1,2,1.3,0.6,7,1,1
+Bernardo Silva,2023-24,23.0,Manchester City,eng Premier League,"MF,FW",Portugal,86.0,59500000.0,2670,4,4,3.9,5.1,92,56,23
+Rui Silva,2023-24,21.0,Betis,es La Liga,GK,Portugal,66.0,900000.0,1350,0,0,0.0,0.1,5,0,0
+Rui Silva,2023-24,24.0,Betis,es La Liga,GK,Portugal,71.0,2400000.0,1350,0,0,0.0,0.1,5,0,0
+Unai Simón,2023-24,20.0,Athletic Club,es La Liga,GK,Spain,73.0,5500000.0,1890,0,0,0.0,0.0,6,0,1
+Alex Sola,2023-24,18.0,Getafe,es La Liga,"MF,FW",Spain,66.0,1200000.0,1029,0,1,1.0,0.7,26,21,7
+Carlos Soler,2023-24,21.0,West Ham,eng Premier League,"MF,FW",Spain,80.0,21000000.0,1409,1,1,1.8,1.4,51,16,8
+David Soria,2023-24,24.0,Getafe,es La Liga,GK,Spain,79.0,10500000.0,3420,0,0,0.0,0.0,8,4,1
+Stoichkov,2023-24,24.0,Alavés,es La Liga,"MF,FW",Spain,64.0,575000.0,699,0,1,1.1,1.2,28,14,1
+Denis Suárez,2023-24,24.0,Villarreal,es La Liga,MF,Spain,79.0,16000000.0,608,1,1,0.9,1.5,28,12,3
+Suso,2023-24,24.0,Sevilla,es La Liga,"FW,MF",Spain,83.0,32000000.0,606,0,2,0.7,1.6,45,10,4
+Álvaro Tejero,2023-24,21.0,Espanyol,es La Liga,"MF,DF",Spain,70.0,2500000.0,1238,1,4,0.6,2.9,55,14,13
+Thiago,2023-24,26.0,Brentford,eng Premier League,"FW,MF",Spain,87.0,51500000.0,175,0,0,0.1,0.1,3,5,2
+Rafael Tolói,2023-24,27.0,Atalanta,it Serie A,DF,Brazil,78.0,10000000.0,468,0,0,0.1,0.2,7,10,8
+Ferrán Torres,2023-24,18.0,Barcelona,es La Liga,"FW,MF",Spain,73.0,7000000.0,1106,10,6,8.0,3.1,38,8,4
+Pau Torres,2023-24,21.0,Aston Villa,eng Premier League,DF,Spain,72.0,4000000.0,2020,0,0,0.5,0.1,14,21,10
+Lucas Torró,2023-24,23.0,Osasuna,es La Liga,MF,Spain,74.0,7000000.0,2957,3,0,2.3,1.2,38,74,45
+Tuta,2023-24,18.0,Eint Frankfurt,de Bundesliga,"DF,MF",Brazil,63.0,675000.0,2274,2,1,1.1,0.3,26,44,40
+Óscar Valentín,2023-24,23.0,Rayo Vallecano,es La Liga,MF,Spain,68.0,1000000.0,1835,0,0,0.4,0.9,44,55,21
+Lucas Vázquez,2023-24,26.0,Real Madrid,es La Liga,DF,Spain,83.0,27000000.0,2189,1,5,1.4,4.7,65,58,17
+Nacho Vidal,2023-24,23.0,Osasuna,es La Liga,DF,Spain,71.0,2800000.0,124,0,0,0.0,0.0,0,2,0
+Fran Vieites,2023-24,18.0,Betis,es La Liga,GK,Spain,62.0,375000.0,360,0,0,0.0,0.0,0,0,0
+Iván Villar,2023-24,20.0,Celta Vigo,es La Liga,GK,Spain,68.0,950000.0,360,0,0,0.0,0.0,0,0,0
+Viti,2023-24,20.0,Las Palmas,es La Liga,DF,Spain,65.0,975000.0,1982,0,2,0.1,1.4,29,71,27
+Viti,2023-24,20.0,Las Palmas,es La Liga,DF,Spain,62.0,475000.0,1982,0,2,0.1,1.4,29,71,27
+Willian,2023-24,29.0,Fulham,eng Premier League,"FW,MF",Brazil,84.0,30500000.0,257,0,0,0.3,0.5,17,4,1
+Adrián,2024-25,23.0,Betis,es La Liga,GK,Spain,60.0,230000.0,1710,0,0,0.0,0.0,0,0,0
+Adrián,2024-25,31.0,Betis,es La Liga,GK,Spain,76.0,7500000.0,1710,0,0,0.0,0.0,0,0,0
+Raúl Albiol,2024-25,33.0,Villarreal,es La Liga,DF,Spain,84.0,18000000.0,1188,0,0,0.1,0.0,5,10,6
+Alisson,2024-25,26.0,Liverpool,eng Premier League,GK,Brazil,87.0,46000000.0,2508,0,0,0.0,0.6,7,1,0
+Marcos Alonso,2024-25,28.0,Celta Vigo,es La Liga,DF,Spain,83.0,21500000.0,2647,3,0,4.0,1.3,46,35,34
+Angeliño,2024-25,22.0,Roma,it Serie A,DF,Spain,77.0,10500000.0,3177,2,1,1.4,3.7,89,46,28
+Anuar,2024-25,24.0,Valladolid,es La Liga,"MF,FW",Morocco,70.0,2100000.0,1720,2,0,1.7,1.2,25,38,18
+Arthur,2024-25,22.0,Leverkusen,de Bundesliga,DF,Brazil,82.0,32500000.0,752,0,1,0.1,0.4,7,14,9
+Marco Asensio,2024-25,23.0,Aston Villa,eng Premier League,MF,Spain,84.0,41500000.0,743,3,1,4.4,1.0,35,7,2
+Marco Asensio,2024-25,23.0,Paris S-G,fr Ligue 1,"FW,MF",Spain,84.0,41500000.0,618,2,4,5.6,2.7,37,4,0
+Iago Aspas,2024-25,31.0,Celta Vigo,es La Liga,"FW,MF",Spain,84.0,30000000.0,1745,10,5,8.7,4.6,74,13,8
+Kike Barja,2024-25,21.0,Osasuna,es La Liga,"FW,MF",Spain,68.0,1300000.0,315,0,1,0.2,1.2,18,5,3
+Ander Barrenetxea,2024-25,17.0,Real Sociedad,es La Liga,"MF,FW",Spain,62.0,600000.0,1263,1,3,1.6,1.9,42,26,11
+Héctor Bellerín,2024-25,23.0,Betis,es La Liga,DF,Spain,80.0,16500000.0,580,0,2,0.2,2.0,12,13,6
+Fran Beltrán,2024-25,20.0,Celta Vigo,es La Liga,MF,Spain,75.0,8000000.0,2421,2,1,1.0,1.8,43,50,26
+Yuri Berchiche,2024-25,29.0,Athletic Club,es La Liga,DF,Spain,77.0,7000000.0,2044,0,2,0.6,2.2,40,33,27
+Bernardo,2024-25,25.0,Bochum,de Bundesliga,DF,Spain,70.0,2100000.0,1782,0,0,0.7,0.7,22,46,26
+Bernardo,2024-25,23.0,Bochum,de Bundesliga,DF,Brazil,75.0,7500000.0,1782,0,0,0.7,0.7,22,46,26
+Beto,2024-25,36.0,Everton,eng Premier League,FW,Portugal,76.0,1000000.0,1534,8,0,8.2,1.2,26,14,4
+Aurélio Buta,2024-25,22.0,Reims,fr Ligue 1,DF,Portugal,71.0,2800000.0,1970,0,1,0.3,0.8,31,37,22
+Sergi Canós,2024-25,22.0,Valencia,es La Liga,"MF,FW",Spain,68.0,1200000.0,370,0,1,0.5,0.2,19,11,5
+Dani Cárdenas,2024-25,21.0,Rayo Vallecano,es La Liga,GK,Spain,63.0,450000.0,540,0,0,0.0,0.0,1,0,0
+Marc Cardona,2024-25,23.0,Las Palmas,es La Liga,"FW,DF",Spain,70.0,2800000.0,132,0,0,0.4,0.0,4,4,0
+Diego Carlos,2024-25,25.0,Aston Villa,eng Premier League,DF,Brazil,79.0,13000000.0,830,0,0,0.6,0.0,4,8,5
+Carmona,2024-25,31.0,Sevilla,es La Liga,DF,Spain,74.0,5500000.0,2942,0,0,0.5,2.0,54,83,68
+William Carvalho,2024-25,26.0,Betis,es La Liga,MF,Portugal,83.0,27000000.0,484,0,0,0.2,0.2,14,9,3
+Casemiro,2024-25,27.0,Manchester Utd,eng Premier League,MF,Brazil,87.0,50500000.0,1494,1,0,1.9,2.3,53,83,14
+Catena,2024-25,24.0,Osasuna,es La Liga,DF,Spain,68.0,1000000.0,3074,1,3,2.2,2.3,29,46,35
+Dani Ceballos,2024-25,22.0,Real Madrid,es La Liga,MF,Spain,81.0,25000000.0,1215,0,0,0.4,1.6,57,41,14
+Chema,2024-25,21.0,Real Madrid,es La Liga,MF,Spain,63.0,650000.0,12,0,0,0.0,0.0,0,0,0
+Chiquinho,2024-25,23.0,Wolves,eng Premier League,MF,Portugal,73.0,5500000.0,7,0,0,0.0,0.0,2,0,0
+Chiquinho,2024-25,23.0,Mallorca,es La Liga,"MF,FW",Portugal,73.0,5500000.0,146,0,0,0.3,0.0,7,1,2
+Pedro Chirivella,2024-25,21.0,Nantes,fr Ligue 1,MF,Spain,66.0,975000.0,2348,0,2,0.5,1.8,55,44,19
+Santi Comesaña,2024-25,22.0,Villarreal,es La Liga,MF,Spain,72.0,4200000.0,2560,4,2,4.6,2.0,78,85,19
+Juan Cruz,2024-25,26.0,Leganés,es La Liga,"FW,MF",Spain,66.0,625000.0,2257,5,4,2.7,4.1,51,32,13
+Jorge Cuenca,2024-25,19.0,Fulham,eng Premier League,DF,Spain,65.0,850000.0,351,0,0,0.0,0.0,1,6,2
+Matheus Cunha,2024-25,19.0,Wolves,eng Premier League,"MF,FW",Brazil,72.0,6500000.0,2597,15,6,8.6,7.7,132,38,17
+Diogo Dalot,2024-25,19.0,Manchester Utd,eng Premier League,DF,Portugal,73.0,6000000.0,2814,0,3,2.0,2.0,74,68,37
+Danilo,2024-25,19.0,Nott'ham Forest,eng Premier League,"MF,FW",Brazil,65.0,1200000.0,275,0,0,0.0,0.0,7,8,4
+Danilo,2024-25,27.0,Nott'ham Forest,eng Premier League,"MF,FW",Brazil,72.0,3000000.0,275,0,0,0.0,0.0,7,8,4
+Danilo,2024-25,23.0,Nott'ham Forest,eng Premier League,"MF,FW",Brazil,75.0,9000000.0,275,0,0,0.0,0.0,7,8,4
+Danilo,2024-25,34.0,Nott'ham Forest,eng Premier League,"MF,FW",Brazil,77.0,2700000.0,275,0,0,0.0,0.0,7,8,4
+Danilo,2024-25,27.0,Nott'ham Forest,eng Premier League,"MF,FW",Brazil,79.0,12000000.0,275,0,0,0.0,0.0,7,8,4
+Danilo,2024-25,19.0,Juventus,it Serie A,DF,Brazil,65.0,1200000.0,581,0,1,0.1,0.4,10,10,9
+Danilo,2024-25,27.0,Juventus,it Serie A,DF,Brazil,72.0,3000000.0,581,0,1,0.1,0.4,10,10,9
+Danilo,2024-25,23.0,Juventus,it Serie A,DF,Brazil,75.0,9000000.0,581,0,1,0.1,0.4,10,10,9
+Danilo,2024-25,34.0,Juventus,it Serie A,DF,Brazil,77.0,2700000.0,581,0,1,0.1,0.4,10,10,9
+Danilo,2024-25,27.0,Juventus,it Serie A,DF,Brazil,79.0,12000000.0,581,0,1,0.1,0.4,10,10,9
+Dante,2024-25,35.0,Nice,fr Ligue 1,DF,Brazil,80.0,4500000.0,1964,0,0,0.5,0.2,21,32,34
+Sergi Darder,2024-25,25.0,Mallorca,es La Liga,"MF,FW",Spain,79.0,16500000.0,2744,2,6,2.1,3.7,96,40,16
+Rúben Dias,2024-25,21.0,Manchester City,eng Premier League,DF,Portugal,79.0,15000000.0,2271,0,0,1.5,0.3,26,17,20
+Luis Díaz,2024-25,24.0,Liverpool,eng Premier League,FW,Spain,61.0,350000.0,2399,13,5,12.0,5.0,117,39,7
+Pedro Díaz,2024-25,20.0,Rayo Vallecano,es La Liga,MF,Spain,63.0,625000.0,1211,3,0,2.4,2.1,50,23,7
+Dodô,2024-25,20.0,Fiorentina,it Serie A,DF,Brazil,70.0,2600000.0,3025,0,4,1.4,4.2,75,44,34
+Álex Domínguez,2024-25,20.0,Toulouse,fr Ligue 1,GK,Spain,63.0,650000.0,19,0,0,0.0,0.0,0,0,0
+Douglas,2024-25,28.0,Nantes,fr Ligue 1,MF,Brazil,72.0,2600000.0,2307,4,2,3.4,1.5,34,69,32
+Douglas,2024-25,31.0,Nantes,fr Ligue 1,MF,Brazil,67.0,725000.0,2307,4,2,3.4,1.5,34,69,32
+Douglas,2024-25,31.0,Nantes,fr Ligue 1,MF,Brazil,73.0,3900000.0,2307,4,2,3.4,1.5,34,69,32
+Douglas,2024-25,36.0,Nantes,fr Ligue 1,MF,Brazil,77.0,2100000.0,2307,4,2,3.4,1.5,34,69,32
+Domingos Duarte,2024-25,24.0,Getafe,es La Liga,DF,Portugal,72.0,3900000.0,1859,1,0,0.2,0.1,9,28,18
+Hugo Duro,2024-25,19.0,Valencia,es La Liga,FW,Spain,64.0,950000.0,2166,11,2,9.4,1.3,29,13,10
+Ederson,2024-25,25.0,Manchester City,eng Premier League,GK,Brazil,86.0,41500000.0,2320,0,4,0.0,1.5,6,0,1
+Aritz Elustondo,2024-25,24.0,Real Sociedad,es La Liga,DF,Spain,76.0,8500000.0,1457,0,0,0.4,0.2,11,20,11
+Emerson,2024-25,24.0,Milan,it Serie A,DF,Italy,76.0,9000000.0,1377,0,0,0.4,0.7,33,45,14
+Emerson,2024-25,20.0,Milan,it Serie A,DF,Brazil,69.0,1700000.0,1377,0,0,0.4,0.7,33,45,14
+Edu Expósito,2024-25,22.0,Espanyol,es La Liga,MF,Spain,72.0,5500000.0,1045,0,2,1.0,3.2,44,23,15
+Luiz Felipe,2024-25,21.0,Marseille,fr Ligue 1,DF,Brazil,75.0,9000000.0,122,0,0,0.0,0.0,0,4,3
+João Félix,2024-25,19.0,Chelsea,eng Premier League,"FW,MF",Portugal,76.0,14000000.0,369,1,1,2.2,1.0,18,8,3
+João Félix,2024-25,19.0,Milan,it Serie A,MF,Portugal,76.0,14000000.0,760,2,0,2.7,1.2,35,6,1
+Kiko Femenía,2024-25,28.0,Villarreal,es La Liga,DF,Spain,76.0,6500000.0,2227,0,1,0.4,1.3,43,50,40
+Bruno Fernandes,2024-25,24.0,Manchester Utd,eng Premier League,MF,Portugal,84.0,40500000.0,3018,8,10,9.9,8.5,193,84,26
+André Ferreira,2024-25,22.0,Valladolid,es La Liga,GK,Portugal,67.0,850000.0,540,0,0,0.0,0.0,1,0,0
+Pablo Fornals,2024-25,23.0,Betis,es La Liga,"MF,FW",Spain,81.0,24500000.0,1827,2,0,1.8,3.3,88,21,23
+Javi Galán,2024-25,24.0,Atlético Madrid,es La Liga,DF,Spain,70.0,2000000.0,1784,0,3,0.2,3.9,33,51,12
+Aleix García,2024-25,21.0,Leverkusen,de Bundesliga,MF,Spain,73.0,7000000.0,1455,3,4,1.0,4.9,60,13,11
+Álvaro García,2024-25,18.0,Rayo Vallecano,es La Liga,"FW,MF",Spain,60.0,425000.0,2559,4,5,7.6,5.0,104,33,32
+Álvaro García,2024-25,26.0,Rayo Vallecano,es La Liga,"FW,MF",Spain,74.0,6500000.0,2559,4,5,7.6,5.0,104,33,32
+Eric García,2024-25,18.0,Barcelona,es La Liga,"DF,MF",Spain,64.0,800000.0,1566,2,3,2.3,0.8,32,38,14
+Rubén García,2024-25,25.0,Osasuna,es La Liga,"FW,MF",Spain,73.0,5500000.0,2413,5,5,3.2,3.6,104,52,15
+Unai García,2024-25,26.0,Osasuna,es La Liga,DF,Spain,69.0,1200000.0,65,0,0,0.0,0.0,0,0,0
+Bryan Gil,2024-25,18.0,Girona,es La Liga,"FW,MF",Spain,62.0,600000.0,1721,3,3,2.3,2.9,56,34,10
+André Gomes,2024-25,25.0,Lille,fr Ligue 1,MF,Portugal,80.0,19000000.0,1276,0,0,0.5,0.7,26,27,6
+Moi Gómez,2024-25,24.0,Osasuna,es La Liga,"MF,FW",Spain,74.0,7500000.0,796,0,0,0.5,0.8,19,13,6
+Sergi Gómez,2024-25,26.0,Espanyol,es La Liga,DF,Spain,78.0,11500000.0,664,0,0,0.3,0.0,4,8,7
+Sergio Gómez,2024-25,18.0,Real Sociedad,es La Liga,"MF,DF",Spain,68.0,1800000.0,2738,2,5,1.9,8.9,102,71,19
+Fabio González,2024-25,22.0,Las Palmas,es La Liga,MF,Spain,65.0,700000.0,53,0,0,0.1,0.0,2,0,0
+Sergi Guardiola,2024-25,27.0,Rayo Vallecano,es La Liga,FW,Spain,75.0,8000000.0,362,0,0,2.4,0.1,9,5,1
+Gonçalo Guedes,2024-25,22.0,Wolves,eng Premier League,"MF,FW",Portugal,82.0,29000000.0,995,2,4,3.2,1.3,30,16,5
+Ander Guevara,2024-25,21.0,Alavés,es La Liga,MF,Spain,66.0,1000000.0,1947,0,1,0.9,0.6,41,49,14
+Henrique,2024-25,33.0,Valladolid,es La Liga,DF,Brazil,65.0,325000.0,352,0,0,0.0,0.0,6,6,3
+Henrique,2024-25,24.0,Valladolid,es La Liga,DF,Brazil,64.0,525000.0,352,0,0,0.0,0.0,6,6,3
+Mario Hermoso,2024-25,23.0,Roma,it Serie A,DF,Spain,77.0,11500000.0,251,0,0,0.1,0.0,4,2,4
+Mario Hermoso,2024-25,23.0,Leverkusen,de Bundesliga,DF,Spain,77.0,11500000.0,293,0,0,0.4,0.2,5,0,9
+Javi Hernández,2024-25,29.0,Leganés,es La Liga,DF,Spain,68.0,875000.0,2389,2,1,0.8,1.5,41,26,23
+Javi Hernández,2024-25,20.0,Leganés,es La Liga,DF,Spain,67.0,1500000.0,2389,2,1,0.8,1.5,41,26,23
+Ander Herrera,2024-25,29.0,Athletic Club,es La Liga,MF,Spain,81.0,17500000.0,273,0,0,1.7,0.1,11,8,2
+Sergio Herrera,2024-25,25.0,Osasuna,es La Liga,GK,Spain,71.0,2000000.0,3330,0,0,0.0,0.0,6,2,0
+Borja Iglesias,2024-25,26.0,Celta Vigo,es La Liga,FW,Spain,78.0,13000000.0,1952,11,3,9.3,3.2,36,10,7
+Igor,2024-25,21.0,Brighton,eng Premier League,DF,Brazil,65.0,825000.0,961,0,0,0.0,0.2,14,5,4
+Isco,2024-25,26.0,Betis,es La Liga,MF,Spain,87.0,62500000.0,1547,9,8,8.6,4.4,111,20,11
+Ismaily,2024-25,29.0,Lille,fr Ligue 1,DF,Brazil,80.0,11500000.0,904,0,1,0.7,1.0,24,33,13
+Gabriel Jesus,2024-25,21.0,Arsenal,eng Premier League,FW,Brazil,83.0,41000000.0,608,3,0,3.0,0.7,18,10,4
+Juan Jesus,2024-25,27.0,Napoli,it Serie A,DF,Brazil,77.0,7500000.0,1074,0,1,0.3,0.0,9,25,9
+João Pedro,2024-25,26.0,Brighton,eng Premier League,"FW,MF",Brazil,76.0,9000000.0,1948,10,6,8.9,5.0,72,16,9
+João Pedro,2024-25,22.0,Brighton,eng Premier League,"FW,MF",Brazil,71.0,3000000.0,1948,10,6,8.9,5.0,72,16,9
+João Pedro,2024-25,25.0,Brighton,eng Premier League,"FW,MF",Portugal,66.0,800000.0,1948,10,6,8.9,5.0,72,16,9
+João Pedro,2024-25,25.0,Brighton,eng Premier League,"FW,MF",Brazil,67.0,975000.0,1948,10,6,8.9,5.0,72,16,9
+Joelinton,2024-25,22.0,Newcastle Utd,eng Premier League,"MF,FW",Brazil,76.0,11000000.0,2393,4,3,3.9,2.5,61,57,23
+Joan Jordán,2024-25,24.0,Alavés,es La Liga,MF,Spain,78.0,13500000.0,1414,5,2,4.8,2.3,55,32,9
+Jorginho,2024-25,27.0,Arsenal,eng Premier League,MF,Italy,83.0,30000000.0,704,0,0,0.1,0.4,12,12,7
+Jota,2024-25,27.0,Rennes,fr Ligue 1,"FW,MF",Spain,73.0,4200000.0,334,1,0,1.3,0.3,7,5,3
+Jota,2024-25,26.0,Rennes,fr Ligue 1,"FW,MF",Portugal,71.0,3000000.0,334,1,0,1.3,0.3,7,5,3
+Jota,2024-25,19.0,Rennes,fr Ligue 1,"FW,MF",Portugal,71.0,5000000.0,334,1,0,1.3,0.3,7,5,3
+Diogo Jota,2024-25,22.0,Liverpool,eng Premier League,FW,Portugal,78.0,15500000.0,1196,6,3,7.9,1.8,37,14,8
+Juanmi,2024-25,25.0,Getafe,es La Liga,"FW,MF",Spain,76.0,9500000.0,696,0,0,2.9,0.3,9,14,2
+Juanmi,2024-25,25.0,Betis,es La Liga,"FW,MF",Spain,76.0,9500000.0,244,0,0,0.7,0.4,5,7,1
+Juanpe,2024-25,27.0,Girona,es La Liga,DF,Spain,77.0,8500000.0,727,0,0,0.1,0.2,3,8,8
+Jubal,2024-25,25.0,Auxerre,fr Ligue 1,DF,Brazil,72.0,3300000.0,2640,6,0,5.2,0.9,15,60,25
+Kenedy,2024-25,23.0,Valladolid,es La Liga,"MF,FW",Brazil,76.0,11500000.0,9,0,0,0.0,0.0,0,0,0
+Koke,2024-25,27.0,Atlético Madrid,es La Liga,MF,Spain,85.0,41500000.0,1926,1,1,1.1,1.4,51,46,20
+Rafael Leão,2024-25,19.0,Milan,it Serie A,FW,Portugal,74.0,10000000.0,2323,8,8,7.6,8.4,113,16,6
+Diogo Leite,2024-25,20.0,Union Berlin,de Bundesliga,DF,Portugal,74.0,8000000.0,2546,1,2,1.4,1.0,33,64,57
+Pol Lirola,2024-25,21.0,Marseille,fr Ligue 1,DF,Spain,74.0,6500000.0,680,1,2,0.6,0.7,16,13,4
+Diego Llorente,2024-25,25.0,Betis,es La Liga,DF,Spain,77.0,10500000.0,2519,2,0,1.5,0.3,15,36,43
+Marcos Llorente,2024-25,24.0,Atlético Madrid,es La Liga,"DF,MF",Spain,79.0,16000000.0,2513,2,4,0.8,4.3,56,69,27
+David López,2024-25,29.0,Mallorca,es La Liga,DF,Spain,79.0,11500000.0,169,0,0,0.0,0.0,0,3,1
+David López,2024-25,29.0,Girona,es La Liga,DF,Spain,79.0,11500000.0,2429,1,1,0.9,0.6,24,32,14
+Diego López,2024-25,37.0,Valencia,es La Liga,"MF,FW",Spain,80.0,2000000.0,2737,8,5,6.6,5.0,69,31,16
+Javi López,2024-25,33.0,Real Sociedad,es La Liga,DF,Spain,75.0,3700000.0,1936,0,0,0.1,0.4,20,40,11
+Javi López,2024-25,18.0,Real Sociedad,es La Liga,DF,Spain,58.0,210000.0,1936,0,0,0.1,0.4,20,40,11
+Pau López,2024-25,24.0,Girona,es La Liga,GK,Spain,82.0,21500000.0,45,0,0,0.0,0.0,1,0,0
+Roberto López,2024-25,18.0,Leganés,es La Liga,MF,Spain,64.0,925000.0,396,0,1,0.5,0.9,15,8,1
+Unai López,2024-25,23.0,Rayo Vallecano,es La Liga,MF,Spain,75.0,9000000.0,1707,3,1,1.6,1.0,53,31,21
+Pol Lozano,2024-25,19.0,Espanyol,es La Liga,MF,Spain,58.0,260000.0,1943,0,1,0.2,0.8,40,53,22
+Douglas Luiz,2024-25,20.0,Juventus,it Serie A,MF,Brazil,73.0,6500000.0,529,0,0,0.6,1.0,28,13,4
+Pablo Maffeo,2024-25,21.0,Mallorca,es La Liga,DF,Spain,77.0,10500000.0,2368,0,2,0.3,4.1,60,60,25
+Marcão,2024-25,23.0,Sevilla,es La Liga,DF,Brazil,65.0,600000.0,552,0,0,0.0,0.0,2,10,7
+Marcão,2024-25,22.0,Sevilla,es La Liga,DF,Brazil,72.0,3600000.0,552,0,0,0.0,0.0,2,10,7
+Pablo Marí,2024-25,25.0,Monza,it Serie A,DF,Spain,72.0,3600000.0,1628,0,0,0.2,0.1,16,26,37
+Pablo Marí,2024-25,25.0,Fiorentina,it Serie A,DF,Spain,72.0,3600000.0,1098,0,0,0.1,0.0,10,14,25
+Marquinhos,2024-25,24.0,Paris S-G,fr Ligue 1,DF,Brazil,85.0,43500000.0,1725,2,0,1.1,0.8,31,30,11
+Aarón Martín,2024-25,21.0,Genoa,it Serie A,DF,Spain,77.0,10500000.0,3085,0,8,0.9,5.5,95,71,19
+Iván Martín,2024-25,20.0,Girona,es La Liga,MF,Spain,61.0,475000.0,2039,1,1,1.8,1.9,56,32,11
+Iñigo Martínez,2024-25,27.0,Barcelona,es La Liga,DF,Spain,80.0,14000000.0,2490,0,4,0.5,2.6,45,25,18
+Javi Martínez,2024-25,30.0,Osasuna,es La Liga,MF,Spain,83.0,20000000.0,6,0,0,0.0,0.0,0,0,0
+Toni Martínez,2024-25,21.0,Alavés,es La Liga,FW,Spain,67.0,1700000.0,1012,4,0,3.6,0.6,27,12,1
+Omar Mascarell,2024-25,26.0,Mallorca,es La Liga,MF,Spain,78.0,10500000.0,1992,1,0,0.5,0.2,15,27,49
+Clinton Mata,2024-25,26.0,Lyon,fr Ligue 1,DF,Angola,73.0,4800000.0,2370,0,4,0.2,1.4,25,41,46
+Borja Mayoral,2024-25,21.0,Getafe,es La Liga,FW,Spain,76.0,11500000.0,1114,5,1,3.4,0.9,19,5,2
+Brais Méndez,2024-25,22.0,Real Sociedad,es La Liga,MF,Spain,76.0,12000000.0,1531,3,2,3.5,2.0,43,24,7
+Miguel,2024-25,19.0,Leganés,es La Liga,FW,Spain,64.0,950000.0,1724,1,3,4.9,1.4,28,16,4
+Éder Militão,2024-25,21.0,Real Madrid,es La Liga,DF,Brazil,79.0,16000000.0,938,1,1,0.6,0.5,12,19,12
+Luis Milla,2024-25,24.0,Getafe,es La Liga,MF,Spain,73.0,4800000.0,2875,1,4,1.8,3.9,130,61,24
+Pere Milla,2024-25,26.0,Espanyol,es La Liga,"MF,FW",Spain,73.0,5000000.0,456,3,0,1.5,0.3,13,6,3
+Rafa Mir,2024-25,21.0,Valencia,es La Liga,"FW,MF",Spain,71.0,4100000.0,753,1,2,3.0,0.7,11,12,5
+Alberto Moreno,2024-25,26.0,Como,it Serie A,DF,Spain,76.0,7500000.0,1727,0,0,0.4,1.2,36,25,14
+Álex Moreno,2024-25,25.0,Nott'ham Forest,eng Premier League,"DF,MF",Spain,74.0,6000000.0,955,0,1,0.2,1.3,16,25,15
+Gerard Moreno,2024-25,26.0,Villarreal,es La Liga,FW,Spain,81.0,22000000.0,721,3,2,4.2,3.6,39,7,2
+Tete Morente,2024-25,22.0,Lecce,it Serie A,"FW,MF",Spain,67.0,1200000.0,2021,3,2,2.9,1.6,61,27,14
+Manu Morlanes,2024-25,20.0,Mallorca,es La Liga,MF,Spain,71.0,3700000.0,1338,0,0,0.6,0.3,35,43,24
+Jesús Navas,2024-25,33.0,Sevilla,es La Liga,"FW,MF",Spain,81.0,14000000.0,424,1,0,0.5,0.5,15,5,4
+David Neres,2024-25,22.0,Napoli,it Serie A,FW,Brazil,78.0,14500000.0,1283,2,4,2.7,3.5,59,21,7
+Neto,2024-25,26.0,Bournemouth,eng Premier League,GK,Brazil,63.0,350000.0,180,0,0,0.0,0.0,0,0,0
+Neto,2024-25,29.0,Bournemouth,eng Premier League,GK,Brazil,83.0,21000000.0,180,0,0,0.0,0.0,0,0,0
+Pedro Neto,2024-25,18.0,Chelsea,eng Premier League,FW,Portugal,62.0,625000.0,2269,4,6,3.5,6.7,90,23,9
+Unai Núñez,2024-25,22.0,Athletic Club,es La Liga,DF,Spain,75.0,8500000.0,645,0,0,0.2,0.1,2,10,17
+Brian Oliván,2024-25,24.0,Espanyol,es La Liga,DF,Spain,69.0,1200000.0,1017,0,1,0.4,1.1,24,13,10
+Dani Olmo,2024-25,20.0,Barcelona,es La Liga,"MF,FW",Spain,76.0,12000000.0,1212,10,3,6.5,3.0,66,16,3
+Lucas Paquetá,2024-25,21.0,West Ham,eng Premier League,"MF,FW",Brazil,79.0,20500000.0,2380,4,0,5.3,3.1,82,66,18
+Patric,2024-25,25.0,Lazio,it Serie A,DF,Spain,72.0,3200000.0,607,1,0,1.1,0.0,11,9,3
+Patric,2024-25,31.0,Lazio,it Serie A,DF,Brazil,74.0,5500000.0,607,1,0,1.1,0.0,11,9,3
+Rui Patrício,2024-25,31.0,Atalanta,it Serie A,GK,Portugal,83.0,16500000.0,270,0,0,0.0,0.0,0,0,0
+Pedro,2024-25,31.0,Lazio,it Serie A,"FW,MF",Spain,82.0,21000000.0,1102,10,1,5.3,1.7,50,19,3
+Adrià Pedrosa,2024-25,20.0,Sevilla,es La Liga,DF,Spain,63.0,525000.0,2298,1,1,0.9,1.6,47,56,24
+Pejiño,2024-25,22.0,Las Palmas,es La Liga,FW,Spain,68.0,1400000.0,16,0,0,0.0,0.0,1,1,0
+Iñaki Peña,2024-25,20.0,Barcelona,es La Liga,GK,Spain,62.0,525000.0,1396,0,0,0.0,0.0,2,0,0
+Rubén Peña,2024-25,27.0,Osasuna,es La Liga,"FW,DF",Spain,78.0,10000000.0,775,0,0,0.7,0.6,23,12,6
+Andreas Pereira,2024-25,23.0,Fulham,eng Premier League,MF,Brazil,77.0,11500000.0,2013,2,4,3.8,4.6,104,24,8
+Pedro Pereira,2024-25,21.0,Monza,it Serie A,DF,Portugal,70.0,2800000.0,2665,1,3,1.2,1.6,35,53,21
+Ricardo Pereira,2024-25,25.0,Leicester City,eng Premier League,DF,Portugal,81.0,18500000.0,388,0,0,0.1,0.0,3,13,4
+Ayoze Pérez,2024-25,25.0,Villarreal,es La Liga,FW,Spain,76.0,10500000.0,1970,19,2,12.7,3.0,72,27,8
+Luis Pérez,2024-25,24.0,Valladolid,es La Liga,DF,Spain,68.0,1000000.0,2558,0,0,0.2,2.1,53,41,29
+Lucas Perri,2024-25,21.0,Lyon,fr Ligue 1,GK,Brazil,61.0,450000.0,2970,0,0,0.0,0.0,4,1,0
+Daniel Podence,2024-25,23.0,Wolves,eng Premier League,"MF,FW",Portugal,78.0,14000000.0,48,0,0,0.0,0.0,0,0,0
+Pedro Porro,2024-25,19.0,Tottenham,eng Premier League,DF,Spain,72.0,4900000.0,2610,2,6,1.6,5.0,108,66,36
+Portu,2024-25,26.0,Girona,es La Liga,"FW,MF",Spain,80.0,17500000.0,779,1,2,1.6,1.7,25,13,0
+Dani Raba,2024-25,23.0,Leganés,es La Liga,"FW,MF",Spain,73.0,5500000.0,1879,8,6,7.5,5.3,107,37,14
+Raphinha,2024-25,22.0,Barcelona,es La Liga,"FW,MF",Brazil,79.0,17500000.0,2839,18,9,19.2,12.7,163,36,11
+Raúl,2024-25,29.0,Osasuna,es La Liga,"FW,MF",Brazil,80.0,13500000.0,750,4,0,3.5,0.7,16,13,0
+David Raya,2024-25,23.0,Arsenal,eng Premier League,GK,Spain,71.0,2400000.0,3420,0,0,0.0,0.0,5,0,2
+Pepe Reina,2024-25,36.0,Como,it Serie A,GK,Spain,82.0,5000000.0,1034,0,0,0.0,0.0,1,0,0
+Álex Remiro,2024-25,23.0,Real Sociedad,es La Liga,GK,Spain,77.0,8500000.0,3240,0,0,0.0,0.0,6,1,0
+Richarlison,2024-25,21.0,Tottenham,eng Premier League,FW,Brazil,80.0,21000000.0,504,4,1,3.7,0.9,8,5,0
+Diego Rico,2024-25,26.0,Getafe,es La Liga,DF,Spain,76.0,7500000.0,2819,0,3,0.4,2.7,75,81,34
+Luis Rioja,2024-25,25.0,Alavés,es La Liga,FW,Spain,67.0,975000.0,23,0,0,0.0,0.1,1,2,0
+Luis Rioja,2024-25,25.0,Valencia,es La Liga,"MF,FW",Spain,67.0,975000.0,2831,5,3,3.3,4.5,82,33,22
+Sergi Roberto,2024-25,27.0,Como,it Serie A,MF,Spain,83.0,24500000.0,696,0,1,0.7,0.7,24,14,9
+Marc Roca,2024-25,22.0,Betis,es La Liga,MF,Spain,77.0,12500000.0,906,2,2,1.1,1.0,24,20,14
+Rodri,2024-25,22.0,Manchester City,eng Premier League,MF,Spain,82.0,29000000.0,73,0,0,0.0,0.0,2,2,1
+Rodri,2024-25,28.0,Manchester City,eng Premier League,MF,Spain,70.0,1800000.0,73,0,0,0.0,0.0,2,2,1
+Rodri,2024-25,22.0,Betis,es La Liga,FW,Spain,82.0,29000000.0,118,0,0,0.2,0.1,11,2,1
+Rodri,2024-25,28.0,Betis,es La Liga,FW,Spain,70.0,1800000.0,118,0,0,0.2,0.1,11,2,1
+Dani Rodríguez,2024-25,30.0,Mallorca,es La Liga,"MF,FW",Spain,69.0,975000.0,2162,4,7,2.8,3.1,62,49,12
+Oriol Romeu,2024-25,27.0,Girona,es La Liga,MF,Spain,77.0,9000000.0,1356,0,0,0.1,0.3,20,38,12
+Aitor Ruibal,2024-25,22.0,Betis,es La Liga,"DF,FW",Spain,65.0,850000.0,1313,1,3,0.9,2.4,36,32,14
+Abel Ruiz,2024-25,19.0,Girona,es La Liga,FW,Spain,67.0,1600000.0,1346,4,0,4.6,0.5,17,6,5
+José Sá,2024-25,26.0,Wolves,eng Premier League,GK,Portugal,77.0,8500000.0,2609,0,0,0.0,0.2,5,2,0
+Jorge Sáenz,2024-25,22.0,Leganés,es La Liga,DF,Spain,70.0,2500000.0,1690,1,0,1.3,0.1,10,37,25
+Iván Sánchez,2024-25,26.0,Valladolid,es La Liga,"MF,FW",Spain,70.0,2100000.0,1404,2,1,0.7,2.9,64,37,14
+Javi Sánchez,2024-25,21.0,Valladolid,es La Liga,DF,Spain,67.0,1200000.0,2026,2,0,0.5,0.3,14,26,22
+Pablo Sarabia,2024-25,26.0,Wolves,eng Premier League,"MF,FW",Spain,83.0,30500000.0,814,3,2,2.9,1.8,28,16,4
+Nélson Semedo,2024-25,25.0,Wolves,eng Premier League,DF,Portugal,81.0,20000000.0,2886,0,4,0.9,2.8,60,62,23
+André Silva,2024-25,23.0,Werder Bremen,de Bundesliga,FW,Portugal,80.0,21000000.0,375,1,0,2.6,0.4,15,2,0
+André Silva,2024-25,21.0,Werder Bremen,de Bundesliga,FW,Brazil,65.0,850000.0,375,1,0,2.6,0.4,15,2,0
+André Silva,2024-25,23.0,RB Leipzig,de Bundesliga,"FW,MF",Portugal,80.0,21000000.0,132,1,2,1.3,0.6,7,1,1
+André Silva,2024-25,21.0,RB Leipzig,de Bundesliga,"FW,MF",Brazil,65.0,850000.0,132,1,2,1.3,0.6,7,1,1
+Bernardo Silva,2024-25,24.0,Manchester City,eng Premier League,"MF,FW",Portugal,86.0,59500000.0,2670,4,4,3.9,5.1,92,56,23
+Rui Silva,2024-25,22.0,Betis,es La Liga,GK,Portugal,66.0,900000.0,1350,0,0,0.0,0.1,5,0,0
+Rui Silva,2024-25,25.0,Betis,es La Liga,GK,Portugal,71.0,2400000.0,1350,0,0,0.0,0.1,5,0,0
+Unai Simón,2024-25,21.0,Athletic Club,es La Liga,GK,Spain,73.0,5500000.0,1890,0,0,0.0,0.0,6,0,1
+Alex Sola,2024-25,19.0,Getafe,es La Liga,"MF,FW",Spain,66.0,1200000.0,1029,0,1,1.0,0.7,26,21,7
+Carlos Soler,2024-25,22.0,West Ham,eng Premier League,"MF,FW",Spain,80.0,21000000.0,1409,1,1,1.8,1.4,51,16,8
+David Soria,2024-25,25.0,Getafe,es La Liga,GK,Spain,79.0,10500000.0,3420,0,0,0.0,0.0,8,4,1
+Stoichkov,2024-25,25.0,Alavés,es La Liga,"MF,FW",Spain,64.0,575000.0,699,0,1,1.1,1.2,28,14,1
+Denis Suárez,2024-25,25.0,Villarreal,es La Liga,MF,Spain,79.0,16000000.0,608,1,1,0.9,1.5,28,12,3
+Suso,2024-25,25.0,Sevilla,es La Liga,"FW,MF",Spain,83.0,32000000.0,606,0,2,0.7,1.6,45,10,4
+Álvaro Tejero,2024-25,22.0,Espanyol,es La Liga,"MF,DF",Spain,70.0,2500000.0,1238,1,4,0.6,2.9,55,14,13
+Thiago,2024-25,27.0,Brentford,eng Premier League,"FW,MF",Spain,87.0,51500000.0,175,0,0,0.1,0.1,3,5,2
+Rafael Tolói,2024-25,28.0,Atalanta,it Serie A,DF,Brazil,78.0,10000000.0,468,0,0,0.1,0.2,7,10,8
+Ferrán Torres,2024-25,19.0,Barcelona,es La Liga,"FW,MF",Spain,73.0,7000000.0,1106,10,6,8.0,3.1,38,8,4
+Pau Torres,2024-25,22.0,Aston Villa,eng Premier League,DF,Spain,72.0,4000000.0,2020,0,0,0.5,0.1,14,21,10
+Lucas Torró,2024-25,24.0,Osasuna,es La Liga,MF,Spain,74.0,7000000.0,2957,3,0,2.3,1.2,38,74,45
+Tuta,2024-25,19.0,Eint Frankfurt,de Bundesliga,"DF,MF",Brazil,63.0,675000.0,2274,2,1,1.1,0.3,26,44,40
+Óscar Valentín,2024-25,24.0,Rayo Vallecano,es La Liga,MF,Spain,68.0,1000000.0,1835,0,0,0.4,0.9,44,55,21
+Lucas Vázquez,2024-25,27.0,Real Madrid,es La Liga,DF,Spain,83.0,27000000.0,2189,1,5,1.4,4.7,65,58,17
+Nacho Vidal,2024-25,24.0,Osasuna,es La Liga,DF,Spain,71.0,2800000.0,124,0,0,0.0,0.0,0,2,0
+Fran Vieites,2024-25,19.0,Betis,es La Liga,GK,Spain,62.0,375000.0,360,0,0,0.0,0.0,0,0,0
+Iván Villar,2024-25,21.0,Celta Vigo,es La Liga,GK,Spain,68.0,950000.0,360,0,0,0.0,0.0,0,0,0
+Viti,2024-25,21.0,Las Palmas,es La Liga,DF,Spain,65.0,975000.0,1982,0,2,0.1,1.4,29,71,27
+Viti,2024-25,21.0,Las Palmas,es La Liga,DF,Spain,62.0,475000.0,1982,0,2,0.1,1.4,29,71,27
+Willian,2024-25,30.0,Fulham,eng Premier League,"FW,MF",Brazil,84.0,30500000.0,257,0,0,0.3,0.5,17,4,1

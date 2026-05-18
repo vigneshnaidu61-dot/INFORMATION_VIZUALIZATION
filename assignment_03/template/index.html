@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <link rel="icon" href="public/favicon.png" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Assignment 03</title>
+  <!-- global style -->
+  <link rel="stylesheet" href="style.css">
+  <!-- d3: most current version online -->
+  <!-- <script src="https://cdn.jsdelivr.net/npm/d3"></script> -->
+  <!-- d3: version given with the assignment -->
+  <script src="./d3.v7.min.js"></script>
+  <script src="drawVVS.js"></script>
+  <!-- data -->
+</head>
+
+
+<body>
+  <div>
+    <nav>
+      <img src="public/favicon.png" alt="logo" id="logo" />
+      <span id="assignment_id"></span>
+      <span class="divider"></span>
+      <span id="visualization-title"></span>
+      <span class="divider"></span>
+      <span id="name"></span>
+    </nav>
+    <main>
+      <iframe id="file-checker" style="display:none;"></iframe>
+      <div id="detail-panel" style="display:none;">
+        <div style="position: fixed; right: 0; top: 60px; width: 350px; height: calc(100vh - 60px); background-color: #f5f5f5; border-left: 2px solid #ddd; padding: 20px; overflow-y: auto; z-index: 1000; font-family: Arial, sans-serif;">
+          <div id="detail-content" style="margin-top: 0px;"></div>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+
+
+</html>
+
+
+<script type="module">
+
+  const assignment_id = "03"
+  const student_name = "Vignesh Naidu" 
+
+  function main() {
+    // Call drawVVS to render the force-directed graph
+    drawVVS()
+  }
+
+  // nav bar: fill assignment number and student name 
+  document.getElementById("assignment_id").innerHTML = "<b>PCIV</b> Assignment: " + assignment_id
+  document.getElementById("name").innerText = student_name
+  document.getElementById("visualization-title").innerText = "Baden-Württemberg S-Bahn: Network Delays and Station Connectivity"
+
+  main()
+</script>

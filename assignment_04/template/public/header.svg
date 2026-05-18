@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" width="1200" height="150">
+  <!-- Background gradient -->
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#242424;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1a1a1a;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="wineGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#8B0000;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#4a0000;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="150" fill="url(#bgGradient)"/>
+
+  <!-- Left decorative wine glass -->
+  <g transform="translate(80, 50)">
+    <!-- Glass stem -->
+    <line x1="20" y1="40" x2="20" y2="80" stroke="#e41a1c" stroke-width="3"/>
+    <!-- Glass base -->
+    <circle cx="20" cy="85" r="12" fill="none" stroke="#e41a1c" stroke-width="2"/>
+    <!-- Wine in glass -->
+    <path d="M 10 50 Q 5 55 8 70 L 32 70 Q 35 55 30 50 Z" fill="url(#wineGradient)" opacity="0.8"/>
+    <!-- Glass outline -->
+    <path d="M 10 50 Q 5 55 8 70 L 32 70 Q 35 55 30 50 Z" fill="none" stroke="#e41a1c" stroke-width="2"/>
+  </g>
+
+  <!-- Title -->
+  <text x="200" y="55" font-size="32" font-weight="bold" fill="white" font-family="Inter, Arial">
+    Wine Visualization
+  </text>
+
+  <!-- Subtitle -->
+  <text x="200" y="85" font-size="14" fill="#e41a1c" font-family="Inter, Arial">
+    Dimensionality Reduction • Clustering • Radial Glyphs
+  </text>
+
+  <!-- Right decorative elements - t-SNE inspired scatter -->
+  <g transform="translate(1000, 50)">
+    <!-- Cluster 0 (red) -->
+    <circle cx="30" cy="30" r="8" fill="#e41a1c" opacity="0.7"/>
+    <circle cx="45" cy="35" r="6" fill="#e41a1c" opacity="0.6"/>
+    <circle cx="50" cy="20" r="7" fill="#e41a1c" opacity="0.65"/>
+    
+    <!-- Cluster 1 (blue) -->
+    <circle cx="20" cy="80" r="8" fill="#377eb8" opacity="0.7"/>
+    <circle cx="35" cy="85" r="6" fill="#377eb8" opacity="0.6"/>
+    <circle cx="40" cy="95" r="7" fill="#377eb8" opacity="0.65"/>
+    
+    <!-- Cluster 2 (green) -->
+    <circle cx="70" cy="60" r="8" fill="#4daf4a" opacity="0.7"/>
+    <circle cx="85" cy="65" r="6" fill="#4daf4a" opacity="0.6"/>
+    <circle cx="90" cy="50" r="7" fill="#4daf4a" opacity="0.65"/>
+    
+    <!-- Connecting lines (t-SNE concept) -->
+    <line x1="30" y1="30" x2="45" y2="35" stroke="#999" stroke-width="1" opacity="0.3"/>
+    <line x1="45" y1="35" x2="50" y2="20" stroke="#999" stroke-width="1" opacity="0.3"/>
+    <line x1="20" y1="80" x2="35" y2="85" stroke="#999" stroke-width="1" opacity="0.3"/>
+    <line x1="70" y1="60" x2="85" y2="65" stroke="#999" stroke-width="1" opacity="0.3"/>
+  </g>
+
+  <!-- Bottom accent line -->
+  <line x1="0" y1="145" x2="1200" y2="145" stroke="#e41a1c" stroke-width="5"/>
+</svg>

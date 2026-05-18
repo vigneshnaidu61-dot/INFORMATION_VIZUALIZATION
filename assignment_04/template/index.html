@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>High-Dimensional Vis</title>
+  <!-- global style -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="public/favicon.png" />
+  <!-- d3: most current version online -->
+  <!-- <script src="https://cdn.jsdelivr.net/npm/d3"></script> -->
+  <!-- d3: version given with the assignment -->
+  <script src="./d3.v7.min.js"></script>
+</head>
+
+<body>
+  <nav>
+    <img src="public/favicon.png" alt="logo" id="logo" />
+    <span>
+      <b>PCIV</b> Assignment: 4
+    </span>
+    <span class="divider"></span>
+    <span>Vignesh Naidu</span>
+  </nav>
+  <div>
+    <div id="container"></div>
+  </div>
+</body>
+
+</html>
+
+
+<script type="module">
+
+  // Step 0: setup container and data loader for the wine visualization.
+  const container = document.getElementById("container")
+
+  async function loadData() {
+    const data = await fetch("http://localhost:8080/api/v1/get_data")
+    return await data.json()
+  }
+
+
+  async function main() {
+    console.log('main')
+
+    // Step 1: Load wine data from Flask server and convert numeric attributes.
+    let DATA = await loadData()
+    console.log(DATA)
+
+    DATA.forEach(d => {
+      d.pca1 = +d.pca1
+      d.pca2 = +d.pca2
+      d.tsne1 = +d.tsne1
+      d.tsne2 = +d.tsne2
+      d.kmeans_cluster = +d.kmeans_cluster
+      d.dbscan_cluster = +d.dbscan_cluster
+      d.alcohol = +d.alcohol
+      d.malic_acid = +d.malic_acid
+      d.ash = +d.ash
+      d.alcalinity_of_ash = +d.alcalinity_of_ash
+      d.magnesium = +d.magnesium
+      d.total_phenols = +d.total_phenols
+      d.flavanoids = +d.flavanoids
+      d.nonflavanoid_phenols = +d.nonflavanoid_phenols
+      d.proanthocyanins = +d.proanthocyanins
+      d.color_intensity = +d.color_intensity
+      d.hue = +d.hue
+      d.od280_od315_of_diluted_wines = +d.od280_od315_of_diluted_wines
+      d.proline = +d.proline
+    })
+
+    // Step 2: Create a color scale and legend for clusters 0, 1, 2.
+    const clusterColor = d3.scaleOrdinal()
+      .domain([0, 1, 2])
+      .range(["#e41a1c", "#377eb8", "#4daf4a"])
+
+    const legend = d3.create("div").attr("class", "legend")
+    const legendItems = legend.selectAll("div")
+      .data(clusterColor.domain())
+      .join("div")
+
+    legendItems.append("div")
+      .attr("class", "legendBox")
+      .style("background", d => clusterColor(d))
+
+    legendItems.append("span")
+      .text(d => `Cluster ${d}`)
+
+    container.append(legend.node())
+
+    // Step 3: Create an SVG for the t-SNE scatterplot with axes (tsne1, tsne2).
+    const scatterWidth = Math.min(window.innerWidth - 60, 900)
+    const scatterHeight = 450
+    const scatterMarginLeft = 40
+    const scatterMarginBottom = 40
+    const scatterMarginTop = 20
+    const scatterMarginRight = 20
+
+    const scatterSvg = d3.create("svg")
+      .attr("width", scatterWidth)
+      .attr("height", scatterHeight)
+      .attr("class", "scatterplot")
+
+    const scatterX = d3.scaleLinear()
+      .domain(d3.extent(DATA, d => d.tsne1))
+      .range([scatterMarginLeft, scatterWidth - scatterMarginRight])
+
+    const scatterY = d3.scaleLinear()
+      .domain(d3.extent(DATA, d => d.tsne2))
+      .range([scatterHeight - scatterMarginBottom, scatterMarginTop])
+
+    scatterSvg.append("g")
+      .attr("transform", `translate(0,${scatterHeight - scatterMarginBottom})`)
+      .call(d3.axisBottom(scatterX))
+
+    scatterSvg.append("g")
+      .attr("transform", `translate(${scatterMarginLeft},0)`)
+      .call(d3.axisLeft(scatterY))
+
+    // Step 4: Draw flower glyphs for each wine point, colored by cluster.
+    /*
+    GOAL:
+    Replace each scatterplot point with a flower (petal) glyph.
+
+    GLYPH DESIGN:
+    - Each glyph has 4 petals + a center dot.
+    - Petals encode: alcohol (up), malic_acid (right), color_intensity (down), proline (left).
+    - Petal length is normalized using global data extents.
+    - All petals share the same fill color based on kmeans_cluster.
+    - Stroke is a darker shade of the fill color.
+
+    INTERACTION:
+    - On hover, scale the entire glyph uniformly and increase opacity.
+    - Do not rotate or distort petals on hover.
+    - Tooltip must display the values of all encoded attributes.
+
+    STRUCTURE:
+    - One <g class="glyph"> per data point (hover target).
+    - Inner <g> translated to (x,y) for drawing petals.
+    - Tooltip attached to outer glyph group.
+    */
+
+    const glyphLayer = scatterSvg.append("g")
+      .attr("class", "glyph-layer")
+
+    const glyphs = glyphLayer.selectAll("g.glyph")
+      .data(DATA)
+      .join("g")
+      .attr("class", "glyph")
+      .attr("data-id", d => d.id)
+      .attr("transform", d => `translate(${scatterX(d.tsne1)},${scatterY(d.tsne2)})`)
+      .attr("opacity", 1)
+      .style("cursor", "pointer")
+
+    // Helper function to draw flower glyph
+    function drawFlowerGlyph(selection, data) {
+      const petalAttributes = [
+        { name: 'alcohol', angle: 0 },
+        { name: 'total_phenols', angle: 72 * Math.PI / 180 },
+        { name: 'malic_acid', angle: 144 * Math.PI / 180 },
+        { name: 'color_intensity', angle: 216 * Math.PI / 180 },
+        { name: 'proline', angle: 288 * Math.PI / 180 }
+      ]
+
+      const flowerGroup = selection.append("g")
+        .attr("class", "flower-glyph")
+
+      // Get cluster color
+      const fillColor = clusterColor(data.kmeans_cluster)
+      const strokeColor = data.kmeans_cluster === 0 ? "#8B0000" :
+                          data.kmeans_cluster === 1 ? "#1a4d99" : "#2d6b2d"
+
+      // Create scales for each attribute (global normalization)
+      const scales = {}
+      petalAttributes.forEach(attr => {
+        const extent = d3.extent(DATA, d => d[attr.name])
+        scales[attr.name] = d3.scaleLinear()
+          .domain(extent)
+          .range([4, 14])
+      })
+
+      // Draw petals
+      petalAttributes.forEach(attr => {
+        const petalLength = scales[attr.name](data[attr.name])
+        const petalWidth = petalLength * 0.6
+
+        // Bézier petal path (curved, symmetric)
+        const petalPath = `M 0,0 
+          C ${petalWidth * 0.3},${-petalLength * 0.8} ${petalWidth * 0.7},${-petalLength} ${0},${-petalLength}
+          C ${-petalWidth * 0.7},${-petalLength} ${-petalWidth * 0.3},${-petalLength * 0.8} 0,0 Z`
+
+        flowerGroup.append("path")
+          .attr("class", "petal")
+          .attr("d", petalPath)
+          .attr("transform", `rotate(${attr.angle * 180 / Math.PI})`)
+          .attr("fill", fillColor)
+          .attr("stroke", strokeColor)
+          .attr("stroke-width", 0.8)
+          .attr("opacity", 0.45)
+      })
+
+      // Center dot
+      flowerGroup.append("circle")
+        .attr("r", 2.5)
+        .attr("fill", strokeColor)
+        .attr("opacity", 0.8)
+    }
+
+    // Draw glyphs for each data point
+    glyphs.each(function(d) {
+      drawFlowerGlyph(d3.select(this), d)
+    })
+
+    // Step 5: Add tooltip on hover to show all encoded attributes.
+    const tooltip = d3.create("div")
+      .attr("class", "tooltip")
+      .style("position", "absolute")
+      .style("background", "#333")
+      .style("color", "#fff")
+      .style("padding", "8px 12px")
+      .style("border-radius", "4px")
+      .style("font-size", "12px")
+      .style("pointer-events", "none")
+      .style("opacity", 0)
+      .style("transition", "opacity 0.1s")
+      .style("white-space", "nowrap")
+
+    container.append(tooltip.node())
+
+    // Hover behavior: scale glyph, increase opacity, show tooltip, and highlight PCP line
+    glyphs
+      .on("mouseenter", function(event, d) {
+        // Scale glyph uniformly
+        d3.select(this)
+          .attr("transform", d => `translate(${scatterX(d.tsne1)},${scatterY(d.tsne2)}) scale(1.2)`)
+          .raise()
+
+        // Increase petal opacity
+        d3.select(this).selectAll(".petal")
+          .attr("opacity", 0.9)
+
+        // Show tooltip with all encoded attributes
+        tooltip
+          .style("opacity", 1)
+          .style("left", (event.pageX + 10) + "px")
+          .style("top", (event.pageY - 30) + "px")
+          .text(`Wine ID: ${d.id} | Alcohol: ${d.alcohol.toFixed(2)} | Total Phenols: ${d.total_phenols.toFixed(2)} | Malic Acid: ${d.malic_acid.toFixed(2)} | Color Int.: ${d.color_intensity.toFixed(2)} | Proline: ${d.proline.toFixed(0)} | Cluster: ${d.kmeans_cluster}`)
+
+        // CROSS-VIEW LINKING: Fade all PCP lines
+        pcpSvg.selectAll(".pcp-line")
+          .transition()
+          .duration(200)
+          .attr("opacity", 0.05)
+
+        // CROSS-VIEW LINKING: Highlight matching PCP line
+        pcpSvg.select(`.pcp-line[data-id="${d.id}"]`)
+          .transition()
+          .duration(200)
+          .attr("opacity", 1)
+          .attr("stroke-width", 3)
+          .raise()
+      })
+      .on("mousemove", function(event, d) {
+        // Track mouse for tooltip position
+        tooltip
+          .style("left", (event.pageX + 10) + "px")
+          .style("top", (event.pageY - 30) + "px")
+      })
+      .on("mouseleave", function(event, d) {
+        // Reset scale
+        d3.select(this)
+          .attr("transform", d => `translate(${scatterX(d.tsne1)},${scatterY(d.tsne2)})`)
+
+        // Reset petal opacity
+        d3.select(this).selectAll(".petal")
+          .attr("opacity", 0.45)
+
+        // Hide tooltip
+        tooltip.style("opacity", 0)
+
+        // CROSS-VIEW LINKING: Reset all PCP lines to default state
+        pcpSvg.selectAll(".pcp-line")
+          .transition()
+          .duration(200)
+          .attr("opacity", 0.4)
+          .attr("stroke-width", 1)
+      })
+
+    // Step 6: Add labels and plot title.
+    scatterSvg.append("text")
+      .attr("x", scatterWidth / 2)
+      .attr("y", 20)
+      .attr("text-anchor", "middle")
+      .attr("font-size", "16px")
+      .attr("font-weight", "bold")
+      .attr("fill", "#333")
+      .text("t-SNE Projection of Wine Dataset")
+
+    scatterSvg.append("text")
+      .attr("x", scatterWidth / 2)
+      .attr("y", scatterHeight - 5)
+      .attr("text-anchor", "middle")
+      .attr("font-size", "12px")
+      .attr("fill", "#666")
+      .text("t-SNE 1")
+
+    scatterSvg.append("text")
+      .attr("transform", `rotate(-90)`)
+      .attr("x", -(scatterHeight / 2))
+      .attr("y", 12)
+      .attr("text-anchor", "middle")
+      .attr("font-size", "12px")
+      .attr("fill", "#666")
+      .text("t-SNE 2")
+
+    container.append(scatterSvg.node())
+
+    // Step 7: Create flower glyph legend.
+    /*
+    LEGEND GOAL:
+    Create a flower glyph legend explaining the meaning of petals.
+
+    LEGEND CONTENT:
+    - One large flower glyph using the same design as the scatterplot glyphs.
+    - Four petals corresponding to:
+      - Alcohol (up)
+      - Malic Acid (right)
+      - Color Intensity (down)
+      - Proline (left)
+
+    ANNOTATION:
+    - Draw leader lines from each petal to text labels.
+    - Labels must clearly name the attribute.
+    - Add a short text block explaining that petal length represents
+      normalized attribute values (longer petal = higher value).
+
+    LAYOUT:
+    - Place the legend to the right of the scatterplot.
+    - Use a separate SVG with fixed size.
+    - Legend is static (no interaction).
+    */
+
+    // Create legend SVG
+    const legendWidth = 300
+    const legendHeight = 350
+
+    const legendSvg = d3.create("svg")
+      .attr("width", legendWidth)
+      .attr("height", legendHeight)
+      .attr("class", "legend-svg")
+      .style("border", "1px solid #ddd")
+      .style("margin-left", "30px")
+      .style("background", "#fafafa")
+
+    // Title
+    legendSvg.append("text")
+      .attr("x", legendWidth / 2)
+      .attr("y", 25)
+      .attr("text-anchor", "middle")
+      .attr("font-size", "14px")
+      .attr("font-weight", "bold")
+      .attr("fill", "#333")
+      .text("Flower Glyph Legend")
+
+    // Create legend flower group (centered, large)
+    const legendFlowerGroup = legendSvg.append("g")
+      .attr("class", "legend-flower")
+      .attr("transform", `translate(${legendWidth / 2},${150})`)
+
+    // Draw legend flower with fixed example values (all petals visible)
+    const legendPetalLength = 25
+    const legendPetalAttributes = [
+      { name: 'Alcohol', angle: 0, label: 'Alcohol' },
+      { name: 'Total Phenols', angle: 72 * Math.PI / 180, label: 'Total Phenols' },
+      { name: 'Malic Acid', angle: 144 * Math.PI / 180, label: 'Malic Acid' },
+      { name: 'Color Intensity', angle: 216 * Math.PI / 180, label: 'Color Intensity' },
+      { name: 'Proline', angle: 288 * Math.PI / 180, label: 'Proline' }
+    ]
+
+    const legendFillColor = "#e41a1c"  // Red for visibility
+    const legendStrokeColor = "#8B0000"
+
+    // Draw petals
+    legendPetalAttributes.forEach(attr => {
+      const petalWidth = legendPetalLength * 0.6
+
+      // Petal path
+      const petalPath = `M 0,0 
+        C ${petalWidth * 0.3},${-legendPetalLength * 0.8} ${petalWidth * 0.7},${-legendPetalLength} ${0},${-legendPetalLength}
+        C ${-petalWidth * 0.7},${-legendPetalLength} ${-petalWidth * 0.3},${-legendPetalLength * 0.8} 0,0 Z`
+
+      legendFlowerGroup.append("path")
+        .attr("d", petalPath)
+        .attr("transform", `rotate(${attr.angle * 180 / Math.PI})`)
+        .attr("fill", legendFillColor)
+        .attr("stroke", legendStrokeColor)
+        .attr("stroke-width", 1)
+        .attr("opacity", 0.6)
+
+      // Leader line from petal tip to label
+      const tipX = Math.cos(attr.angle) * legendPetalLength
+      const tipY = -Math.sin(attr.angle) * legendPetalLength
+      const labelOffsetX = Math.cos(attr.angle) * 80
+      const labelOffsetY = -Math.sin(attr.angle) * 80
+
+      legendFlowerGroup.append("line")
+        .attr("x1", tipX)
+        .attr("y1", tipY)
+        .attr("x2", labelOffsetX)
+        .attr("y2", labelOffsetY)
+        .attr("stroke", "#999")
+        .attr("stroke-width", 1)
+        .attr("opacity", 0.6)
+
+      // Label text
+      legendFlowerGroup.append("text")
+        .attr("x", labelOffsetX + 8)
+        .attr("y", labelOffsetY - 10)
+        .attr("text-anchor", attr.angle === 0 ? "start" :
+                              attr.angle === Math.PI ? "end" : "middle")
+        .attr("font-size", "11px")
+        .attr("fill", "#333")
+        .text(attr.label)
+    })
+
+    // Center dot for legend flower
+    legendFlowerGroup.append("circle")
+      .attr("r", 3)
+      .attr("fill", legendStrokeColor)
+      .attr("opacity", 0.8)
+
+    // Explanation text
+    legendSvg.append("text")
+      .attr("x", 15)
+      .attr("y", 290)
+      .attr("font-size", "10px")
+      .attr("fill", "#555")
+      .attr("font-style", "italic")
+      .text("Petal length represents the")
+
+    legendSvg.append("text")
+      .attr("x", 15)
+      .attr("y", 305)
+      .attr("font-size", "10px")
+      .attr("fill", "#555")
+      .attr("font-style", "italic")
+      .text("normalized value of each")
+
+    legendSvg.append("text")
+      .attr("x", 15)
+      .attr("y", 320)
+      .attr("font-size", "10px")
+      .attr("fill", "#555")
+      .attr("font-style", "italic")
+      .text("attribute across the dataset.")
+
+    legendSvg.append("text")
+      .attr("x", 15)
+      .attr("y", 340)
+      .attr("font-size", "10px")
+      .attr("fill", "#555")
+      .attr("font-style", "italic")
+      .text("Longer petals = higher values.")
+
+    // Create a wrapper div for scatterplot + legend side-by-side
+    const vizWrapper = d3.create("div")
+      .style("display", "flex")
+      .style("gap", "20px")
+      .style("align-items", "flex-start")
+
+    vizWrapper.append(() => scatterSvg.node())
+    vizWrapper.append(() => legendSvg.node())
+
+    container.append(vizWrapper.node())
+
+    // ========== PARALLEL COORDINATES PLOT (PCP) ==========
+
+    // PCP Step 1: Define dimensions (original wine attributes) for the Parallel Coordinates Plot.
+    const pcpDimensions = [
+      "alcohol",
+      "total_phenols",
+      "malic_acid",
+      "color_intensity",
+      "proline"
+    ]
+
+    // PCP Step 2: Create an SVG container for the Parallel Coordinates Plot.
+    const pcpWidth = Math.min(window.innerWidth - 60, 900)
+    const pcpHeight = 300
+    const pcpMargin = { top: 50, right: 40, bottom: 30, left: 40 }
+
+    const pcpSvg = d3.create("svg")
+      .attr("width", pcpWidth)
+      .attr("height", pcpHeight)
+      .attr("class", "pcp")
+      .style("margin-top", "40px")
+
+    // PCP Step 3: Create x scale for dimensions and y scales for each attribute.
+    const pcpX = d3.scalePoint()
+      .domain(pcpDimensions)
+      .range([pcpMargin.left, pcpWidth - pcpMargin.right])
+
+    const pcpY = {}
+    pcpDimensions.forEach(dim => {
+      pcpY[dim] = d3.scaleLinear()
+        .domain(d3.extent(DATA, d => d[dim]))
+        .range([pcpHeight - pcpMargin.bottom, pcpMargin.top])
+    })
+
+    // PCP Step 4: Draw a vertical axis for each PCP dimension.
+    pcpDimensions.forEach(dim => {
+      const axisGroup = pcpSvg.append("g")
+        .attr("transform", `translate(${pcpX(dim)},0)`)
+
+      axisGroup.call(d3.axisLeft(pcpY[dim]))
+
+      axisGroup.append("text")
+        .attr("y", pcpMargin.top - 15)
+        .attr("text-anchor", "middle")
+        .attr("fill", "#333")
+        .attr("font-size", "12px")
+        .attr("font-weight", "bold")
+        .text(dim)
+    })
+
+    // PCP Step 5: Create a line generator for PCP polylines.
+    const pcpLine = d3.line()
+      .x(d => pcpX(d.dimension))
+      .y(d => pcpY[d.dimension](d.value))
+
+    // PCP Step 6: Draw one polyline per wine sample, colored by cluster.
+    // Use invisible thick hover hitbox for better interactivity.
+    const pcpGroups = pcpSvg.append("g")
+      .selectAll(".pcp-group")
+      .data(DATA)
+      .join("g")
+      .attr("class", "pcp-group")
+
+    // Visible thin polyline
+    pcpGroups.append("path")
+      .attr("class", "pcp-line")
+      .attr("data-id", d => d.id)
+      .attr("fill", "none")
+      .attr("stroke", d => clusterColor(d.kmeans_cluster))
+      .attr("stroke-width", 1.2)
+      .attr("opacity", 0.4)
+      .attr("d", d =>
+        pcpLine(
+          pcpDimensions.map(dim => ({
+            dimension: dim,
+            value: d[dim]
+          }))
+        )
+      )
+
+    // Invisible thick hover hitbox (pointer-events enabled)
+    pcpGroups.append("path")
+      .attr("class", "pcp-hover")
+      .attr("data-id", d => d.id)
+      .attr("fill", "none")
+      .attr("stroke", "transparent")
+      .attr("stroke-width", 10)
+      .style("pointer-events", "stroke")
+      .attr("d", d =>
+        pcpLine(
+          pcpDimensions.map(dim => ({
+            dimension: dim,
+            value: d[dim]
+          }))
+        )
+      )
+
+    // PCP Step 7: Add title for the Parallel Coordinates Plot.
+    pcpSvg.append("text")
+      .attr("x", pcpWidth / 2)
+      .attr("y", 20)
+      .attr("text-anchor", "middle")
+      .attr("font-size", "16px")
+      .attr("font-weight", "bold")
+      .text("Parallel Coordinates Plot of Wine Attributes")
+
+    // PCP Step 8: Add mouseover and mouseout interactions to PCP lines.
+    // Attach hover listeners to invisible thick hitbox (.pcp-hover) for better usability.
+    pcpSvg.selectAll(".pcp-hover")
+      .on("mouseover", function(event) {
+        const wineId = d3.select(this).attr("data-id")
+
+        // Fade all PCP visible lines
+        pcpSvg.selectAll(".pcp-line")
+          .transition()
+          .duration(200)
+          .attr("opacity", 0.05)
+
+        // Highlight visible line matching this hover
+        pcpSvg.select(`.pcp-line[data-id="${wineId}"]`)
+          .transition()
+          .duration(200)
+          .attr("opacity", 1)
+          .attr("stroke-width", 3)
+          .raise()
+
+        // Fade all t-SNE glyphs
+        glyphs
+          .transition()
+          .duration(200)
+          .attr("opacity", 0.2)
+
+        // Highlight matching t-SNE glyph (convert wineId to number for comparison)
+        glyphs.filter(d => String(d.id) === String(wineId))
+          .transition()
+          .duration(200)
+          .attr("opacity", 1)
+          .attr("transform", d => `translate(${scatterX(d.tsne1)},${scatterY(d.tsne2)}) scale(1.2)`)
+          .raise()
+
+        // Show tooltip
+        const matchingData = DATA.find(d => String(d.id) === String(wineId))
+        if (matchingData) {
+          tooltip
+            .style("opacity", 1)
+            .style("left", (event.pageX + 10) + "px")
+            .style("top", (event.pageY - 30) + "px")
+            .text(`Wine ID: ${wineId} | Alcohol: ${matchingData.alcohol.toFixed(2)} | Cluster: ${matchingData.kmeans_cluster}`)
+        }
+      })
+      .on("mousemove", function(event) {
+        tooltip
+          .style("left", (event.pageX + 10) + "px")
+          .style("top", (event.pageY - 30) + "px")
+      })
+      .on("mouseout", function(event) {
+        // Reset all visible PCP lines
+        pcpSvg.selectAll(".pcp-line")
+          .transition()
+          .duration(200)
+          .attr("opacity", 0.4)
+          .attr("stroke-width", 1.2)
+
+        // Reset all t-SNE glyphs
+        glyphs
+          .transition()
+          .duration(200)
+          .attr("opacity", 1)
+          .attr("transform", d => `translate(${scatterX(d.tsne1)},${scatterY(d.tsne2)})`)
+
+        // Hide tooltip
+        tooltip.style("opacity", 0)
+      })
+
+    container.append(pcpSvg.node())
+  }
+
+
+  main()
+</script>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Football Players Analytics - PCA Visualization</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+                <div>
+                    <h1>⚽ Football Players Analytics</h1>
+                    <p class="subtitle">PCA Visualization - Multi-Season Analysis</p>
+                </div>
+                <div style="display: flex; gap: 10px;">
+                    <a href="pcp.html" style="padding: 10px 20px; background: rgba(0, 255, 204, 0.2); border: 1px solid #00ffcc; color: #00ffcc; border-radius: 6px; text-decoration: none; font-size: 13px; font-weight: 600; transition: all 0.3s ease;">
+                        📈 PCP
+                    </a>
+                    <a href="radial.html" style="padding: 10px 20px; background: rgba(0, 255, 204, 0.2); border: 1px solid #00ffcc; color: #00ffcc; border-radius: 6px; text-decoration: none; font-size: 13px; font-weight: 600; transition: all 0.3s ease;">
+                        🔄 Radial
+                    </a>
+                    <a href="position_distribution.html" style="padding: 10px 20px; background: rgba(0, 255, 204, 0.2); border: 1px solid #00ffcc; color: #00ffcc; border-radius: 6px; text-decoration: none; font-size: 13px; font-weight: 600; transition: all 0.3s ease;">
+                        📊 Distribution
+                    </a>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Layout -->
+        <div class="main-layout">
+            <!-- Left Sidebar: Controls -->
+            <aside class="sidebar sidebar-left">
+                <div class="control-panel">
+                    <h3>Filters</h3>
+                    
+                    <div class="control-group">
+                        <label for="season-select">Season</label>
+                        <select id="season-select">
+                            <!-- Seasons populated dynamically by JavaScript -->
+                        </select>
+                    </div>
+
+                    <div class="control-group">
+                        <label>Position</label>
+                        <div class="position-buttons">
+                            <button class="pos-btn active" data-position="">All</button>
+                            <button class="pos-btn" data-position="GK">GK</button>
+                            <button class="pos-btn" data-position="DF">DF</button>
+                            <button class="pos-btn" data-position="MF">MF</button>
+                            <button class="pos-btn" data-position="FW">FW</button>
+                        </div>
+                    </div>
+
+                    <div class="control-group search-wrapper">
+                        <label for="search-box">Search Player</label>
+                        <input type="text" id="search-box" placeholder="Type name..." autocomplete="off">
+                        <div id="search-dropdown" class="search-dropdown"></div>
+                    </div>
+
+                    <div class="control-group">
+                        <label for="colorMode">Color Mode</label>
+                        <select id="colorMode">
+                            <option value="position">Position</option>
+                            <option value="clubs">Clubs</option>
+                        </select>
+                    </div>
+
+                    <div id="legend" class="legend"></div>
+
+                    <div class="stats-panel">
+                        <h4>Stats</h4>
+                        <div class="stat-item">
+                            <span>Total Players:</span>
+                            <span id="stat-total">0</span>
+                        </div>
+                        <div class="stat-item">
+                            <span>Filtered:</span>
+                            <span id="stat-filtered">0</span>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- Center: PCA Visualization -->
+            <main class="main-content">
+                <div class="chart-container">
+                    <svg id="pca-chart"></svg>
+                    <div class="chart-info">
+                        PC1 (57.4%) → PC2 (21.0%)
+                    </div>
+                </div>
+            </main>
+
+            <!-- Right Sidebar: Player Card -->
+            <aside class="sidebar sidebar-right">
+                <div class="player-card" id="player-card">
+                    <div class="player-card-header">
+                        <h3>Player Stats</h3>
+                    </div>
+                    <div class="player-card-body">
+                        <p style="text-align: center; color: #888;">Hover over a point to see player stats</p>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+    <script src="charts/pcaScatter.js"></script>
+</body>
+</html>

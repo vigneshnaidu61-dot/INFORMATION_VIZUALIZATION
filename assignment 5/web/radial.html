@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Radial Comparison - Football Players Analytics</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <style>
+        .radial-container {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            overflow: auto;
+            padding: 20px;
+        }
+
+        .comparison-controls {
+            background: rgba(20, 25, 50, 0.6);
+            border: 1px solid rgba(0, 255, 200, 0.2);
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+
+        .control-group {
+            margin-bottom: 15px;
+        }
+
+        .control-group label {
+            display: block;
+            color: #00ff88;
+            font-size: 12px;
+            font-weight: 600;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+        }
+
+        select {
+            width: 100%;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(0, 255, 200, 0.3);
+            border-radius: 4px;
+            padding: 10px 12px;
+            color: #e0e0e0;
+            font-size: 14px;
+            box-sizing: border-box;
+            cursor: pointer;
+        }
+
+        select:focus {
+            outline: none;
+            border-color: #00ff88;
+            background: rgba(0, 255, 136, 0.1);
+        }
+
+        select option {
+            background: #1a1f3a;
+            color: #e0e0e0;
+        }
+
+        input[type="text"] {
+            width: 100%;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(0, 255, 200, 0.3);
+            border-radius: 4px;
+            padding: 10px 12px;
+            color: #e0e0e0;
+            font-size: 14px;
+            box-sizing: border-box;
+        }
+
+        input[type="text"]:focus {
+            outline: none;
+            border-color: #00ff88;
+            background: rgba(0, 255, 136, 0.1);
+        }
+
+        input[type="text"]::placeholder {
+            color: #666;
+        }
+
+        .search-input-wrapper {
+            position: relative;
+            margin-bottom: 10px;
+        }
+
+        .suggestions {
+            position: absolute;
+            top: 100%;
+            left: 0;
+            right: 0;
+            background: rgba(20, 25, 50, 0.95);
+            border: 1px solid rgba(0, 255, 200, 0.3);
+            border-top: none;
+            border-radius: 0 0 4px 4px;
+            max-height: 200px;
+            overflow-y: auto;
+            z-index: 1000;
+            display: none;
+        }
+
+        .suggestions.show {
+            display: block;
+        }
+
+        .suggestion-item {
+            padding: 10px 12px;
+            cursor: pointer;
+            border-bottom: 1px solid rgba(0, 255, 204, 0.1);
+            font-size: 12px;
+            color: #e0e0e0;
+            transition: all 0.2s ease;
+        }
+
+        .suggestion-item:hover {
+            background: rgba(0, 255, 204, 0.15);
+            color: #00ff88;
+            padding-left: 16px;
+        }
+
+        .selected-players {
+            display: flex;
+            gap: 10px;
+            margin-top: 15px;
+            flex-wrap: wrap;
+        }
+
+        .player-badge {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 8px 12px;
+            background: rgba(0, 255, 204, 0.1);
+            border: 2px solid;
+            border-radius: 6px;
+            font-size: 12px;
+            color: #e0e0e0;
+        }
+
+        .player-badge.player1 {
+            border-color: #00ffcc;
+        }
+
+        .player-badge.player2 {
+            border-color: #ff9500;
+        }
+
+        .badge-remove {
+            background: none;
+            border: none;
+            color: #FF3366;
+            cursor: pointer;
+            font-size: 16px;
+            padding: 0;
+            transition: all 0.2s ease;
+        }
+
+        .badge-remove:hover {
+            color: #FF6666;
+            transform: scale(1.2);
+        }
+
+        .clear-btn {
+            background: #FF4466;
+            border: none;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 14px;
+            margin-top: 10px;
+            width: 100%;
+            transition: all 0.3s ease;
+        }
+
+        .clear-btn:hover {
+            background: #FF6666;
+        }
+
+        .chart-wrapper {
+            flex: 1;
+            display: flex;
+            gap: 20px;
+            min-height: 500px;
+        }
+
+        .player-card {
+            flex: 0 0 280px;
+            background: rgba(20, 25, 50, 0.6);
+            border: 2px solid;
+            border-radius: 8px;
+            padding: 20px;
+            overflow-y: auto;
+        }
+
+        .player-card.player1 {
+            border-color: #00ffcc;
+        }
+
+        .player-card.player2 {
+            border-color: #ff9500;
+        }
+
+        .player-card h3 {
+            margin: 0;
+            color: #00ff88;
+            font-size: 16px;
+        }
+
+        .player-card p {
+            margin: 2px 0 0 0;
+            color: #888;
+            font-size: 12px;
+        }
+
+        .stat-section {
+            margin-top: 15px;
+            padding-top: 15px;
+            border-top: 1px solid rgba(0, 255, 200, 0.15);
+        }
+
+        .stat-section h4 {
+            margin: 0 0 10px 0;
+            color: #00ff88;
+            font-size: 11px;
+            text-transform: uppercase;
+        }
+
+        .stat-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 6px;
+            font-size: 11px;
+        }
+
+        .stat-label {
+            color: #666;
+        }
+
+        .stat-value {
+            color: #e0e0e0;
+            font-weight: 600;
+        }
+
+        .radar-container {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(20, 25, 50, 0.3);
+            border: 1px solid rgba(0, 255, 200, 0.2);
+            border-radius: 8px;
+            position: relative;
+            padding: 20px;
+        }
+
+        .empty-state {
+            text-align: center;
+            color: #666;
+            font-size: 14px;
+        }
+
+        .radar-svg {
+            font-family: Arial, sans-serif;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+                <div>
+                    <h1>⚽ Radial Comparison Chart</h1>
+                    <p class="subtitle">Premier League Player Performance Analysis</p>
+                </div>
+                <div style="display: flex; gap: 10px;">
+                    <a href="index.html" style="padding: 10px 20px; background: rgba(0, 255, 204, 0.2); border: 1px solid #00ffcc; color: #00ffcc; border-radius: 6px; text-decoration: none; font-size: 13px; font-weight: 600;">📊 PCA</a>
+                    <a href="pcp.html" style="padding: 10px 20px; background: rgba(0, 255, 204, 0.2); border: 1px solid #00ffcc; color: #00ffcc; border-radius: 6px; text-decoration: none; font-size: 13px; font-weight: 600;">📈 PCP</a>
+                    <a href="position_distribution.html" style="padding: 10px 20px; background: rgba(0, 255, 204, 0.2); border: 1px solid #00ffcc; color: #00ffcc; border-radius: 6px; text-decoration: none; font-size: 13px; font-weight: 600;">📊 Distribution</a>
+                </div>
+            </div>
+        </header>
+        <div class="main-layout">
+            <aside class="sidebar sidebar-left">
+                <div class="comparison-controls">
+                    <h3 style="margin-top: 0; margin-bottom: 20px;">Comparison Settings</h3>
+                    
+                    <div class="control-group">
+                        <label>Select Season</label>
+                        <select id="seasonSelector">
+                            <option value="">Loading seasons...</option>
+                        </select>
+                    </div>
+
+                    <div class="control-group">
+                        <label>Search Player 1</label>
+                        <div class="search-input-wrapper">
+                            <input type="text" id="searchInput1" placeholder="Type player name...">
+                            <div id="suggestions1" class="suggestions"></div>
+                        </div>
+                    </div>
+
+                    <div class="control-group">
+                        <label>Search Player 2</label>
+                        <div class="search-input-wrapper">
+                            <input type="text" id="searchInput2" placeholder="Type player name...">
+                            <div id="suggestions2" class="suggestions"></div>
+                        </div>
+                    </div>
+
+                    <div class="selected-players" id="selectedPlayers"></div>
+                    <button class="clear-btn" id="clearBtn" style="display: none;">Clear Selection</button>
+                </div>
+            </aside>
+            <div class="radial-container">
+                <div class="chart-wrapper">
+                    <div id="playerCard1" class="player-card player1" style="display: none;">
+                        <h3 id="player1Name">Player 1</h3>
+                        <p id="player1Info"></p>
+                        <div id="player1Stats"></div>
+                    </div>
+                    <div class="radar-container">
+                        <svg id="radar-svg" width="500" height="500" class="radar-svg"></svg>
+                        <div id="emptyState" class="empty-state">Select two players to compare</div>
+                    </div>
+                    <div id="playerCard2" class="player-card player2" style="display: none;">
+                        <h3 id="player2Name">Player 2</h3>
+                        <p id="player2Info"></p>
+                        <div id="player2Stats"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="radial.js"></script>
+</body>
+</html>

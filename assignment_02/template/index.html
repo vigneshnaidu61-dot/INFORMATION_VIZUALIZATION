@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<link rel="icon" href="public/favicon.png" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Assignment 02</title>
+		<!-- global style -->
+		<link rel="stylesheet" href="style.css">
+		<!-- d3: version given with the assignment -->
+		<script src="./d3.v7.min.js"></script>
+		<script src="drawMap.js"></script>
+	</head>
+	<body>
+		<div>
+			<nav>
+				<img src="public/favicon.png" alt="logo" id="logo" />
+				<span id="assignment_id"></span>
+				<span class="divider"></span>
+				<span id="name"></span>
+			</nav>
+			<div id="controls" style="padding: 20px; background-color: #800020; border-bottom: 1px solid #ddd; display: flex; justify-content: space-between; align-items: center;">
+				<div style="display: flex; align-items: center; gap: 20px;">
+					<label for="yearSlider" style="margin-right: 10px; font-weight: bold; color: white;">Year:</label>
+					<input type="range" id="yearSlider" min="2000" max="2024" value="2000" step="1" style="width: 300px;">
+					<span id="yearLabel" style="margin-left: 15px; font-weight: bold; font-size: 16px; color: white;">2000</span>
+					
+					<div style="display: flex; align-items: center; gap: 10px; margin-left: 30px;">
+						<input 
+							id="countrySearch" 
+							type="text" 
+							placeholder="Search country…" 
+							style="padding: 6px 12px; border-radius: 6px; border: none; width: 150px; font-size: 14px;"
+						/>
+						<button 
+							id="searchBtn" 
+							style="padding: 6px 12px; border-radius: 6px; cursor: pointer; background-color: #fff; border: none; font-weight: bold;">
+							Search
+						</button>
+					</div>
+				</div>
+				<div style="display: flex; flex-direction: column; align-items: center; color: white; margin-right: 20px;">
+					<span style="font-size: 12px; font-weight: bold; margin-bottom: 8px;">Hours of Sun</span>
+					<div style="display: flex; gap: 30px;">
+						<div style="display: flex; align-items: center; gap: 8px;">
+							<span style="font-size: 18px;">☀️</span>
+							<span style="color: white; font-size: 12px;"><strong>&gt; 2200h</strong></span>
+						</div>
+						<div style="display: flex; align-items: center; gap: 8px;">
+							<span style="font-size: 18px;">🌥️</span>
+							<span style="color: white; font-size: 12px;"><strong>1200-2200h</strong></span>
+						</div>
+						<div style="display: flex; align-items: center; gap: 8px;">
+							<span style="font-size: 18px;">☁️</span>
+							<span style="color: white; font-size: 12px;"><strong>&lt; 1200h</strong></span>
+						</div>
+					</div>
+				</div>
+			</div>
+			<main></main>
+			<div id="tooltip" style="position: absolute; background-color: rgba(0, 0, 0, 0.8); color: white; padding: 10px; border-radius: 4px; font-size: 12px; pointer-events: none; display: none; z-index: 1000;"></div>
+		</div>
+	</body>
+</html>
+
+<script>
+
+	const assignment_id = "02"
+	const student_name = "firstname lastname" // type your name here
+
+	function loadData() {
+		(async function() {
+			try {
+				const weatherdata = await d3.json("public/europe_weather.json") // load sensor data
+				const europedata = await d3.json("public/europe.json") // load europe data
+
+				// call function to draw the map and the cities information
+				drawMap(weatherdata, europedata)
+
+			} catch(error) {
+				console.log(error)
+			}
+		})();		
+	}
+
+
+	// nav bar: fill assignment number and student name 
+	document.getElementById("assignment_id").innerHTML = "<b>PCIV</b> Assignment: "+assignment_id
+	document.getElementById("name").innerText = "Vignesh Naidu"
+	
+	// load data and plot map
+	loadData()		
+	
+  </script>

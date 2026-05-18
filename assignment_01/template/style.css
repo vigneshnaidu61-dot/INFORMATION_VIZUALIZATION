@@ -1,0 +1,277 @@
+:root {
+	font-family: Inter, Avenir, Helvetica, Arial, sans-serif;
+	font-size: 16px;
+	line-height: 24px;
+	font-weight: 400;
+
+	color-scheme: light dark;
+	color: rgba(255, 255, 255, 0.87);
+	background-color: #242424;
+
+	font-synthesis: none;
+	text-rendering: optimizeLegibility;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+	-webkit-text-size-adjust: 100%;
+}
+
+body {
+	margin: 0;
+	/* allow page scrolling so stacked section can be reached */
+	overflow: auto;
+}
+
+nav {
+	font-size: 1.2em;
+	display: flex;
+	padding: 1em;
+	align-items: center;
+	/* heading area background: burgundy with white text */
+	background-color: #800020 !important; /* burgundy */
+	color: #ffffff !important;
+}
+
+nav > #logo {
+	height: 2em;
+	margin-right: 0.66em;
+}
+
+.divider {
+	flex-grow: 1;
+}
+
+@media (prefers-color-scheme: light) {
+	:root {
+		color: #213547;
+		background-color: #ffffff;
+	}
+	a:hover {
+		color: #747bff;
+	}
+	button {
+		background-color: #f9f9f9;
+	}
+}
+
+main {
+	position: relative;
+	width: 100vw;
+	height: calc(100vh - 6.5em); /* 6.5em is roughly the height of the navbar */
+}
+
+/* Make the chart container scrollable inside the main area. This keeps the
+   navbar fixed while allowing the large SVG to be scrolled vertically. */
+#container {
+	height: 100%;
+	/* make room for the responsive SVG; no container scrolling needed */
+	overflow: visible;
+	padding: 0.5rem; /* small padding so edges aren't flush to viewport */
+}
+
+/* ensure embedded SVG uses block layout and fills the container */
+svg {
+	display: block;
+	width: 100%;
+	height: 100%;
+}
+
+#legend {
+	background-color: #fff5;
+	padding: 0.5em;
+	height: 4.5em;
+	border-radius: 0.5em;
+	backdrop-filter: blur(4px);
+	position: absolute;
+	bottom: 3em;
+	right: 1em;
+	width: 320px;
+	display: flex;
+	flex-direction: column;
+	gap: 0.5em;
+}
+
+/* Dark-theme polish overrides */
+body {
+    background-color: #121212;
+    color: white;
+    font-family: "Segoe UI", "Inter", Avenir, Helvetica, Arial, sans-serif;
+}
+
+/* Smooth hover and highlight for circles */
+circle {
+    transition: stroke 0.12s, stroke-width 0.12s, r 0.12s;
+}
+
+circle:hover {
+    stroke: white;
+    stroke-width: 2px;
+    cursor: pointer;
+}
+
+nav {
+    color: white;
+}
+
+svg text {
+    font-family: "Segoe UI", "Inter", Avenir, Helvetica, Arial, sans-serif;
+}
+
+/* Sections for each visualization */
+.viz-section {
+	margin: 50px auto;
+	width: 90%;
+	background-color: #1a1a1a;
+	border-radius: 12px;
+	padding: 25px;
+	box-shadow: 0 0 15px rgba(255, 255, 255, 0.05);
+}
+
+svg {
+	display: block;
+	margin: auto;
+	/* prevent svg from overflowing its parent card */
+	max-width: 1100px;
+	width: 100%;
+	height: auto;
+}
+
+body {
+	background-color: #0f0f0f;
+	color: white;
+	font-family: "Segoe UI", sans-serif;
+}
+
+/* Stacked section - hidden until revealed */
+.stack-section {
+	padding: 2rem 1rem;
+	background: transparent;
+	transition: opacity 600ms ease, transform 600ms ease;
+	opacity: 0;
+	transform: translateY(16px);
+	display: block;
+}
+
+.stack-section.visible {
+	opacity: 1;
+	transform: none;
+}
+
+#stackedBar {
+	width: 100%;
+	max-width: 1100px;
+	margin: 0 auto;
+	display: block;
+}
+
+/* Tooltip for scatter plot */
+.d3-tooltip {
+	position: absolute;
+	pointer-events: none;
+	background: rgba(0,0,0,0.85);
+	color: white;
+	padding: 8px 10px;
+	border-radius: 6px;
+	font-size: 13px;
+	box-shadow: 0 6px 18px rgba(0,0,0,0.5);
+	z-index: 9999;
+	line-height: 1.2;
+}
+
+/* Beige site-wide override requested by user */
+/* Use !important to override earlier dark-theme inline attributes */
+body {
+	background-color: #f5f0e1 !important; /* soft beige */
+	color: #222 !important; /* dark text for readability */
+}
+
+nav {
+	background-color: #f5f0e1 !important;
+	color: #222 !important;
+}
+
+.viz-section {
+	background-color: #fffaf0 !important; /* slightly lighter card */
+	color: #222 !important;
+	box-shadow: 0 6px 18px rgba(0,0,0,0.06) !important;
+}
+
+/* Make all SVG text dark so labels remain visible on the beige background */
+svg text {
+	fill: #222 !important;
+}
+
+/* Donut legend tweaks */
+.donut-legend text {
+	font-family: "Segoe UI", "Inter", Avenir, Helvetica, Arial, sans-serif;
+	font-weight: 500;
+}
+.donut-legend g {
+	pointer-events: none;
+}
+
+/* HTML legend styles for donut (responsive, wraps) */
+.donut-legend-html {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px 18px;
+	justify-content: center;
+	padding-top: 12px;
+}
+.donut-legend-html .legend-item {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	padding: 6px 8px;
+	border-radius: 6px;
+	background: transparent;
+}
+.donut-legend-html .legend-swatch {
+	width: 18px;
+	height: 12px;
+	border-radius: 2px;
+}
+.donut-legend-html .legend-label {
+	color: #222;
+	font-size: 13px;
+}
+
+/* Axis lines and ticks should be dark on the light background */
+.domain,
+.tick line {
+	stroke: rgba(0,0,0,0.45) !important;
+}
+.tick text {
+	fill: #222 !important;
+}
+
+/* Make hovered circle stroke darker on light background */
+circle:hover {
+	stroke: #222 !important;
+}
+
+/* Ensure SVG backgrounds don't appear white and instead let the section background show through */
+.viz-section svg {
+	background-color: transparent !important;
+}
+
+/* Target the specific stacked and donut SVG containers in case they're styled elsewhere */
+#stackedBar, #donutChart {
+	background-color: transparent !important;
+}
+
+/* In case any SVG elements or rects were added as full-canvas backgrounds, make them transparent by default */
+svg rect.full-background, .viz-section svg rect.full-background {
+	fill: transparent !important;
+}
+
+/* Ensure the entire app background (page, main content area and container) is beige */
+html, :root, body, main, #container {
+	background-color: #f5f0e1 !important;
+	color: #222 !important;
+}
+
+/* Re-apply burgundy nav after the beige overrides (highest precedence) */
+nav {
+	background-color: #800020 !important; /* burgundy */
+	color: #ffffff !important;
+}

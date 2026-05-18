@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="public/favicon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Assignment 01</title>
+
+    <!-- Global Style -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- D3.js library -->
+    <script src="./d3.v7.min.js"></script>
+  </head>
+
+  <body>
+    <div>
+      <!-- Top navigation bar -->
+      <nav>
+        <img src="public/favicon.png" alt="logo" id="logo" />
+        <span id="assignment_id"></span>
+        <span class="divider"></span>
+        <span id="name"></span>
+      </nav>
+
+      <main>
+        <div id="container">
+
+          <!-- SECTION 1: Scatter Plot -->
+          <section class="viz-section">
+            <svg id="scatterPlot">
+              <g class="chart"></g>
+            </svg>
+          </section>
+
+          <!-- SECTION 2: Stacked Bar Chart -->
+          <section class="viz-section">
+            <svg id="stackedBar">
+              <g class="barChart"></g>
+            </svg>
+          </section>
+
+          <!-- SECTION 3: Donut Chart -->
+          <section class="viz-section">
+            <svg id="donutChart">
+              <g class="donut"></g>
+            </svg>
+            <!-- HTML legend container for donut (helps responsive wrapping and prevents clipping) -->
+            <div id="donutLegend" class="donut-legend-html"></div>
+          </section>
+
+        </div>
+      </main>
+    </div>
+
+    <!-- Main D3 Visualization Script -->
+    <script>
+      // ------------------------------------------------------------
+      // Assignment and Student Info
+      // ------------------------------------------------------------
+      const assignment_id = "01";
+      const student_name = "Vignesh Naidu";
+
+      // ------------------------------------------------------------
+      // Load and visualize data
+      // ------------------------------------------------------------
+      async function loadData() {
+        try {
+          // Load CSV file (must be in the same folder)
+          const data = await d3.csv("data_vaihingen.csv", d3.autoType);
+
+          console.log("Data preview:", data[0]);
+          console.log("Total rows:", data.length);
+
+          // ------------------------------------------------------------
+          // Match your dataset column names exactly
+          // ------------------------------------------------------------
+          const priceCol = "price_student";   // X-axis: student price (€)
+          const energyCol = "kcal_portion";   // Y-axis: energy in kcal
+          const foodCol = "title";            // meal name
+          const co2Col = "co2_portion";       // optional for later use
+
+          // Filter out rows with missing values
+          const filteredData = data.filter(
+            (d) => d[priceCol] != null && d[energyCol] != null
+          );
+
+          console.log("Filtered rows:", filteredData.length);
+
+          // ------------------------------------------------------------
+          // SVG Setup
+          // ------------------------------------------------------------
+          // design canvas (internal coordinates) — make scatter plot a bit bigger
+          const width = 1100;
+          const height = 520;
+          // slightly larger margins to accommodate labels
+          const margin = { top: 60, right: 60, bottom: 80, left: 80 };
+
+          const innerWidth = width - margin.left - margin.right;
+          const innerHeight = height - margin.top - margin.bottom;
+
+          // Make the scatter SVG responsive: use viewBox so it scales to the container
+          // while keeping internal co-ordinates based on our designed canvas
+          const svg = d3
+            .select("#scatterPlot")
+            .attr("viewBox", `0 0 ${width} ${height}`)
+            .attr("preserveAspectRatio", "xMidYMid meet")
+            // make the svg fit its container (.viz-section)
+            .style("width", "100%")
+            .style("height", `${height}px`)
+            // allow symbols near the edges to be visible (prevents clipping)
+            .attr("overflow", "visible");
+
+          const chart = svg
+            .select(".chart")
+            .attr("transform", `translate(${margin.left},${margin.top})`);
+
+          // ------------------------------------------------------------
+          // Scales for x (price) and y (energy)
+          // ------------------------------------------------------------
+          const xScale = d3
+            .scaleLinear()
+            .domain(d3.extent(filteredData, (d) => d[priceCol]))
+            .nice()
+            .range([0, innerWidth]);
+
+          // add a small padding to the y domain so circles at the very top
+          // are not visually cut off by the SVG boundary
+          const yExtent = d3.extent(filteredData, (d) => d[energyCol]);
+          // fallback when extent is undefined or zero-range
+          const yMinRaw = yExtent[0] != null ? yExtent[0] : 0;
+          const yMaxRaw = yExtent[1] != null ? yExtent[1] : 1;
+          const yRange = yMaxRaw - yMinRaw;
+          const yPad = yRange === 0 ? yMaxRaw * 0.05 || 1 : yRange * 0.05;
+          let yDomain = [yMinRaw - yPad, yMaxRaw + yPad];
+          // Clamp lower bound to 0 so y-axis doesn't show negative ticks
+          yDomain[0] = Math.max(0, yDomain[0]);
+
+          const yScale = d3
+            .scaleLinear()
+            .domain(yDomain)
+            .nice()
+            .range([innerHeight, 0]);
+
+          console.log("Price range:", d3.extent(filteredData, (d) => d[priceCol]));
+          console.log("Energy range:", d3.extent(filteredData, (d) => d[energyCol]));
+          // ------------------------------------------------------------
+          // Axes
+          // ------------------------------------------------------------
+          // Prepare tick values at 0.5 increments (0, 0.5, 1.0, 1.5, ...)
+          const xMin = d3.min(filteredData, (d) => d[priceCol]);
+          const xMax = d3.max(filteredData, (d) => d[priceCol]);
+          // Guard: if data missing, fall back to scale domain
+          // Clamp the lower bound to 0 so ticks start at 0
+          const rawDomainMin = xMin != null ? xMin : xScale.domain()[0];
+          const domainMin = Math.max(0, rawDomainMin);
+          const domainMax = xMax != null ? xMax : xScale.domain()[1];
+          const start = Math.max(0, Math.floor(domainMin * 2) / 2);
+          const end = Math.ceil(domainMax * 2) / 2;
+          const tickValues = d3.range(start, end + 0.0001, 0.5);
+          // Formatter: show integers without decimal, halves with one decimal
+          const tickFormat = (v) => (Number.isInteger(v) ? v.toString() : v.toFixed(1));
+
+          // Add light gridlines for readability
+          // horizontal gridlines (y)
+          chart
+            .append("g")
+            .attr("class", "grid y-grid")
+            .call(
+              d3
+                .axisLeft(yScale)
+                .ticks(10)
+                .tickSize(-innerWidth)
+                .tickFormat(() => "")
+            )
+            .selectAll("line")
+            .attr("stroke", "#444")
+            .attr("stroke-opacity", 0.4);
+
+          // vertical gridlines (x)
+          chart
+            .append("g")
+            .attr("class", "grid x-grid")
+            .attr("transform", `translate(0,${innerHeight})`)
+            .call(
+              d3
+                .axisBottom(xScale)
+                .ticks(Math.max(6, Math.floor(innerWidth / 120)))
+                .tickSize(-innerHeight)
+                .tickFormat(() => "")
+            )
+            .selectAll("line")
+            .attr("stroke", "#444")
+            .attr("stroke-opacity", 0.4);
+
+          // X-axis (Price)
+          chart
+            .append("g")
+            .attr("transform", `translate(0,${innerHeight})`)
+            .call(d3.axisBottom(xScale).tickValues(tickValues).tickFormat(tickFormat))
+            .call((g) => g.selectAll("text").attr("fill", "white").style("font-size", "14px"))
+            .append("text")
+            .attr("x", innerWidth / 2)
+            .attr("y", 45)
+            .attr("fill", "white")
+            .style("text-anchor", "middle")
+            .style("font-size", "14px")
+            .text("Price (€)");
+
+// Y-axis (Energy)
+          chart
+            .append("g")
+            .call(d3.axisLeft(yScale).ticks(10))
+            .call((g) => g.selectAll("text").attr("fill", "white").style("font-size", "14px"));
+
+          // Y-axis label
+          chart
+            .append("text")
+            .attr("transform", "rotate(-90)")
+            .attr("x", -innerHeight / 2)
+            .attr("y", -50)
+            .attr("fill", "white")
+            .style("text-anchor", "middle")
+            .style("font-size", "14px")
+            .text("Energy (kcal)");
+
+          // Make axis lines, ticks and tick labels white for dark theme
+          svg.selectAll('.domain, .tick line').attr('stroke', 'white');
+          svg.selectAll('.tick text').attr('fill', 'white');
+
+// ------------------------------------------------------------
+// Chart Title
+// ------------------------------------------------------------
+chart.append("text")
+  .attr("x", (width - margin.left - margin.right) / 2)
+  .attr("y", -20)
+  .attr("text-anchor", "middle")
+  .style("font-size", "18px")
+  .style("font-weight", "bold")
+  .style("fill", "white") //
+  .text("Price vs Energy of Mensa Meals (Vaihingen)");
+
+// ------------------------------------------------------------
+// Scatter Plot Dots
+// ------------------------------------------------------------
+chart
+  .selectAll("circle")
+  .data(filteredData)
+  .join("circle")
+  .attr("cx", (d) => xScale(d[priceCol]))
+  .attr("cy", (d) => yScale(d[energyCol]))
+  // slightly larger dots for readability on large screens
+  .attr("r", 7)
+  .attr("fill", "#ff9933")
+  .attr("stroke", "rgba(255,255,255,0.95)")
+  .attr("stroke-width", 0.9)
+  .attr("opacity", 0.92)
+  .on("mouseover", function (event, d) {
+    d3.select(this).transition().duration(120).attr("r", 11).attr("stroke-width", 1.8).attr("opacity", 1);
+    d3.select(this).raise();
+    tooltip.style("display", "block").html(
+      `<strong>${d[foodCol] || 'Item'}</strong><br/>Price: €${d[priceCol]}<br/>Energy: ${d[energyCol]} kcal`
+    );
+  })
+  .on("mousemove", function (event) {
+    tooltip
+      .style("left", event.pageX + 12 + "px")
+      .style("top", event.pageY + 12 + "px");
+  })
+  .on("mouseout", function () {
+    d3.select(this).transition().duration(120).attr("r", 7).attr("stroke-width", 0.9).attr("opacity", 0.92);
+    tooltip.style("display", "none");
+  });
+
+          // Tooltip div (absolute positioned)
+          const tooltip = d3
+            .select("body")
+            .append("div")
+            .attr("class", "d3-tooltip")
+            .style("display", "none");
+
+          console.log("Scatter plot drawn successfully ✅");
+
+          // ------------------------------------------------------------
+          // Stacked bar chart: drawn when the stack section scrolls into view
+          // ------------------------------------------------------------
+          function drawStackedBar() {
+            // Group data by category and compute average of nutrients
+            const categories = d3.groups(filteredData, (d) => d.category).map(([key, values]) => {
+              return {
+                category: key,
+                fat: d3.mean(values, (v) => v.fat_portion),
+                carbs: d3.mean(values, (v) => v.carbs_portion),
+                protein: d3.mean(values, (v) => v.protein_portion)
+              };
+            });
+
+            console.log("Averaged nutrient data:", categories);
+
+            // SVG setup (larger chart + better margins)
+            // increase barHeight and bottom margin so the legend has room
+            const barWidth = 950;
+            const barHeight = 520;
+            const barMargin = { top: 80, right: 80, bottom: 140, left: 80 };
+
+            // Make stacked svg responsive to its container
+            const barSvg = d3
+              .select("#stackedBar")
+              .attr("viewBox", `0 0 ${barWidth} ${barHeight}`)
+              .attr("preserveAspectRatio", "xMidYMid meet")
+              .style("width", "100%")
+              .style("height", `${barHeight}px`);
+
+            const barChart = barSvg.select(".barChart").attr("transform", `translate(${barMargin.left},${barMargin.top})`);
+
+            const innerW = barWidth - barMargin.left - barMargin.right;
+            const innerH = barHeight - barMargin.top - barMargin.bottom;
+
+            // Prepare data in stacked layout
+            const nutrients = ["fat", "carbs", "protein"];
+            const stackedData = d3.stack().keys(nutrients)(categories);
+
+            // Scales
+            const x = d3
+              .scaleBand()
+              .domain(categories.map((d) => d.category))
+              .range([0, barWidth - barMargin.left - barMargin.right])
+              .padding(0.35); // increased padding for spacing
+
+            const y = d3
+              .scaleLinear()
+              .domain([0, d3.max(categories, (d) => d.fat + d.carbs + d.protein)])
+              .range([barHeight - barMargin.top - barMargin.bottom, 0])
+              .nice();
+
+            const color = d3.scaleOrdinal().domain(nutrients).range(["#ff9933", "#66c2a5", "#8da0cb"]);
+
+            // Draw stacks (capture groups so we can attach tooltips with nutrient key)
+            const groups = barChart
+              .selectAll("g.layer")
+              .data(stackedData)
+              .join("g")
+              .attr("class", "layer")
+              .attr("fill", (d) => color(d.key));
+
+            const rects = groups
+              .selectAll("rect")
+              .data((d) => d)
+              .join("rect")
+              .attr("x", (d) => x(d.data.category))
+              .attr("y", (d) => y(d[1]))
+              .attr("height", (d) => y(d[0]) - y(d[1]))
+              .attr("width", x.bandwidth())
+              .attr("class", "stack-rect");
+
+            // Show tooltip on hover for each stacked segment (nutrient + value + percent)
+            rects
+              .on("mouseover", function (event, d) {
+                const nutrient = d3.select(this.parentNode).datum().key;
+                const category = d.data.category;
+                const value = d[1] - d[0];
+                const total = d.data.fat + d.data.carbs + d.data.protein;
+                const pct = total ? ((value / total) * 100).toFixed(1) : "0.0";
+                tooltip
+                  .style("display", "block")
+                  .html(`<strong>${nutrient.toUpperCase()}</strong><br/>Category: ${category}<br/>Value: ${value.toFixed(1)} (${pct}%)`);
+              })
+              .on("mousemove", function (event) {
+                tooltip.style("left", event.pageX + 12 + "px").style("top", event.pageY + 12 + "px");
+              })
+              .on("mouseout", function () {
+                tooltip.style("display", "none");
+              });
+
+             // Add total labels above each stacked bar so small bars are easier to spot
+            const totals = categories.map((d) => ({ category: d.category, total: d.fat + d.carbs + d.protein }));
+            barChart
+              .selectAll("text.bar-total")
+              .data(totals)
+              .join("text")
+              .attr("class", "bar-total")
+              .attr("x", (d) => x(d.category) + x.bandwidth() / 2)
+              .attr("y", (d) => y(d.total) - 6)
+              .attr("text-anchor", "middle")
+              .style("font-size", "12px")
+              .style("fill", "#222")
+              .text((d) => d.total ? d.total.toFixed(0) : "0");
+
+            // Add X Axis
+            barChart
+              .append("g")
+              .attr("transform", `translate(0,${barHeight - barMargin.top - barMargin.bottom})`)
+              .call(d3.axisBottom(x))
+              .selectAll("text")
+              .attr("fill", "white")
+              .attr("font-size", "12px")
+              .attr("text-anchor", "end")
+              .attr("transform", "rotate(-30)")
+              .attr("dx", "-0.5em")
+              .attr("dy", "0.25em");
+
+            // Add horizontal gridlines for the bar chart to increase readability
+            barChart
+              .append("g")
+              .attr("class", "grid y-grid")
+              .call(
+                d3
+                  .axisLeft(y)
+                  .ticks(8)
+                  .tickSize(-innerW)
+                  .tickFormat("")
+              )
+              .selectAll("line")
+              .attr("stroke", "#444")
+              .attr("stroke-opacity", 0.18);
+
+            // Y Axis: use explicit tick values for better detail and integer formatting
+            const yMax = d3.max(categories, (d) => d.fat + d.carbs + d.protein) || 0;
+            const yTicks = d3.ticks(0, yMax, 8);
+            barChart
+              .append("g")
+              .call(d3.axisLeft(y).tickValues(yTicks).tickFormat(d3.format(".0f")))
+              .selectAll("text")
+              .attr("fill", "#222")
+              .attr("font-size", "12px");
+
+            // Chart title
+            barChart
+              .append("text")
+              .attr("x", (barWidth - barMargin.left - barMargin.right) / 2)
+              .attr("y", -40)
+              .attr("text-anchor", "middle")
+              .style("font-size", "18px")
+              .style("font-weight", "bold")
+              .style("fill", "#222")
+              .text("Average Nutrient Composition by Meal Category");
+
+            // Legend: centered below the chart for clear association
+            const legendSpacing = 120;
+            const legendWidth = nutrients.length * legendSpacing;
+            const legendX = innerW / 2 - legendWidth / 2;
+            // place legend noticeably below the bars to avoid crowding the next section
+            const legendY = innerH + 60;
+
+            const legend = barChart.append("g").attr("class", "legend").attr("transform", `translate(${legendX}, ${legendY})`);
+
+            nutrients.forEach((nutrient, i) => {
+              const g = legend.append("g").attr("transform", `translate(${i * legendSpacing}, 0)`);
+
+              g.append("rect")
+                .attr("x", 0)
+                .attr("y", -12)
+                .attr("width", 18)
+                .attr("height", 12)
+                .attr("fill", color(nutrient));
+
+              g.append("text")
+                .attr("x", 24)
+                .attr("y", -2)
+                .style("fill", "white")
+                .style("font-size", "13px")
+                .text(nutrient.charAt(0).toUpperCase() + nutrient.slice(1));
+            });
+          }
+
+          // IntersectionObserver to draw/show the stacked chart when scrolled into view
+          // Find the section that contains the stackedBar svg and observe it
+          const stackedSvg = document.getElementById("stackedBar");
+          const stackSection = stackedSvg ? stackedSvg.closest('section') : null;
+          if (stackSection) {
+            const io = new IntersectionObserver(
+              (entries, observer) => {
+                entries.forEach((entry) => {
+                  if (entry.isIntersecting) {
+                    stackSection.classList.add("visible");
+                    // ensure the section is visible even if no CSS rule exists
+                    stackSection.style.opacity = "1";
+                    stackSection.style.transform = "none";
+                    // draw chart once
+                    drawStackedBar();
+                    observer.unobserve(entry.target);
+                  }
+                });
+              },
+              { threshold: 0.25 }
+            );
+            io.observe(stackSection);
+          }
+
+          // ------------------------------------------------------------
+          // DONUT CHART: Meal Category Distribution (third section)
+          // ------------------------------------------------------------
+          // Aggregate category counts
+          const categoryCounts = d3
+            .rollups(filteredData, (v) => v.length, (d) => d.category)
+            .map(([key, value]) => ({ category: key, count: value }));
+
+          console.log("Category distribution:", categoryCounts);
+
+          if (categoryCounts && categoryCounts.length > 0) {
+            // Show full category list (no aggregation). This restores original behavior.
+            const legendData = categoryCounts.slice();
+            const donutWidth = 400;
+            const donutHeight = 400;
+            const donutMargin = 40;
+            const radius = Math.min(donutWidth, donutHeight) / 2 - donutMargin;
+
+            // Make the donut svg responsive like the others
+            const donutSvgEl = d3
+              .select("#donutChart")
+              .attr("viewBox", `0 0 ${donutWidth} ${donutHeight}`)
+              .attr("preserveAspectRatio", "xMidYMid meet")
+              .style("width", "100%")
+              .style("height", `${donutHeight}px`);
+
+            // Use the existing <g class="donut"> as the centered group
+            const donutG = d3
+              .select("#donutChart")
+              .select("g.donut")
+              .attr("transform", `translate(${donutWidth / 2}, ${donutHeight / 2})`);
+
+            // color scale using all categories
+            const colorScale = d3
+              .scaleOrdinal()
+              .domain(legendData.map((d) => d.category))
+              .range(d3.schemeSet2.concat(d3.schemeSet3));
+
+            const pie = d3.pie().value((d) => d.count).sort(null);
+            const arcData = pie(legendData);
+
+            const arc = d3
+              .arc()
+              .innerRadius(radius * 0.55)
+              .outerRadius(radius * 0.95);
+
+            // Draw slices
+            donutG
+              .selectAll("path")
+              .data(arcData)
+              .join("path")
+              .attr("d", arc)
+              .attr("fill", (d) => colorScale(d.data.category))
+              .attr("stroke", "#cfc6b6")
+              .attr("stroke-width", "1px")
+              .style("opacity", 0.95);
+
+            // Create an HTML legend below the SVG to avoid clipping and allow wrapping
+            // Ensure there's a container in the DOM with id `donutLegend`
+            const legendContainer = d3.select("#donutLegend");
+            if (!legendContainer.empty()) {
+              legendContainer.html(""); // clear any existing content
+
+              const items = legendContainer
+                .selectAll("div.legend-item")
+                .data(legendData)
+                .join("div")
+                .attr("class", "legend-item")
+                .style("display", "inline-flex")
+                .style("align-items", "center")
+                .style("margin-right", "18px")
+                .style("margin-bottom", "8px");
+
+              items
+                .append("span")
+                .attr("class", "legend-swatch")
+                .style("display", "inline-block")
+                .style("width", "18px")
+                .style("height", "12px")
+                .style("background", (d) => colorScale(d.category))
+                .style("margin-right", "10px")
+                .style("border-radius", "2px");
+
+              items
+                .append("span")
+                .attr("class", "legend-label")
+                .style("color", "#222")
+                .style("font-size", "13px")
+                .text((d) => `${d.category} (${d.count})`);
+            }
+
+            // Center title
+            donutG
+              .append("text")
+              .attr("text-anchor", "middle")
+              .attr("y", 10)
+              .style("font-size", "14px")
+              .style("font-weight", "bold")
+              .style("fill", "#222")
+              .text("Meal Categories");
+
+            // Chart title above donut (append to SVG root so it sits above)
+            d3.select("#donutChart")
+              .append("text")
+              .attr("x", donutWidth / 2)
+              .attr("y", 20)
+              .attr("text-anchor", "middle")
+              .style("font-size", "18px")
+              .style("font-weight", "bold")
+              .style("fill", "#222")
+              .text("Meal Category Distribution (Count of Meals)");
+          } else {
+            console.warn("No category data available for donut chart.");
+          }
+        } catch (error) {
+          console.error("Error loading or drawing data:", error);
+        }
+      }
+
+      // ------------------------------------------------------------
+      // Navbar Info
+      // ------------------------------------------------------------
+      document.getElementById("assignment_id").innerHTML =
+        "<b>PCIV</b> Assignment: " + assignment_id;
+      document.getElementById("name").innerText = student_name;
+
+      // ------------------------------------------------------------
+      // Load data and draw chart
+      // ------------------------------------------------------------
+      loadData();
+    </script>
+  </body>
+</html>

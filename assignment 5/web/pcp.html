@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PCP - Football Players Analytics</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <style>
+        #pcp-container {
+            flex: 1;
+            overflow: auto;
+            position: relative;
+        }
+
+        #pcp-container svg {
+            display: block;
+            background: rgba(255, 255, 255, 0.02);
+        }
+
+        .pcp-axis text {
+            fill: #00ff88;
+            font-weight: 500;
+            font-size: 12px;
+        }
+
+        .pcp-axis line,
+        .pcp-axis path {
+            stroke: rgba(0, 255, 200, 0.3);
+            stroke-width: 1;
+        }
+
+        .pcp-line {
+            fill: none;
+            stroke-width: 1.5;
+            opacity: 0.5;
+            transition: all 0.2s ease;
+        }
+
+        .pcp-line:hover {
+            stroke-width: 3;
+            opacity: 1;
+            filter: drop-shadow(0 0 6px currentColor);
+        }
+
+        .player-label {
+            font-size: 11px;
+            fill: #888;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .player-label:hover {
+            fill: #00ff88;
+            font-weight: 600;
+        }
+
+        .pcp-tooltip {
+            position: absolute;
+            background: rgba(20, 25, 50, 0.95);
+            border: 1px solid rgba(0, 255, 204, 0.5);
+            border-radius: 6px;
+            padding: 12px;
+            font-size: 12px;
+            pointer-events: none;
+            z-index: 1000;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+            max-width: 250px;
+        }
+
+        .pcp-tooltip-title {
+            color: #00ff88;
+            font-weight: 700;
+            margin-bottom: 6px;
+        }
+
+        .pcp-tooltip-stat {
+            margin: 4px 0;
+            color: #e0e0e0;
+            font-size: 11px;
+        }
+
+        .search-container {
+            position: relative;
+        }
+
+        #suggestions {
+            z-index: 100;
+        }
+
+        .suggestion-item {
+            padding: 8px 12px;
+            cursor: pointer;
+            border-bottom: 1px solid rgba(0, 255, 204, 0.1);
+            transition: all 0.2s ease;
+            font-size: 11px;
+        }
+
+        .suggestion-item:hover {
+            background: rgba(0, 255, 204, 0.1);
+            color: #00ff88;
+        }
+
+        .suggestion-item:last-child {
+            border-bottom: none;
+        }
+
+        .selected-player-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 8px;
+            background: rgba(0, 255, 204, 0.05);
+            border: 1px solid rgba(0, 255, 204, 0.2);
+            border-radius: 4px;
+            margin-bottom: 6px;
+        }
+
+        .remove-btn {
+            background: none;
+            border: none;
+            color: #FF3366;
+            cursor: pointer;
+            font-size: 16px;
+            padding: 0;
+            width: 20px;
+            height: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.2s ease;
+            flex-shrink: 0;
+        }
+
+        .remove-btn:hover {
+            color: #FF6666;
+            transform: scale(1.2);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+                <div>
+                    <h1>⚽ Parallel Coordinates Plot</h1>
+                    <p class="subtitle">Premier League Player Performance Analysis</p>
+                </div>
+                <div style="display: flex; gap: 10px;">
+                    <a href="index.html" style="padding: 10px 20px; background: rgba(0, 255, 204, 0.2); border: 1px solid #00ffcc; color: #00ffcc; border-radius: 6px; text-decoration: none; font-size: 13px; font-weight: 600; transition: all 0.3s ease;">
+                        📊 PCA
+                    </a>
+                    <a href="radial.html" style="padding: 10px 20px; background: rgba(0, 255, 204, 0.2); border: 1px solid #00ffcc; color: #00ffcc; border-radius: 6px; text-decoration: none; font-size: 13px; font-weight: 600; transition: all 0.3s ease;">
+                        🔄 Radial
+                    </a>
+                    <a href="position_distribution.html" style="padding: 10px 20px; background: rgba(0, 255, 204, 0.2); border: 1px solid #00ffcc; color: #00ffcc; border-radius: 6px; text-decoration: none; font-size: 13px; font-weight: 600; transition: all 0.3s ease;">
+                        📋 Distribution
+                    </a>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Layout -->
+        <div class="main-layout">
+            <!-- Left Sidebar: Controls -->
+            <aside class="sidebar sidebar-left">
+                <div class="control-panel">
+                    <h3>Controls</h3>
+
+                    <div class="control-group">
+                        <label>Season</label>
+                        <select id="seasonSelect">
+                            <option value="2023-24">2023-24</option>
+                            <option value="2024-25">2024-25</option>
+                            <option value="2025-26">2025-26</option>
+                        </select>
+                    </div>
+
+                    <div class="control-group">
+                        <label>Search & Add Player</label>
+                        <div class="search-container" style="position: relative;">
+                            <input type="text" id="searchInput" placeholder="Type player name...">
+                            <div id="suggestions" style="position: absolute; top: 100%; left: 0; right: 0; background: rgba(20, 25, 50, 0.95); border: 1px solid rgba(0, 255, 204, 0.3); border-top: none; border-radius: 0 0 4px 4px; max-height: 200px; overflow-y: auto; z-index: 100; display: none;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="margin-top: 20px; padding-top: 20px; border-top: 1px solid rgba(0, 255, 200, 0.15);">
+                    <h3 style="margin-bottom: 12px;">Selected Players <span id="playerCount" style="color: #00ff88; font-weight: 700;">0</span></h3>
+                    <div id="selectedList" style="font-size: 12px; max-height: 400px; overflow-y: auto; color: #888;">
+                        <div style="font-size: 11px;">Loading players...</div>
+                    </div>
+                </div>
+
+                <div style="margin-top: 20px; padding-top: 20px; border-top: 1px solid rgba(0, 255, 200, 0.15);">
+                    <h3 style="margin-bottom: 12px;">Axes</h3>
+                    <div style="font-size: 11px; color: #666; line-height: 1.8;">
+                        • Goals/90<br>
+                        • Assists/90<br>
+                        • xG/90<br>
+                        • xA/90<br>
+                        • Passes/90<br>
+                        • Pass Comp %<br>
+                        • Prog Pass/90<br>
+                        • Prog Carry/90<br>
+                        • Tackles<br>
+                        • Interceptions<br>
+                        • Blocks
+                    </div>
+                </div>
+            </aside>
+
+            <!-- Main Chart Area -->
+            <div id="pcp-container"></div>
+        </div>
+    </div>
+
+    <div class="pcp-tooltip" id="tooltip" style="display: none;"></div>
+
+    <script src="pcp.js"></script>
+</body>
+</html>
